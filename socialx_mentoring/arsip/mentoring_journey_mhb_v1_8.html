@@ -1,0 +1,3111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Go Kian Tik (Mbah Hogi Bejo) — karuniadepok@gmail.com">
+<meta name="version" content="1.8">
+<meta name="date" content="2026-11-28">
+<meta name="ai-tool" content="NEON Gemini (paid tier) AI Pro">
+<meta name="conversation-url" content="https://gemini.google.com/app/8314532134133139">
+<title>Peta Pemikiran MHB, Progresi Mentoring SOSIALX (4 Sesi) &amp; Inventaris Thought · v1.8</title>
+<style>
+  :root {
+    --bg: #070d1a;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --surface-3: #0f172a;
+    --border: rgba(148, 163, 184, 0.2);
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-2: #a78bfa;
+    --gold: #fbbf24;
+    --green: #34d399;
+    --rose: #fb7185;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: radial-gradient(circle at top right, #1e1b4b 0%, #0f172a 38%, var(--bg) 75%);
+    color: var(--text);
+    line-height: 1.62;
+  }
+
+  .container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 28px 20px 64px;
+  }
+
+  /* HERO HEADER */
+  .hero {
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.94), rgba(15, 23, 42, 0.97));
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 20px;
+    padding: 28px 30px;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    top: -70px;
+    right: -70px;
+    width: 260px;
+    height: 260px;
+    background: radial-gradient(circle, rgba(167, 139, 250, 0.22), transparent 70%);
+    pointer-events: none;
+  }
+
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .badge {
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.14);
+    color: var(--accent);
+    border: 1px solid rgba(56, 189, 248, 0.32);
+  }
+
+  .badge.gold {
+    background: rgba(251, 191, 36, 0.12);
+    color: var(--gold);
+    border-color: rgba(251, 191, 36, 0.34);
+  }
+
+  .badge.purple {
+    background: rgba(167, 139, 250, 0.14);
+    color: var(--accent-2);
+    border-color: rgba(167, 139, 250, 0.35);
+  }
+
+  .badge.green {
+    background: rgba(52, 211, 153, 0.12);
+    color: var(--green);
+    border-color: rgba(52, 211, 153, 0.32);
+  }
+
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(1.48rem, 3.1vw, 2.18rem);
+    line-height: 1.24;
+    color: #ffffff;
+  }
+
+  .subtitle {
+    margin: 0 0 20px;
+    color: var(--muted);
+    font-size: 0.96rem;
+    max-width: 920px;
+  }
+
+  .meta-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  .meta-item span {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+  }
+
+  .meta-item strong {
+    font-size: 0.92rem;
+    color: #fff;
+  }
+
+  .meta-item a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(56, 189, 248, 0.45);
+  }
+
+  .meta-item a:hover { color: #7dd3fc; }
+
+  .cta-row {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 0.87rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  }
+
+  .btn:hover { transform: translateY(-1px); }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #0284c7, #38bdf8);
+    color: #082f49;
+    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.3);
+  }
+
+  .btn-purple {
+    background: linear-gradient(135deg, #7c3aed, #a78bfa);
+    color: #ffffff;
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.32);
+  }
+
+  .btn-gold {
+    background: linear-gradient(135deg, #d97706, #fbbf24);
+    color: #1e1b4b;
+    box-shadow: 0 6px 18px rgba(251, 191, 36, 0.25);
+  }
+
+  .btn-outline {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+
+  .btn-outline:hover { border-color: var(--accent); }
+
+  /* METADATA STRIP */
+  .meta-strip {
+    margin-top: 16px;
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px dashed rgba(167, 139, 250, 0.38);
+    border-radius: 14px;
+    padding: 14px 18px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 10px 16px;
+    font-size: 0.82rem;
+  }
+
+  .meta-strip .ms-lbl {
+    display: block;
+    font-size: 0.69rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-2);
+    font-weight: 700;
+  }
+
+  .meta-strip .ms-val {
+    color: #e2e8f0;
+    word-break: break-word;
+  }
+
+  .meta-strip a { color: var(--accent); text-decoration: none; }
+
+  /* JOURNEY PROGRESSION STEPPER */
+  .journey-bar {
+    margin: 24px 0 18px;
+    background: rgba(17, 24, 39, 0.88);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 16px;
+    padding: 18px 20px;
+  }
+
+  .journey-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .journey-header h2 {
+    margin: 0;
+    font-size: 0.96rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gold);
+  }
+
+  .progress-pill {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--green);
+    background: rgba(52, 211, 153, 0.12);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    padding: 4px 11px;
+    border-radius: 999px;
+  }
+
+  .stepper {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+  }
+
+  @media (max-width: 980px) {
+    .stepper {
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+    }
+  }
+
+  .step-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    text-align: left;
+    color: var(--text);
+    font-family: inherit;
+  }
+
+  .step-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+  }
+
+  .step-card.done {
+    border-color: rgba(52, 211, 153, 0.45);
+    background: linear-gradient(160deg, rgba(16, 185, 129, 0.12), rgba(30, 41, 59, 0.92));
+  }
+
+  .step-card.foundation {
+    border-color: rgba(167, 139, 250, 0.45);
+    background: linear-gradient(160deg, rgba(139, 92, 246, 0.14), rgba(30, 41, 59, 0.92));
+  }
+
+  .step-card.inventory {
+    border-color: rgba(251, 191, 36, 0.45);
+    background: linear-gradient(160deg, rgba(245, 158, 11, 0.12), rgba(30, 41, 59, 0.92));
+  }
+
+  .step-card.upcoming {
+    border-style: dashed;
+    border-color: rgba(148, 163, 184, 0.35);
+    opacity: 0.92;
+  }
+
+  .step-card.active-step {
+    box-shadow: 0 0 0 2px var(--accent);
+  }
+
+  .step-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    gap: 4px;
+  }
+
+  .step-status {
+    padding: 2px 7px;
+    border-radius: 999px;
+    font-size: 0.65rem;
+    white-space: nowrap;
+  }
+
+  .st-done { background: rgba(52, 211, 153, 0.2); color: var(--green); }
+  .st-found { background: rgba(167, 139, 250, 0.22); color: var(--accent-2); }
+  .st-next { background: rgba(251, 191, 36, 0.16); color: var(--gold); }
+  .st-plan { background: rgba(148, 163, 184, 0.18); color: var(--muted); }
+
+  .step-title {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+
+  .step-sub {
+    font-size: 0.74rem;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+
+  /* MAIN PART SWITCHER */
+  .part-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0 18px;
+    padding: 10px;
+    background: rgba(17, 24, 39, 0.82);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+  }
+
+  .part-btn {
+    flex: 1 1 200px;
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid transparent;
+    padding: 11px 14px;
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+  }
+
+  .part-btn.active, .part-btn:hover {
+    color: #ffffff;
+    background: rgba(56, 189, 248, 0.14);
+    border-color: rgba(56, 189, 248, 0.45);
+  }
+
+  .part-btn.part1.active {
+    background: rgba(167, 139, 250, 0.16);
+    border-color: rgba(167, 139, 250, 0.5);
+  }
+
+  .part-btn.part3.active {
+    background: rgba(251, 191, 36, 0.14);
+    border-color: rgba(251, 191, 36, 0.5);
+  }
+
+  /* MAJOR PART WRAPPER */
+  .major-part {
+    display: none;
+    animation: fadeIn 0.25s ease;
+  }
+
+  .major-part.active { display: block; }
+
+  .part-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 26px 0 16px;
+    padding: 14px 20px;
+    border-radius: 14px;
+    background: linear-gradient(90deg, rgba(124, 58, 237, 0.2), rgba(56, 189, 248, 0.08));
+    border-left: 5px solid var(--accent-2);
+  }
+
+  .part-banner.part2 {
+    background: linear-gradient(90deg, rgba(2, 132, 199, 0.22), rgba(52, 211, 153, 0.08));
+    border-left-color: var(--accent);
+  }
+
+  .part-banner.part3 {
+    background: linear-gradient(90deg, rgba(217, 119, 6, 0.22), rgba(251, 191, 36, 0.08));
+    border-left-color: var(--gold);
+  }
+
+  .part-banner h2 {
+    margin: 0;
+    font-size: 1.16rem;
+    color: #fff;
+    letter-spacing: 0.01em;
+  }
+
+  .part-banner span {
+    font-size: 0.8rem;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  /* SESSION TABS (SESI 1 - 4) */
+  .session-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 18px;
+  }
+
+  .s-tab {
+    flex: 1 1 180px;
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: 11px 14px;
+    border-radius: 12px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .s-tab:hover { border-color: var(--accent); color: #fff; }
+
+  .s-tab.active {
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.24), rgba(30, 41, 59, 0.95));
+    border-color: var(--accent);
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(2, 132, 199, 0.22);
+  }
+
+  .s-tab.placeholder-tab.active {
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.16), rgba(30, 41, 59, 0.95));
+    border-color: var(--gold);
+  }
+
+  .session-panel {
+    display: none;
+    animation: fadeIn 0.25s ease;
+  }
+
+  .session-panel.active { display: block; }
+
+  /* SUB TABS */
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 16px;
+  }
+
+  .tab-btn {
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: 8px 14px;
+    border-radius: 9px;
+    font-size: 0.83rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .tab-btn.active, .tab-btn:hover {
+    color: #fff;
+    border-color: var(--accent);
+    background: rgba(56, 189, 248, 0.14);
+  }
+
+  .section, .inv-section {
+    display: none;
+    animation: fadeIn 0.25s ease;
+  }
+
+  .section.active, .inv-section.active { display: block; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* GRIDS & CARDS */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 16px;
+  }
+
+  .opening-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  @media (max-width: 820px) {
+    .opening-grid { grid-template-columns: 1fr; }
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 20px;
+  }
+
+  .card.dashed {
+    border: 1.5px dashed rgba(251, 191, 36, 0.42);
+    background: linear-gradient(160deg, rgba(30, 41, 59, 0.72), rgba(15, 23, 42, 0.92));
+  }
+
+  .card h2 {
+    margin: 0 0 12px;
+    font-size: 1.05rem;
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .card h3 {
+    margin: 0 0 8px;
+    font-size: 0.98rem;
+    color: #fff;
+  }
+
+  .card p {
+    margin: 0 0 10px;
+    font-size: 0.92rem;
+    color: #cbd5e1;
+  }
+
+  ul, ol {
+    margin: 0;
+    padding-left: 19px;
+    color: #cbd5e1;
+    font-size: 0.92rem;
+  }
+
+  li { margin-bottom: 7px; }
+  li strong { color: #fff; }
+
+  /* TABLE INVENTORY */
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    margin-top: 10px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.87rem;
+  }
+
+  th {
+    background: var(--surface-3);
+    color: var(--accent);
+    text-align: left;
+    padding: 10px 12px;
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--border);
+  }
+
+  td {
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    color: #cbd5e1;
+    vertical-align: top;
+  }
+
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: rgba(56, 189, 248, 0.04); }
+
+  .inv-form {
+    margin-top: 14px;
+    padding: 14px;
+    background: var(--surface-3);
+    border: 1px dashed rgba(56, 189, 248, 0.35);
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 10px;
+    align-items: end;
+  }
+
+  /* PLACEHOLDER FIELDS & LIVE NOTES */
+  .ph-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .ph-field {
+    background: var(--surface-3);
+    border: 1px dashed rgba(148, 163, 184, 0.35);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+
+  .ph-field label, .inv-form label {
+    display: block;
+    font-size: 0.71rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .ph-input, .ph-textarea, .ph-select {
+    width: 100%;
+    background: rgba(30, 41, 59, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 8px;
+    color: #f8fafc;
+    font-family: inherit;
+    font-size: 0.85rem;
+    padding: 7px 10px;
+    outline: none;
+  }
+
+  .ph-input:focus, .ph-textarea:focus, .ph-select:focus { border-color: var(--accent); }
+
+  .ph-textarea {
+    min-height: 92px;
+    resize: vertical;
+    line-height: 1.5;
+  }
+
+  .save-hint {
+    font-size: 0.76rem;
+    color: var(--green);
+    margin-top: 8px;
+    display: inline-block;
+  }
+
+  .del-btn {
+    background: rgba(251, 113, 133, 0.16);
+    color: var(--rose);
+    border: 1px solid rgba(251, 113, 133, 0.35);
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-size: 0.74rem;
+    cursor: pointer;
+  }
+
+  .del-btn:hover { background: rgba(251, 113, 133, 0.28); }
+
+  /* POSTER & GRAND FORMULA VISUALS */
+  .poster-frame {
+    background: var(--surface-3);
+    border: 1px solid rgba(167, 139, 250, 0.38);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .poster-frame img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    cursor: zoom-in;
+    transition: transform 0.2s ease;
+  }
+
+  .poster-frame img:hover { transform: scale(1.01); }
+
+  .img-caption {
+    margin-top: 8px;
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+
+  /* TIMELINE PETA PEMIKIRAN MHB */
+  .timeline {
+    position: relative;
+    padding-left: 26px;
+    margin-top: 8px;
+  }
+
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 6px;
+    bottom: 6px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--accent), var(--accent-2), var(--gold));
+  }
+
+  .tl-item {
+    position: relative;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 16px 18px;
+    margin-bottom: 16px;
+  }
+
+  .tl-item:last-child { margin-bottom: 0; }
+
+  .tl-item::before {
+    content: "";
+    position: absolute;
+    left: -24px;
+    top: 20px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 3px solid var(--bg);
+    box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.4);
+  }
+
+  .tl-item.phase-2::before { background: var(--accent-2); box-shadow: 0 0 0 2px rgba(167, 139, 250, 0.45); }
+  .tl-item.phase-3::before { background: var(--gold); box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.45); }
+
+  .tl-phase {
+    display: inline-block;
+    font-size: 0.73rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    background: rgba(56, 189, 248, 0.14);
+    color: var(--accent);
+  }
+
+  .phase-2 .tl-phase { background: rgba(167, 139, 250, 0.16); color: var(--accent-2); }
+  .phase-3 .tl-phase { background: rgba(251, 191, 36, 0.16); color: var(--gold); }
+
+  .link-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+    margin-right: 8px;
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 0.81rem;
+    font-weight: 600;
+    color: #e0f2fe;
+    background: rgba(2, 132, 199, 0.22);
+    border: 1px solid rgba(56, 189, 248, 0.38);
+    text-decoration: none;
+  }
+
+  .link-pill:hover { background: rgba(2, 132, 199, 0.36); }
+
+  /* GRAND FORMULA SHOWCASE */
+  .gf-showcase {
+    margin-top: 14px;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 27, 75, 0.88));
+    border: 1px solid rgba(251, 191, 36, 0.42);
+    border-radius: 14px;
+    padding: 14px;
+    text-align: center;
+  }
+
+  .gf-showcase img {
+    width: 100%;
+    max-width: 860px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 12px;
+    cursor: zoom-in;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+  }
+
+  .formula-box {
+    margin-top: 10px;
+    padding: 13px 16px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.12), rgba(167, 139, 250, 0.12));
+    border: 1px solid rgba(251, 191, 36, 0.38);
+    font-family: 'Georgia', serif;
+    text-align: center;
+    font-size: 1.04rem;
+    color: #fde68a;
+  }
+
+  /* STATS & CALLOUTS */
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .stat-box {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+
+  .stat-box .num {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1.2;
+  }
+
+  .stat-box .lbl {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  .callout {
+    border-left: 4px solid var(--gold);
+    background: rgba(251, 191, 36, 0.08);
+    padding: 14px 16px;
+    border-radius: 0 12px 12px 0;
+    margin-bottom: 16px;
+    font-size: 0.92rem;
+    color: #fef3c7;
+  }
+
+  .callout.rose {
+    border-left-color: var(--rose);
+    background: rgba(251, 113, 133, 0.08);
+    color: #ffe4e6;
+  }
+
+  .callout.green {
+    border-left-color: var(--green);
+    background: rgba(52, 211, 153, 0.08);
+    color: #d1fae5;
+  }
+
+  /* CHECKLIST */
+  .checklist { list-style: none; padding: 0; margin: 0; }
+
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: border-color 0.15s ease;
+  }
+
+  .check-item:hover { border-color: var(--accent); }
+
+  .check-item input[type="checkbox"] {
+    margin-top: 4px;
+    width: 17px;
+    height: 17px;
+    accent-color: var(--green);
+    cursor: pointer;
+  }
+
+  .check-item.done .check-text {
+    text-decoration: line-through;
+    color: var(--muted);
+  }
+
+  .tag-mini {
+    display: inline-block;
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: rgba(56, 189, 248, 0.15);
+    color: var(--accent);
+    margin-top: 4px;
+  }
+
+  .tag-mini.warn { background: rgba(251, 191, 36, 0.15); color: var(--gold); }
+  .tag-mini.ok { background: rgba(52, 211, 153, 0.16); color: var(--green); }
+  .tag-mini.purp { background: rgba(167, 139, 250, 0.18); color: var(--accent-2); }
+
+  a.inline-link {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(56, 189, 248, 0.5);
+  }
+
+  a.inline-link:hover { color: #7dd3fc; }
+
+  /* LIGHTBOX MODAL */
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(3, 7, 18, 0.92);
+    backdrop-filter: blur(6px);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    cursor: zoom-out;
+  }
+
+  .lightbox.open { display: flex; }
+
+  .lightbox img {
+    max-width: 95vw;
+    max-height: 92vh;
+    border-radius: 12px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75);
+  }
+
+  footer {
+    margin-top: 34px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+
+  @media print {
+    body { background: #fff; color: #0f172a; }
+    .hero, .card, .stat-box, .check-item, .tl-item, .meta-strip, .poster-frame, .gf-showcase, .journey-bar, .step-card, .ph-field {
+      background: #fff !important;
+      color: #0f172a !important;
+      border: 1px solid #cbd5e1 !important;
+      box-shadow: none !important;
+    }
+    .part-nav, .session-tabs, .tabs, .cta-row, .inv-form, .del-btn { display: none !important; }
+    .major-part, .session-panel, .section, .inv-section { display: block !important; margin-bottom: 18px; }
+    p, li, h1, h2, h3, strong, td, th, .ms-val, .step-title, .step-sub { color: #0f172a !important; }
+  }
+
+  /* PART 3: DUAL PEN NAME & CHANNEL HUB */
+  .penname-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .pen-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 15px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .pen-card.akad { border-left: 4px solid var(--accent); }
+  .pen-card.pop  { border-left: 4px solid var(--gold); }
+  .pen-lbl { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+  .pen-name { font-size: 1.12rem; font-weight: 800; color: #fff; margin-top: 2px; }
+
+  .lh-group-title {
+    font-size: 0.84rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    margin: 18px 0 10px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .lh-group-title.pop { color: var(--gold); }
+  .lh-group-title.gh  { color: var(--accent-2); }
+
+  .channel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .ch-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    text-align: left;
+    color: var(--text);
+    font-family: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .ch-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    background: rgba(56, 189, 248, 0.08);
+  }
+  .ch-card.active-ch {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.35);
+    background: rgba(251, 191, 36, 0.08);
+  }
+  .ch-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+  }
+  .ch-name { font-size: 0.9rem; font-weight: 700; color: #fff; }
+  .ch-count {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.16);
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .ch-url {
+    font-size: 0.74rem;
+    color: var(--muted);
+    word-break: break-all;
+  }
+  .ch-note {
+    font-size: 0.73rem;
+    color: #fde68a;
+    background: rgba(251, 191, 36, 0.1);
+    padding: 3px 7px;
+    border-radius: 6px;
+    margin-top: 2px;
+  }
+
+  .channel-page-box {
+    margin-top: 20px;
+    background: linear-gradient(160deg, rgba(17, 24, 39, 0.96), rgba(15, 23, 42, 0.98));
+    border: 1.5px solid rgba(56, 189, 248, 0.42);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+  }
+  .cp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 14px;
+  }
+  .cp-header h3 {
+    margin: 4px 0 4px;
+    font-size: 1.18rem;
+    color: #fff;
+  }
+  .cp-url {
+    font-size: 0.85rem;
+    color: var(--accent);
+    word-break: break-all;
+  }
+
+
+  .stepper {
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)) !important;
+  }
+  .step-card.product {
+    border-color: rgba(52, 211, 153, 0.48);
+    background: linear-gradient(160deg, rgba(16, 185, 129, 0.14), rgba(30, 41, 59, 0.92));
+  }
+  .part-btn.part4.active {
+    background: rgba(52, 211, 153, 0.16);
+    border-color: rgba(52, 211, 153, 0.5);
+  }
+  .part-banner.part4 {
+    background: linear-gradient(90deg, rgba(5, 150, 105, 0.24), rgba(56, 189, 248, 0.08));
+    border-left-color: var(--green);
+  }
+  .prod-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+  .prod-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    transition: border-color 0.18s ease, transform 0.18s ease;
+  }
+  .prod-card:hover {
+    border-color: var(--green);
+    transform: translateY(-2px);
+  }
+  .prod-num {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--green);
+  }
+  .prod-title {
+    margin: 2px 0 6px;
+    font-size: 1.05rem;
+    color: #fff;
+  }
+  .prod-desc {
+    margin: 0 0 8px;
+    font-size: 0.88rem;
+    color: #cbd5e1;
+  }
+  .prod-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    padding-top: 8px;
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
+  }
+
+
+  /* ELSA THEORETICAL UMBRELLA (VINCENT BLOK) */
+  .elsa-card {
+    margin-top: 20px;
+    background: linear-gradient(155deg, rgba(15, 23, 42, 0.96), rgba(30, 27, 75, 0.9));
+    border: 1.5px solid rgba(56, 189, 248, 0.48);
+    border-radius: 16px;
+    padding: 22px 24px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.38);
+  }
+  .elsa-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 16px;
+  }
+  .elsa-head h2 {
+    margin: 6px 0 4px;
+    font-size: 1.16rem;
+    color: #fff;
+  }
+  .elsa-pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .elsa-pillar {
+    background: rgba(30, 41, 59, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-top: 3px solid var(--accent);
+    border-radius: 12px;
+    padding: 14px;
+  }
+  .elsa-pillar.p2 { border-top-color: var(--accent-2); }
+  .elsa-pillar.p3 { border-top-color: var(--gold); }
+  .elsa-pillar.p4 { border-top-color: var(--green); }
+  .elsa-pillar h4 {
+    margin: 0 0 6px;
+    font-size: 0.92rem;
+    color: #fff;
+  }
+  .elsa-pillar p {
+    margin: 0 0 8px;
+    font-size: 0.84rem;
+    color: #cbd5e1;
+  }
+  .elsa-bridge {
+    font-size: 0.8rem;
+    color: #fde68a;
+    background: rgba(251, 191, 36, 0.09);
+    border-left: 3px solid var(--gold);
+    padding: 6px 9px;
+    border-radius: 0 6px 6px 0;
+  }
+  .ref-list {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 10px;
+  }
+  .ref-item {
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 0.83rem;
+    color: #cbd5e1;
+  }
+  .ref-item strong { color: #fff; }
+  .ref-year {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.16);
+    color: var(--accent);
+    margin-right: 6px;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <div class="badge-row">
+      <span class="badge purple">Mentoring Penelitian by SOSIALX</span>
+      <span class="badge">Progresi 4 Sesi Personal 1-on-1</span>
+      <span class="badge gold">Versi 1.8 · 100% DOI Zenodo (47) & SSRN (5) Lengkap</span>
+      <span class="badge green">Mulai: 28 November 2026</span>
+    </div>
+    <h1>Peta Pemikiran MHB, Progresi Mentoring SOSIALX (4 Sesi) &amp; Inventaris Thought</h1>
+    <p class="subtitle">
+      Peta utuh perjalanan intelektual <strong>Mbah Hogi Bejo (Maret 2025 – Grand Formula V1.0)</strong>, <strong>progresi 4 Sesi Mentoring Penelitian SOSIALX</strong>, dan <strong>Inventaris Induk Thought MHB</strong> (Repositori Akademik <em>Go Kian Tik</em> &amp; Lighthouse Populer <em>Mbah Hogi Bejo™</em> di LinkedIn).
+    </p>
+
+    <div class="meta-bar">
+      <div class="meta-item">
+        <span>Peserta / Peneliti Independen</span>
+        <strong>Go Kian Tik (Mbah Hogi Bejo™)</strong>
+      </div>
+      <div class="meta-item">
+        <span>Mentor Mentoring #1</span>
+        <strong><a href="https://www.linkedin.com/in/apriandito/" target="_blank" rel="noopener">Muhammad Apriandito Arya Saputra (Mas Dito) ↗</a></strong>
+      </div>
+      <div class="meta-item">
+        <span>Program &amp; Durasi</span>
+        <strong>SOSIALX · 1 Bulan (4 Sesi Zoom)</strong>
+      </div>
+      <div class="meta-item">
+        <span>ORCID / Identitas Akademik</span>
+        <strong>0009-0004-1424-1603</strong>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://www.canva.com/design/DAHcAQ-w9i0/tsmVKgzGQYxgGH-SUa81dw/watch" target="_blank" rel="noopener">
+        ▶ Rekaman Zoom Sesi 1 (Canva)
+      </a>
+      <a class="btn btn-purple" href="https://www.linkedin.com/in/apriandito/" target="_blank" rel="noopener">
+        👤 Profil Mentor (LinkedIn)
+      </a>
+      <a class="btn btn-outline" href="https://gokiantik.github.io" target="_blank" rel="noopener">
+        🌐 Portal GitHub Pages
+      </a>
+      <button class="btn btn-outline" onclick="window.print()">
+        🖨 Cetak / Simpan PDF
+      </button>
+    </div>
+
+    <!-- METADATA PRODUKSI & TRANSPARANSI AI -->
+    <div class="meta-strip">
+      <div>
+        <span class="ms-lbl">AI Tools</span>
+        <span class="ms-val">NEON Gemini (paid tier) AI Pro</span>
+      </div>
+      <div>
+        <span class="ms-lbl">Akun Gmail</span>
+        <span class="ms-val">karuniadepok@gmail.com</span>
+      </div>
+      <div>
+        <span class="ms-lbl">URL Percakapan</span>
+        <span class="ms-val"><a href="https://gemini.google.com/app/8314532134133139" target="_blank" rel="noopener">gemini.google.com/app/8314532134133139 ↗</a></span>
+      </div>
+      <div>
+        <span class="ms-lbl">Versi Dokumen</span>
+        <span class="ms-val">Versi 1.8 (4 Bagian · 47 DOI Zenodo + 5 SSRN + ELSA)</span>
+      </div>
+      <div>
+        <span class="ms-lbl">Tanggal Mulai</span>
+        <span class="ms-val">28 November 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- JOURNEY PROGRESSION STEPPER -->
+  <section class="journey-bar" aria-label="Peta Progresi Pemikiran, 4 Sesi Mentoring, dan Inventaris">
+    <div class="journey-header">
+      <h2>🧭 Peta Progresi: Thought Map MHB → 4 Sesi Mentoring → Inventaris Karya</h2>
+      <span class="progress-pill">Progres Saat Ini: Fondasi + 1 / 4 Sesi Selesai</span>
+    </div>
+    <div class="stepper">
+      <button class="step-card foundation" onclick="jumpToStage('part-1', null)">
+        <div class="step-top">
+          <span>Tahap 0 · Opening</span>
+          <span class="step-status st-found">Fondasi</span>
+        </div>
+        <div class="step-title">Peta Pemikiran MHB</div>
+        <div class="step-sub">Mar 2025 → Grand Formula V1.0 → Payung Teori ELSA (Vincent Blok)</div>
+      </button>
+
+      <button class="step-card done active-step" onclick="jumpToStage('part-2', 'sesi-1')">
+        <div class="step-top">
+          <span>Sesi #1 · 26 Nov</span>
+          <span class="step-status st-done">✓ Selesai</span>
+        </div>
+        <div class="step-title">Pemetaan &amp; Fokus</div>
+        <div class="step-sub">Audit 44 Zenodo, 3 SSRN, AIRT, KLAI &amp; arah peneliti AI</div>
+      </button>
+
+      <button class="step-card upcoming" onclick="jumpToStage('part-2', 'sesi-2')">
+        <div class="step-top">
+          <span>Sesi #2 · TBA</span>
+          <span class="step-status st-next">Berikutnya</span>
+        </div>
+        <div class="step-title">Kurasi &amp; Rilis Model</div>
+        <div class="step-sub">Review inventaris, KLAI Hugging Face &amp; pilih 1 topik</div>
+      </button>
+
+      <button class="step-card upcoming" onclick="jumpToStage('part-2', 'sesi-3')">
+        <div class="step-top">
+          <span>Sesi #3 · TBA</span>
+          <span class="step-status st-plan">Terjadwal</span>
+        </div>
+        <div class="step-title">Validasi &amp; Draf</div>
+        <div class="step-sub">Metodologi empiris, pengujian &amp; struktur manuskrip</div>
+      </button>
+
+      <button class="step-card upcoming" onclick="jumpToStage('part-2', 'sesi-4')">
+        <div class="step-top">
+          <span>Sesi #4 · TBA</span>
+          <span class="step-status st-plan">Final</span>
+        </div>
+        <div class="step-title">Submit &amp; Jalur S3</div>
+        <div class="step-sub">Finalisasi arXiv/Scopus, afiliasi &amp; roadmap S3</div>
+      </button>
+
+      <button class="step-card inventory" onclick="jumpToStage('part-3', null)">
+        <div class="step-top">
+          <span>Bagian III</span>
+          <span class="step-status st-next">Inventaris</span>
+        </div>
+        <div class="step-title">Korpus &amp; Lighthouse</div>
+        <div class="step-sub">19 Channel Akademik &amp; Popular</div>
+      </button>
+
+      <button class="step-card product" onclick="jumpToStage('part-4', null)">
+        <div class="step-top">
+          <span>Bagian IV</span>
+          <span class="step-status st-done">Produk</span>
+        </div>
+        <div class="step-title">Produk Digital</div>
+        <div class="step-sub">Sarinem.Chat, AIRT, KLAI, Bot &amp; Artefak</div>
+      </button>
+    </div>
+  </section>
+
+  <!-- NAVIGASI 4 BAGIAN BESAR -->
+  <nav class="part-nav" aria-label="Navigasi 4 Bagian Besar">
+    <button class="part-btn active" id="pbtn-all" onclick="switchPart('all')">📚 Tampilan Utuh (I – IV)</button>
+    <button class="part-btn part1" id="pbtn-part-1" onclick="switchPart('part-1')">🧭 Bagian I: Opening &amp; Peta Pemikiran</button>
+    <button class="part-btn" id="pbtn-part-2" onclick="switchPart('part-2')">📝 Bagian II: Journey Mentoring (4 Sesi)</button>
+    <button class="part-btn part3" id="pbtn-part-3" onclick="switchPart('part-3')">🗂 Bagian III: Inventaris Thought MHB</button>
+    <button class="part-btn part4" id="pbtn-part-4" onclick="switchPart('part-4')">🛠 Bagian IV: Daftar Produk Digital</button>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- BAGIAN BESAR I: OPENING — SOSIALX & PETA PEMIKIRAN MHB                 -->
+  <!-- ===================================================================== -->
+  <div id="part-1" class="major-part active">
+    <div class="part-banner">
+      <h2>BAGIAN I — OPENING: PETA PEMIKIRAN MHB &amp; PAYUNG TEORI ELSA (VINCENT BLOK)</h2>
+      <span>Fondasi Kognitif, Grand Formula V1.0 &amp; Payung Teori Akademik ELSA</span>
+    </div>
+
+    <div class="opening-grid">
+      <!-- KOLOM KIRI: DATA PEMBUKAAN & POSTER SOSIALX -->
+      <div class="card">
+        <h2>Data Pembukaan Program</h2>
+        <ul>
+          <li><strong>Program:</strong> Mentoring Penelitian by <strong>SOSIALX</strong> (1 bulan · 4 sesi personal 1-on-1 via Zoom).</li>
+          <li><strong>Mentor Sesi #1:</strong><br>
+            <strong>Muhammad Apriandito Arya Saputra</strong><br>
+            <a class="inline-link" href="https://www.linkedin.com/in/apriandito/" target="_blank" rel="noopener">linkedin.com/in/apriandito ↗</a>
+          </li>
+        </ul>
+        <div class="poster-frame" style="margin-top:14px;">
+          <img src="MHB_Peserta_Mentorship.png" alt="Poster SocialX Research Mentorship Program — Mbah Hogi Bejo" onclick="openLightbox(this.src)">
+          <div class="img-caption">File lokal: <code>MHB_Peserta_Mentorship.png</code> (klik untuk perbesar)</div>
+        </div>
+      </div>
+
+      <!-- KOLOM KANAN: PETA PEMIKIRAN MHB (3 FASE EVOLUSI) -->
+      <div class="card">
+        <h2>Peta Pemikiran Mbah Hogi Bejo (MHB)</h2>
+        <p>Jejak evolusi pemikiran Mbah Hogi Bejo dari pengguna awal AI hingga merumuskan arsitektur besar kedaulatan kognitif manusia di era AI:</p>
+
+        <div class="timeline">
+          <!-- FASE 1 -->
+          <div class="tl-item phase-1">
+            <span class="tl-phase">Fase 1 · Sekitar Maret 2025</span>
+            <h3>Perkenalan Multi-AI &amp; Asumsi Deterministik</h3>
+            <p>
+              Mulai berkenalan dan berinteraksi lintas platform AI: <strong>Copilot, ChatGPT, Gemini, DeepSeek, dan Claude</strong>. Pada tahap awal ini, Mbah menduga AI bekerja secara akurat (<em>deterministik</em>) dan belum memahami bahwa <em>Large Language Models</em> (LLM) bekerja berbasis prinsip <em>probabilistik</em>.
+            </p>
+            <p style="margin-bottom:0;">
+              <strong>Dampak langsung yang dialami:</strong> produktivitas menulis <em>ebook</em> dan karya opini meningkat secara signifikan.
+            </p>
+          </div>
+
+          <!-- FASE 2 -->
+          <div class="tl-item phase-2">
+            <span class="tl-phase">Fase 2 · Eksplorasi Kritis &amp; AI Red-Teaming</span>
+            <h3>Menemukan Halusinasi AI &amp; Mesin Probabilistik Kata</h3>
+            <p>
+              Mulai mendeteksi secara langsung fenomena <strong>halusinasi AI</strong> dan menyadari hakikat LLM sebagai <strong>mesin probabilistik kata</strong>. Salah satu momen paling mengejutkan terjadi ketika <strong>Claude mengakui sempat terhenti</strong> saat diuji dengan <strong>6 pertanyaan bertingkat</strong> dari Mbah.
+            </p>
+            <div>
+              <a class="link-pill" href="https://www.linkedin.com/pulse/ketika-ai-kepleset-logika-audit-gegas-vs-gesa-di-usia-mbah-hogi-bejo-pxwkc/" target="_blank" rel="noopener">
+                🔗 Artikel LinkedIn: Ketika AI Kepleset Logika (Gegas vs Gesa) ↗
+              </a>
+              <a class="link-pill" href="https://www.linkedin.com/pulse/question-stopped-machine-challenge-ai-engineers-ai-red-teaming--nifmc/" target="_blank" rel="noopener">
+                🔗 Artikel LinkedIn: The Question That Stopped the Machine (6 Pertanyaan Bertingkat) ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- FASE 3 -->
+          <div class="tl-item phase-3">
+            <span class="tl-phase">Fase 3 · "AHA Moment" &amp; Payung Teori</span>
+            <h3>Lahirnya Grand Formula sebagai Grand Framework MHB</h3>
+            <p>
+              Setelah berinteraksi secara intensif lintas model AI, Mbah secara instingtif mengalami <strong>"AHA Moment"</strong> yang melahirkan sebuah <strong>Grand Formula</strong>. Formula ini menjadi payung teori (<em>grand framework</em>) yang memandu seluruh langkah, metodologi, dan kiprah Mbah Hogi Bejo di dunia baru berbantu IT/AI.
+            </p>
+
+            <div class="gf-showcase">
+              <img src="Grand_Formula_V1_0.jpg" alt="Grand Formula V1.0 — (Consciousness x Calculation)^Humanity < Transcendence" onclick="openLightbox(this.src)">
+              <div class="formula-box">
+                <strong>Grand Formula V1.0:</strong> &nbsp; (Consciousness × Calculation)<sup>Humanity</sup> &lt; Transcendence
+              </div>
+              <div class="img-caption">File lokal: <code>Grand_Formula_V1_0.jpg</code> · A Civilizational Architecture for Cognitive Sovereignty (klik untuk perbesar)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- PAYUNG TEORI RISET: ELSA & ELSA LABS (PROF. DR. VINCENT BLOK) -->
+    <div id="payung-teori-elsa" class="elsa-card">
+      <div class="elsa-head">
+        <div>
+          <div class="badge-row" style="margin-bottom:6px;">
+            <span class="badge">Payung Teori Riset (Theoretical Umbrella)</span>
+            <span class="badge purple">ELSA &amp; ELSA Labs · Responsible AI</span>
+            <span class="badge gold">Jalur PhD by Publication (EUR)</span>
+          </div>
+          <h2>Payung Teori Akademik: ELSA &amp; Filsafat AI — Prof. dr. Vincent Blok</h2>
+          <p style="margin:0; font-size:0.88rem; color:var(--muted);">
+            <strong>Prof. dr. Vincent Blok</strong> — Full Professor in Philosophy of Data Science and AI (Erasmus School of Philosophy, Erasmus University Rotterdam) &amp; Philosophy of Technology and Responsible Innovation (Wageningen University); Scientific Director 4TU Center for Ethics of Technology.
+          </p>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a class="btn btn-primary" style="padding:8px 13px; font-size:0.82rem;" href="https://vincentblok.nl/business-ethics/" target="_blank" rel="noopener">
+            🌐 Portal Resmi ELSA Vincent Blok ↗
+          </a>
+          <a class="btn btn-outline" style="padding:8px 13px; font-size:0.82rem;" href="https://orcid.org/0000-0002-9086-4544" target="_blank" rel="noopener">
+            ORCID Vincent Blok ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="callout" style="margin-bottom:16px;">
+        <strong>Mengapa ELSA Vincent Blok Menjadi Payung Teori Riset MHB?</strong><br>
+        Kerangka <strong>ELSA (<em>Ethical, Legal, and Social Aspects</em>)</strong> dan metodologi <strong>ELSA Labs</strong> dari Prof. Vincent Blok menjembatani gagasan filosofis-empiris <strong>Grand Formula MHB</strong> ke dalam tradisi riset Eropa yang mapan. Blok mengkritik etika AI yang hanya berhenti di dokumen pedoman (<em>ethics washing</em>) dan menuntut eksperimen sosial nyata di level <em>mikro–meso–makro</em> — persis seperti yang dioperasionalkan Mbah Hogi Bejo melalui AIRT, MANUSAKSI-AI, Sarinem.Chat, dan KLAI Gemma 4.
+      </div>
+
+      <!-- 4 PILAR KONSEP UTUH ELSA x RESONANSI MHB -->
+      <div class="elsa-pillar-grid">
+        <div class="elsa-pillar">
+          <h4>1. Melampaui "Checkbox Ethics" &amp; Ethics Washing</h4>
+          <p>Blok dkk. (2025) memetakan 3 pendekatan etika AI (<em>guidelines</em>, <em>by-design</em>, dan <em>systemic</em>) dan menunjukkan bahwa pedoman abstrak sering gagal mengubah desain teknologi nyata.</p>
+          <div class="elsa-bridge"><strong>Resonansi MHB:</strong> <em>Socio-Technological Last Mile</em> &amp; <strong>AIRT v4.5</strong> (audit langsung dari sisi <em>Front-End User</em>).</div>
+        </div>
+
+        <div class="elsa-pillar p2">
+          <h4>2. Analisis Multi-Level (Mikro, Meso, Makro)</h4>
+          <p>Etika AI tidak cukup di level mikro (algoritma); ia harus membedah level meso (dinamika kekuasaan industri/sektoral) dan makro (struktur sosial, kapitalisme digital, keadilan sistemik).</p>
+          <div class="elsa-bridge"><strong>Resonansi MHB:</strong> <strong>Cognitive Sovereignty</strong>, Pentadrant (E-S-B-I-G), &amp; <strong>Sovereignty Gap</strong>.</div>
+        </div>
+
+        <div class="elsa-pillar p3">
+          <h4>3. ELSA Labs &amp; Eksperimen Sosial Nyata</h4>
+          <p>Berakar dari RRI dan <em>Social Labs</em> berbasis <strong>Quadruple Helix</strong> (peneliti, industri, masyarakat sipil, pembuat kebijakan), ELSA Lab menuntut pengujian langsung di konteks sosial nyata.</p>
+          <div class="elsa-bridge"><strong>Resonansi MHB:</strong> <em>Living Proof</em> di lapangan — <strong>Sarinem.Chat</strong>, <strong>KLAI Gemma 4</strong>, &amp; studi red-teaming lintas AI.</div>
+        </div>
+
+        <div class="elsa-pillar p4">
+          <h4>4. Kritik Human-Centered AI &amp; Fenomenologi Ekologis</h4>
+          <p>Dalam karya mutakhir (2025–2026), Blok mengkritisi asumsi instrumental atas "Human-Centered AI" dan menawarkan fenomenologi ekologis untuk merumuskan ulang relasi manusia–AI.</p>
+          <div class="elsa-bridge"><strong>Resonansi MHB:</strong> <strong>Grand Formula</strong> <em>(Consciousness × Calculation)<sup>Humanity</sup> &lt; Transcendence</em> &amp; <strong>MANUSAKSI-AI</strong>.</div>
+        </div>
+      </div>
+
+      <!-- DAFTAR REFERENSI & LINK KONSEP TERKINI VINCENT BLOK (2023-2026) -->
+      <h3 style="margin: 4px 0 8px; font-size:0.95rem; color:var(--accent);">📚 Korpus &amp; Tautan Konsep Utuh Terkini Prof. dr. Vincent Blok (2023–2026)</h3>
+      <ul class="ref-list">
+        <li class="ref-item">
+          <span class="ref-year">2025</span><strong>ELSA Labs for responsible AI: a novel approach for addressing ethical, legal, social issues</strong><br>
+          Wang, H., Blok, V., &amp; van Hilten, M. · <em>Journal of Responsible Innovation</em>, 12(1).<br>
+          <a class="inline-link" href="https://doi.org/10.1080/23299460.2025.2563944" target="_blank" rel="noopener">DOI (Taylor &amp; Francis) ↗</a> ·
+          <a class="inline-link" href="https://pure.eur.nl/en/publications/elsa-labs-for-responsible-ai-a-novel-approach-for-addressing-ethi/" target="_blank" rel="noopener">EUR Open Access ↗</a> ·
+          <a class="inline-link" href="https://edepot.wur.nl/703529" target="_blank" rel="noopener">WUR PDF ↗</a>
+        </li>
+        <li class="ref-item">
+          <span class="ref-year">2026</span><strong>ELSA Labs as Method to Study AI-Based Systems at the Micro, Meso, and Macro Level</strong><br>
+          Wang, H., &amp; Blok, V. · <em>The Palgrave Handbook on the Ethics of Artificial Intelligence</em>, Palgrave Macmillan, pp. 17–33.<br>
+          <a class="inline-link" href="https://doi.org/10.1007/978-3-032-15112-4_2" target="_blank" rel="noopener">DOI (Palgrave / Springer) ↗</a>
+        </li>
+        <li class="ref-item">
+          <span class="ref-year">2026</span><strong>The Critique of Human-Centered Artificial Intelligence: Why it is questionable and why it calls for a radical transformation of the human–AI relation</strong><br>
+          Blok, V. · <em>Digital Transformation in Artificial Systems</em>, Elsevier, pp. 285–312.<br>
+          <a class="inline-link" href="https://doi.org/10.1016/B978-0-443-32964-7.00013-0" target="_blank" rel="noopener">DOI (Elsevier) ↗</a>
+        </li>
+        <li class="ref-item">
+          <span class="ref-year">2025/2026</span><strong>Ecological Phenomenology as Method to Assess Ethical, Legal, and Social Aspects (ELSA) of AI from a Multi-level Perspective</strong><br>
+          Blok, V. · <em>Digital Development: Technology, Ethics and Governance</em>, Taylor &amp; Francis.<br>
+          <a class="inline-link" href="https://doi.org/10.4324/9781003567622-8" target="_blank" rel="noopener">DOI (Taylor &amp; Francis) ↗</a>
+        </li>
+        <li class="ref-item">
+          <span class="ref-year">2025</span><strong>Why putting AI ethics into practice is not enough: Towards a multi-level framework</strong><br>
+          Wang, H., &amp; Blok, V. · <em>Big Data &amp; Society</em>.<br>
+          <a class="inline-link" href="https://doi.org/10.1177/20539517241307909" target="_blank" rel="noopener">DOI (SAGE Journals) ↗</a>
+        </li>
+        <li class="ref-item">
+          <span class="ref-year">2025</span><strong>Making sense of the 'Human' in human-centered AI: an Arendtian perspective</strong><br>
+          Stellinga, L., Korenhof, P., &amp; Blok, V. · <em>AI &amp; Society</em>.<br>
+          <a class="inline-link" href="https://doi.org/10.1007/s00146-025-02769-x" target="_blank" rel="noopener">DOI (Springer Nature) ↗</a>
+        </li>
+        <li class="ref-item">
+          <span class="ref-year">2025</span><strong>What's Economics Got to Do with It? Providing Theoretical Clarity on ELSA of AI</strong><br>
+          Ryan, M., &amp; Blok, V. · <em>Science and Engineering Ethics</em>.<br>
+          <a class="inline-link" href="https://doi.org/10.1007/s11948-025-00564-x" target="_blank" rel="noopener">DOI (Springer Nature) ↗</a>
+        </li>
+        <li class="ref-item">
+          <span class="ref-year">2023</span><strong>Stop re-inventing the wheel: or how ELSA and RRI can align</strong><br>
+          Ryan, M., &amp; Blok, V. · <em>Journal of Responsible Innovation</em>.<br>
+          <a class="inline-link" href="https://doi.org/10.1080/23299460.2023.2196151" target="_blank" rel="noopener">DOI (Taylor &amp; Francis) ↗</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- BAGIAN BESAR II: JOURNEY MENTORING (4 SESI PROGRESIF)                  -->
+  <!-- ===================================================================== -->
+  <div id="part-2" class="major-part active">
+    <div class="part-banner part2">
+      <h2>BAGIAN II — PROGRESI JOURNEY MENTORING PENELITIAN (SESI #1 – #4)</h2>
+      <span>Pilih Tab Sesi di Bawah untuk Membaca Notulensi atau Mengisi Catatan Sesi Berikutnya</span>
+    </div>
+
+    <!-- TAB 4 SESI MENTORING -->
+    <div class="session-tabs" role="tablist" aria-label="Tab 4 Sesi Mentoring">
+      <button class="s-tab active" id="stab-sesi-1" onclick="openSession('sesi-1')">
+        <span>✅ Sesi #1 · 26 Nov 2026</span>
+        <span class="step-status st-done">Selesai</span>
+      </button>
+      <button class="s-tab placeholder-tab" id="stab-sesi-2" onclick="openSession('sesi-2')">
+        <span>⏳ Sesi #2 · Kurasi &amp; HF</span>
+        <span class="step-status st-next">Placeholder</span>
+      </button>
+      <button class="s-tab placeholder-tab" id="stab-sesi-3" onclick="openSession('sesi-3')">
+        <span>🧪 Sesi #3 · Validasi &amp; Draf</span>
+        <span class="step-status st-plan">Placeholder</span>
+      </button>
+      <button class="s-tab placeholder-tab" id="stab-sesi-4" onclick="openSession('sesi-4')">
+        <span>🚀 Sesi #4 · Final &amp; Submit</span>
+        <span class="step-status st-plan">Placeholder</span>
+      </button>
+    </div>
+
+    <!-- PANEL SESI #1 -->
+    <div id="sesi-1" class="session-panel active">
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" onclick="openTab(event, 'semua')">Semua Sub-Bagian Sesi #1</button>
+        <button class="tab-btn" onclick="openTab(event, 'profil')">1. Profil &amp; Tujuan</button>
+        <button class="tab-btn" onclick="openTab(event, 'karya')">2. Inventaris Karya</button>
+        <button class="tab-btn" onclick="openTab(event, 'feedback')">3. Feedback Mentor</button>
+        <button class="tab-btn" onclick="openTab(event, 'aksi')">4. Kendala &amp; Tindak Lanjut</button>
+      </nav>
+
+      <!-- SUB-BAGIAN 1 -->
+      <section id="profil" class="section active">
+        <div class="stat-row">
+          <div class="stat-box">
+            <div class="num">44</div>
+            <div class="lbl">Working Paper Zenodo</div>
+          </div>
+          <div class="stat-box">
+            <div class="num">±1.500</div>
+            <div class="lbl">Total Unduhan Zenodo</div>
+          </div>
+          <div class="stat-box">
+            <div class="num">3</div>
+            <div class="lbl">Paper SSRN (incl. MANUSAKSI-AI)</div>
+          </div>
+          <div class="stat-box">
+            <div class="num">~1,5 Thn</div>
+            <div class="lbl">Otodidak AI Mandiri</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h2>1. Profil Peserta</h2>
+            <ul>
+              <li><strong>Status:</strong> Peneliti independen tanpa afiliasi institusi formal.</li>
+              <li><strong>Latar Belakang:</strong> Usia 55 tahun, lulusan S2, memiliki usaha mandiri.</li>
+              <li><strong>Jejak Belajar AI:</strong> Belajar AI secara otodidak selama ±1,5 tahun terakhir dengan produktivitas karya sangat tinggi.</li>
+              <li><strong>Status Publikasi Saat Ini:</strong> 44 <em>working paper</em> di Zenodo (±1.500 unduhan) dan 3 paper di SSRN (termasuk <em>MANUSAKSI-AI v1.2</em>). <strong>Catatan penting:</strong> seluruhnya belum melalui proses <em>peer review</em>.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>Target &amp; Tujuan Utama</h2>
+            <ul>
+              <li><strong>Karier Akademik:</strong> Membangun rekam jejak dan karier formal sebagai peneliti.</li>
+              <li><strong>Studi Doktoral (S3):</strong> Menempuh S3 jalur riset/publikasi (<em>PhD by Publication</em>) di luar negeri, mengingat keterbatasan dana untuk kuliah reguler.</li>
+              <li><strong>Kontribusi Keilmuan:</strong> Memberikan kontribusi nyata pada isu <strong>"kesadaran" manusia di era AI</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUB-BAGIAN 2 -->
+      <section id="karya" class="section active" style="margin-top:16px;">
+        <div class="card" style="margin-bottom:16px;">
+          <h2>2. Peta Karya &amp; Artefak Eksisting</h2>
+          <div class="grid-2">
+            <div class="card" style="background: var(--surface-2);">
+              <h3>AIRT (Alat Anti-Plagiarisme)</h3>
+              <p>Berupa <em>prompt framework</em> berbasis HTML/JavaScript untuk memeriksa orisinalitas, plagiarisme, dan pengungkapan penggunaan AI pada naskah akademik.</p>
+              <p><strong>Arah Riset:</strong> Dijurnalkan sebagai versi untuk pengguna awam (di luar institusi pengguna Turnitin) dan dijalankan di atas model AI milik sendiri.</p>
+              <a class="inline-link" href="https://gokiantik.github.io" target="_blank" rel="noopener">gokiantik.github.io ↗</a>
+              <div><span class="tag-mini">HTML/JS → Target Python &amp; Jurnal</span></div>
+            </div>
+
+            <div class="card" style="background: var(--surface-2);">
+              <h3>Model KLAI GMB ID-Finance</h3>
+              <p>Hasil <em>fine-tuning</em> model Gemma dengan <strong>27 aturan AI keuangan</strong>.</p>
+              <p><strong>Rencana Berikutnya:</strong> Dilatih ulang dengan aturan akademik/pendidikan.</p>
+              <div><span class="tag-mini warn">Prioritas: Belum Diunggah ke Hugging Face</span></div>
+            </div>
+
+            <div class="card" style="background: var(--surface-2);">
+              <h3>GigiMenyanyiBot &amp; Bot Kloning</h3>
+              <ul>
+                <li>Chatbot Telegram berbasis Python + data Google Sheets.</li>
+                <li>AI berjalan lewat <strong>Ollama di Google Cloud</strong> dengan rotasi beberapa API AI gratis.</li>
+                <li>Dapat dikloning orang awam tanpa coding (mulai ditawarkan dalam format workshop).</li>
+              </ul>
+              <div><span class="tag-mini">Produk Praktis &amp; Workshop</span></div>
+            </div>
+
+            <div class="card" style="background: var(--surface-2);">
+              <h3>Sarinem Chat (Chatbot KDRT)</h3>
+              <p>Chatbot pendamping untuk korban KDRT, terinspirasi dari <em>Sophia Chat</em> dan dilokalkan khusus untuk konteks budaya &amp; layanan Indonesia.</p>
+              <div><span class="tag-mini warn">Butuh Validasi Ahli KDRT untuk Akademik</span></div>
+            </div>
+          </div>
+
+          <div class="card" style="background: var(--surface-2); margin-top:16px;">
+            <h3>Konsep &amp; Landasan Filosofis</h3>
+            <ul>
+              <li><strong>Riset Bahasa ("Lingua"):</strong> LLM bekerja secara probabilistik sehingga menghasilkan <em>noise</em>, sementara setiap manusia mempersepsi bahasa melalui "lensanya" masing-masing.</li>
+              <li><strong>Jendela Johari:</strong> Eksplorasi area <em>unknown</em> secara sadar bersama AI.</li>
+              <li><strong>Draf Buku:</strong> <em>Lingua Hygiene</em>.</li>
+            </ul>
+            <div class="formula-box">
+              <strong>Grand Formula:</strong> &nbsp; (Consciousness × Calculation)<sup>Humanity</sup> &lt; Transcendence
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUB-BAGIAN 3 -->
+      <section id="feedback" class="section active" style="margin-top:16px;">
+        <div class="callout">
+          <strong>Inti Evaluasi Mas Dito (Muhammad Apriandito Arya Saputra):</strong> Basis karya sangat kuat dan konsisten secara filosofis, dengan energi "lapar eksplorasi" yang tinggi. Namun, untuk menembus dunia akademik maupun monetisasi, energi tersebut <strong>wajib dipusatkan ke satu segmen fokus</strong>.
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h2>3. Realitas Akademik &amp; Pilihan Jalur</h2>
+            <ul>
+              <li><strong>Tentukan Prioritas Utama:</strong> Pilih menjadi <em>wirausaha AI</em> (jualan produk/workshop) atau <em>peneliti</em>. Keduanya terlihat sejalan, tetapi menuntut disiplin dan ritme yang berbeda.</li>
+              <li><strong>Dunia Akademik Tidak Fleksibel:</strong>
+                <ol style="margin-top:6px;">
+                  <li>Standar <em>peer review</em> telah mapan puluhan tahun; ide yang terlalu baru atau radikal sering langsung ditolak.</li>
+                  <li>Akademik menuntut <strong>satu topik yang dalam</strong>, bukan banyak topik sekaligus.</li>
+                  <li>Setiap <em>framework</em> wajib dibuktikan dan divalidasi (contoh: Sarinem Chat wajib divalidasi ahli KDRT).</li>
+                </ol>
+              </li>
+              <li><strong>Jalur Linguistik (Opsional):</strong> Jika memilih linguistik, harus tunduk pada kerangka baku (fonetik, morfologi, sintaksis, semantik, pragmatik).</li>
+              <li><strong>Penjagaan Arah:</strong> Berhati-hati agar pemikiran tidak melebar terlalu jauh; tim mentor akan membantu menjaga koridor fokus.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>Roadmap Konkret Jalur Peneliti AI</h2>
+            <ol>
+              <li><strong>Publikasi Model di Hugging Face:</strong> Unggah model (<em>KLAI GMB ID-Finance</em>) lengkap dengan deskripsi model (<em>Model Card</em>) dan contoh penggunaan siap jalan di <strong>Google Colab</strong>.</li>
+              <li><strong>Terbitkan Technical Paper di arXiv:</strong> Susun paper teknis berbasis model/benchmark, meneladani pola <strong>IndoNLU</strong> dan <strong>Cendol</strong>.</li>
+              <li><strong>Bangun Bukti Kredibilitas Terukur:</strong> Jumlah unduhan dan pengguna model di Hugging Face menjadi bukti objektif kredibilitas sebagai peneliti AI independen.</li>
+            </ol>
+            <div class="callout green" style="margin-top:14px; margin-bottom:0;">
+              <strong>Sinergi Pertemuan Bandung (Prof. Hanif):</strong> Membawa tautan model Hugging Face yang sudah aktif + daftar karya terurut akan menjadi modal konkret saat mendiskusikan kolaborasi BRIN/kampus &amp; target jurnal Scopus.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUB-BAGIAN 4 -->
+      <section id="aksi" class="section active" style="margin-top:16px;">
+        <div class="callout rose">
+          <strong>4. Kendala Peserta:</strong> (1) Banyak jurnal mewajibkan <strong>afiliasi institusi</strong> sehingga proses <em>submission</em> tersendat; (2) Peserta menawarkan diri menjadi narasumber di forum mahasiswa agar pola pikirnya dapat dinilai langsung, tidak hanya lewat tulisan.
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h2>Checklist Tindak Lanjut — Pak Hogi (Sesi #1)</h2>
+            <p style="font-size:0.84rem; color:var(--muted);">Centang progres di bawah ini (tersimpan otomatis di browser Anda):</p>
+            <ul class="checklist">
+              <li class="check-item" data-id="s1-task-1">
+                <input type="checkbox" id="cb-s1-1">
+                <div class="check-text">
+                  <strong>Inventarisasi Karya Terurut:</strong><br>
+                  Menyusun dan mengirim daftar karya tulis terurut beserta tautan Zenodo, SSRN, GitHub, dan bot ke Mas Dito (terhubung dengan Bagian III).
+                </div>
+              </li>
+              <li class="check-item" data-id="s1-task-2">
+                <input type="checkbox" id="cb-s1-2">
+                <div class="check-text">
+                  <strong>Rilis Model KLAI ke Hugging Face:</strong><br>
+                  Mengunggah model KLAI GMB ID-Finance ke Hugging Face lengkap dengan deskripsi model (<em>Model Card</em>) dan notebook Google Colab.
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2>Tindak Lanjut — Mentor (Mas Dito)</h2>
+            <ul>
+              <li><strong>Kurasi &amp; Seleksi Karya Matang:</strong> Membaca daftar karya Pak Hogi untuk memilih naskah paling matang dan menentukan bidang akademik/jurnal yang paling tidak resisten terhadap gaya tulisan Pak Hogi.</li>
+              <li><strong>Pendampingan Publikasi:</strong> Membantu pemetaan dan pendampingan menuju jurnal <em>peer-reviewed</em>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PANEL SESI #2 (PLACEHOLDER) -->
+    <div id="sesi-2" class="session-panel">
+      <div class="card dashed">
+        <div class="badge-row">
+          <span class="badge gold">Placeholder · Sesi #2 dari 4</span>
+          <span class="badge purple">Fokus: Kurasi Karya, Hugging Face &amp; Pemilihan 1 Topik Inti</span>
+        </div>
+        <h2>Sesi #2 — Kurasi Naskah Paling Matang &amp; Rilis Model Terbuka</h2>
+        <p>Ruang pencatatan untuk Sesi #2. Isian tersimpan otomatis di browser lokal Anda.</p>
+
+        <div class="ph-meta-grid">
+          <div class="ph-field">
+            <label for="s2-date">Tanggal &amp; Jam Sesi #2</label>
+            <input class="ph-input" id="s2-date" data-save="s2-date" placeholder="Contoh: Kamis, 3 Desember 2026 · 19.30 WIB">
+          </div>
+          <div class="ph-field">
+            <label for="s2-mentor">Mentor Sesi #2</label>
+            <input class="ph-input" id="s2-mentor" data-save="s2-mentor" value="Muhammad Apriandito Arya Saputra (Mas Dito)">
+          </div>
+          <div class="ph-field">
+            <label for="s2-video">Tautan Rekaman Zoom / Canva</label>
+            <input class="ph-input" id="s2-video" data-save="s2-video" placeholder="Tempel URL rekaman Sesi #2 di sini...">
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card" style="background: var(--surface-2);">
+            <h3>Agenda &amp; Target Evaluasi Sesi #2</h3>
+            <ul>
+              <li>Review <strong>daftar inventaris karya terurut</strong> (Bagian III).</li>
+              <li>Audit kesiapan unggahan <strong>Model KLAI GMB ID-Finance</strong> di Hugging Face + notebook Google Colab.</li>
+              <li>Menentukan <strong>1 topik riset paling matang</strong> dengan resistensi <em>peer-review</em> terendah.</li>
+              <li>Pemetaan awal target publikasi (arXiv technical paper vs. jurnal terindeks Scopus).</li>
+            </ul>
+          </div>
+
+          <div class="card" style="background: var(--surface-2);">
+            <h3>Checklist Persiapan &amp; Output Sesi #2</h3>
+            <ul class="checklist">
+              <li class="check-item" data-id="s2-task-1">
+                <input type="checkbox">
+                <div class="check-text">Tautan Model KLAI di Hugging Face &amp; Google Colab sudah aktif dan diuji.</div>
+              </li>
+              <li class="check-item" data-id="s2-task-2">
+                <input type="checkbox">
+                <div class="check-text">1 naskah/topik utama telah dipilih dan disepakati bersama mentor.</div>
+              </li>
+              <li class="check-item" data-id="s2-task-3">
+                <input type="checkbox">
+                <div class="check-text">Bidang keilmuan &amp; daftar pendek target jurnal ditetapkan.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top:16px;">
+          <div class="ph-field">
+            <label for="s2-notes">Notulensi &amp; Poin Diskusi Sesi #2</label>
+            <textarea class="ph-textarea" id="s2-notes" data-save="s2-notes" placeholder="Catat poin evaluasi karya, keputusan topik tunggal, dan masukan Mas Dito di sini..."></textarea>
+          </div>
+          <div class="ph-field">
+            <label for="s2-action">Tindak Lanjut Menuju Sesi #3</label>
+            <textarea class="ph-textarea" id="s2-action" data-save="s2-action" placeholder="Catat tugas Pak Hogi dan langkah pendampingan mentor menuju Sesi #3..."></textarea>
+          </div>
+        </div>
+        <span class="save-hint">💾 Catatan tersimpan otomatis di browser lokal Anda.</span>
+      </div>
+    </div>
+
+    <!-- PANEL SESI #3 (PLACEHOLDER) -->
+    <div id="sesi-3" class="session-panel">
+      <div class="card dashed">
+        <div class="badge-row">
+          <span class="badge gold">Placeholder · Sesi #3 dari 4</span>
+          <span class="badge purple">Fokus: Metodologi, Validasi Empiris &amp; Struktur Paper</span>
+        </div>
+        <h2>Sesi #3 — Pengembangan Manuskrip, Data &amp; Validasi Metodologis</h2>
+        <p>Ruang pencatatan untuk Sesi #3. Menjembatani kerangka pemikiran MHB ke dalam standar struktur artikel ilmiah <em>peer-reviewed</em> yang teruji secara empiris.</p>
+
+        <div class="ph-meta-grid">
+          <div class="ph-field">
+            <label for="s3-date">Tanggal &amp; Jam Sesi #3</label>
+            <input class="ph-input" id="s3-date" data-save="s3-date" placeholder="Contoh: Kamis, 10 Desember 2026 · 19.30 WIB">
+          </div>
+          <div class="ph-field">
+            <label for="s3-mentor">Mentor Sesi #3</label>
+            <input class="ph-input" id="s3-mentor" data-save="s3-mentor" value="Muhammad Apriandito Arya Saputra (Mas Dito)">
+          </div>
+          <div class="ph-field">
+            <label for="s3-video">Tautan Rekaman Zoom / Canva</label>
+            <input class="ph-input" id="s3-video" data-save="s3-video" placeholder="Tempel URL rekaman Sesi #3 di sini...">
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card" style="background: var(--surface-2);">
+            <h3>Agenda &amp; Target Evaluasi Sesi #3</h3>
+            <ul>
+              <li>Review <strong>draf manuskrip</strong> (Abstrak, Pendahuluan, Tinjauan Pustaka / <em>Research Gap</em>, Metodologi).</li>
+              <li>Pengecekan bukti validasi (<em>benchmark</em> model KLAI, uji empiris AIRT, atau analisis data SocialX Big Data).</li>
+              <li>Audit gaya penulisan agar sesuai register akademik &amp; meminimalkan risiko <em>desk-reject</em>.</li>
+              <li>Sinkronisasi temuan dengan persiapan silaturahmi kolaborasi <strong>Prof. Hanif (Bandung)</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="background: var(--surface-2);">
+            <h3>Checklist Persiapan &amp; Output Sesi #3</h3>
+            <ul class="checklist">
+              <li class="check-item" data-id="s3-task-1">
+                <input type="checkbox">
+                <div class="check-text">Kerangka lengkap &amp; draf bagian Metodologi/Eksperimen selesai ditinjau.</div>
+              </li>
+              <li class="check-item" data-id="s3-task-2">
+                <input type="checkbox">
+                <div class="check-text">Data pengujian / metrik evaluasi (atau validasi ahli) terdokumentasi rapi.</div>
+              </li>
+              <li class="check-item" data-id="s3-task-3">
+                <input type="checkbox">
+                <div class="check-text">Daftar pustaka &amp; transparansi penggunaan AI (MANUSAKSI-AI) selaras pedoman jurnal.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top:16px;">
+          <div class="ph-field">
+            <label for="s3-notes">Notulensi &amp; Feedback Teknis Sesi #3</label>
+            <textarea class="ph-textarea" id="s3-notes" data-save="s3-notes" placeholder="Catat revisi metodologi, validasi data, dan catatan gaya penulisan di sini..."></textarea>
+          </div>
+          <div class="ph-field">
+            <label for="s3-action">Tindak Lanjut Menuju Sesi #4 (Final)</label>
+            <textarea class="ph-textarea" id="s3-action" data-save="s3-action" placeholder="Catat langkah finalisasi manuskrip menuju Sesi #4..."></textarea>
+          </div>
+        </div>
+        <span class="save-hint">💾 Catatan tersimpan otomatis di browser lokal Anda.</span>
+      </div>
+    </div>
+
+    <!-- PANEL SESI #4 (PLACEHOLDER) -->
+    <div id="sesi-4" class="session-panel">
+      <div class="card dashed">
+        <div class="badge-row">
+          <span class="badge gold">Placeholder · Sesi #4 dari 4 (Penutup Program 1 Bulan)</span>
+          <span class="badge green">Fokus: Finalisasi Submission, Afiliasi &amp; Roadmap S3</span>
+        </div>
+        <h2>Sesi #4 — Finalisasi Paper, Strategi Submit &amp; Roadmap Pasca-Mentoring</h2>
+        <p>Ruang pencatatan untuk Sesi #4 sebagai tonggak penutup program 1 bulan SOSIALX sekaligus gerbang menuju publikasi <em>peer-reviewed</em> dan studi S3.</p>
+
+        <div class="ph-meta-grid">
+          <div class="ph-field">
+            <label for="s4-date">Tanggal &amp; Jam Sesi #4</label>
+            <input class="ph-input" id="s4-date" data-save="s4-date" placeholder="Contoh: Kamis, 17 Desember 2026 · 19.30 WIB">
+          </div>
+          <div class="ph-field">
+            <label for="s4-mentor">Mentor Sesi #4</label>
+            <input class="ph-input" id="s4-mentor" data-save="s4-mentor" value="Muhammad Apriandito Arya Saputra (Mas Dito)">
+          </div>
+          <div class="ph-field">
+            <label for="s4-video">Tautan Rekaman Zoom / Canva</label>
+            <input class="ph-input" id="s4-video" data-save="s4-video" placeholder="Tempel URL rekaman Sesi #4 di sini...">
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card" style="background: var(--surface-2);">
+            <h3>Agenda &amp; Target Evaluasi Sesi #4</h3>
+            <ul>
+              <li><em>Final check</em> manuskrip siap <em>submit</em> (arXiv technical paper &amp; jurnal terindeks Scopus).</li>
+              <li>Solusi konkret kolom <strong>Afiliasi Institusi</strong> (kolaborasi BRIN / perguruan tinggi / mitra riset).</li>
+              <li>Evaluasi metrik traksi awal model di <strong>Hugging Face</strong> &amp; strategi diseminasi akademik.</li>
+              <li>Penyusunan peta jalan jangka panjang <strong>S3 jalur riset/publikasi (<em>PhD by Publication</em>)</strong>.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="background: var(--surface-2);">
+            <h3>Checklist Kelulusan &amp; Target Akhir Program</h3>
+            <ul class="checklist">
+              <li class="check-item" data-id="s4-task-1">
+                <input type="checkbox">
+                <div class="check-text">Minimal 1 paper riset final siap <em>submit</em> (atau telah terunggah di arXiv / jurnal).</div>
+              </li>
+              <li class="check-item" data-id="s4-task-2">
+                <input type="checkbox">
+                <div class="check-text">Model KLAI terpublikasi di Hugging Face lengkap dengan dokumentasi &amp; Colab.</div>
+              </li>
+              <li class="check-item" data-id="s4-task-3">
+                <input type="checkbox">
+                <div class="check-text">Jalur afiliasi kelembagaan &amp; rencana publikasi lanjutan menuju S3 terpetakan.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top:16px;">
+          <div class="ph-field">
+            <label for="s4-notes">Notulensi Akhir &amp; Evaluasi 4 Sesi</label>
+            <textarea class="ph-textarea" id="s4-notes" data-save="s4-notes" placeholder="Catat rangkuman capaian 1 bulan mentoring dan rekomendasi akhir mentor..."></textarea>
+          </div>
+          <div class="ph-field">
+            <label for="s4-action">Roadmap 2027 (Publikasi &amp; PhD by Publication)</label>
+            <textarea class="ph-textarea" id="s4-action" data-save="s4-action" placeholder="Catat target publikasi berikutnya, kolaborasi BRIN/kampus, dan langkah pendaftaran S3..."></textarea>
+          </div>
+        </div>
+        <span class="save-hint">💾 Catatan tersimpan otomatis di browser lokal Anda.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- BAGIAN BESAR III: INVENTARIS SEMUA THOUGHT MHB (19 CHANNEL LIGHTHOUSE) -->
+  <!-- ===================================================================== -->
+  <div id="part-3" class="major-part active">
+    <div class="part-banner part3">
+      <h2>BAGIAN III — INVENTARIS THOUGHT MHB: LIGHTHOUSE AKADEMIK &amp; POPULAR</h2>
+      <span>19 Channel Terpetakan · Setiap Channel Memiliki Halaman / Section Daftar URL Sendiri</span>
+    </div>
+
+    <!-- DUAL PEN NAME ARCHITECTURE -->
+    <div class="penname-grid">
+      <div class="pen-card akad">
+        <div>
+          <div class="pen-lbl">Nama Pena · Ranah Akademik</div>
+          <div class="pen-name">Go Kian Tik</div>
+          <div style="font-size:0.8rem; color:var(--muted);">Non Peer Review (4) + GitHub Pages (7) = 11 Lighthouse Akademik</div>
+        </div>
+        <span class="badge">Akademik</span>
+      </div>
+      <div class="pen-card pop">
+        <div>
+          <div class="pen-lbl">Nama Pena · Ranah Popular</div>
+          <div class="pen-name">Mbah Hogi Bejo</div>
+          <div style="font-size:0.8rem; color:var(--muted);">Popular Reading (7) + YouTube (1) = 8 Lighthouse Popular</div>
+        </div>
+        <span class="badge gold">Popular</span>
+      </div>
+    </div>
+
+    <!-- DIREKTORI CHANNEL (KLIK SALAH SATU UNTUK BUKA PAGE/SECTION CHANNELNYA) -->
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+        <h2 style="margin:0;">🗂 Direktori Channel / Lighthouse (Klik Channel untuk Membuka Page Daftar URL-nya)</h2>
+        <span class="tag-mini ok">Total: 19 Channel Siap Diisi</span>
+      </div>
+
+      <div class="lh-group-title">🏛 1. Lighthouse Akademik — Non Peer Review (Go Kian Tik)</div>
+      <div class="channel-grid" id="grid-akad-npr"></div>
+
+      <div class="lh-group-title gh">💻 2. Lighthouse Akademik — GitHub Pages (Go Kian Tik)</div>
+      <div class="channel-grid" id="grid-akad-gh"></div>
+
+      <div class="lh-group-title pop">💡 3. Lighthouse Popular Reading &amp; YouTube (Mbah Hogi Bejo)</div>
+      <div class="channel-grid" id="grid-pop"></div>
+    </div>
+
+    <!-- DEDICATED PAGE / SECTION UNTUK CHANNEL YANG DIPILIH -->
+    <div id="channel-page" class="channel-page-box">
+      <div class="cp-header">
+        <div>
+          <div class="badge-row" id="cp-badges" style="margin-bottom:6px;"></div>
+          <h3 id="cp-title">Pilih salah satu channel di atas</h3>
+          <div id="cp-url-wrap"></div>
+          <div id="cp-note-wrap" style="margin-top:6px;"></div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a id="cp-visit-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener">Buka Channel Utama ↗</a>
+        </div>
+      </div>
+
+      <p style="font-size:0.88rem; color:var(--muted); margin-top:0;">
+        Daftar URL / karya spesifik pada channel ini (<em>placeholder</em> terstruktur — Anda dapat menambahkan daftar tautan satu per satu dan tersimpan otomatis di browser):
+      </p>
+
+      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:10px;">
+        <input class="ph-input" id="ch-search" placeholder="🔍 Cari judul / DOI / tahun / status di channel ini..." oninput="filterChannelRows()" style="max-width:420px;">
+        <span id="ch-filter-count" style="font-size:0.8rem; color:var(--muted);"></span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 6%;">No</th>
+              <th style="width: 34%;">Judul Karya / Halaman / Episode</th>
+              <th style="width: 24%;">Klaster / Catatan</th>
+              <th style="width: 14%;">Status / Tanggal</th>
+              <th style="width: 22%;">URL Tautan &amp; Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="cp-tbody"></tbody>
+        </table>
+      </div>
+
+      <!-- FORM TAMBAH URL KHUSUS CHANNEL AKTIF -->
+      <div class="inv-form">
+        <div>
+          <label for="ch-in-title">Judul Karya / Artikel / Repo</label>
+          <input class="ph-input" id="ch-in-title" placeholder="Judul spesifik...">
+        </div>
+        <div>
+          <label for="ch-in-note">Klaster / Catatan Singkat</label>
+          <input class="ph-input" id="ch-in-note" placeholder="Misal: Grand Formula / AIRT / Ep. 1">
+        </div>
+        <div>
+          <label for="ch-in-status">Status / Tanggal</label>
+          <input class="ph-input" id="ch-in-status" placeholder="Misal: DOI / Live / Nov 2026">
+        </div>
+        <div>
+          <label for="ch-in-url">URL Link Spesifik</label>
+          <input class="ph-input" id="ch-in-url" placeholder="https://...">
+        </div>
+        <div>
+          <button class="btn btn-gold" style="width:100%; justify-content:center;" onclick="addChannelUrl()">+ Tambah URL ke Channel Ini</button>
+        </div>
+      </div>
+      <span class="save-hint">💾 Daftar URL per channel tersimpan otomatis di browser lokal Anda (siap diekspor / dibekukan ke versi HTML berikutnya).</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- BAGIAN BESAR IV: DAFTAR PRODUK DIGITAL & ARTEFAK AKSI MHB              -->
+  <!-- ===================================================================== -->
+  <div id="part-4" class="major-part active">
+    <div class="part-banner part4">
+      <h2>BAGIAN IV — DAFTAR PRODUK DIGITAL &amp; ARTEFAK AKSI MHB</h2>
+      <span>Living Proof dari Grand Formula dalam Wujud Aplikasi, Bot &amp; Model AI</span>
+    </div>
+
+    <div class="callout green">
+      <strong>Fungsi Bagian IV:</strong> Memetakan seluruh produk digital nyata karya Mbah Hogi Bejo (Go Kian Tik) — mulai dari aplikasi krisis berbasis empati, alat audit orisinalitas akademik, model AI lokal, hingga bot otomasi tanpa coding. Daftar ini dapat terus ditambah lewat formulir di bawahnya.
+    </div>
+
+    <div class="prod-grid" id="prod-grid"></div>
+
+    <div class="card dashed">
+      <h3>+ Tambah Produk Digital Baru</h3>
+      <div class="inv-form" style="margin-top:8px;">
+        <div>
+          <label for="pr-name">Nama Produk Digital</label>
+          <input class="ph-input" id="pr-name" placeholder="Contoh: Lingua Hygiene App...">
+        </div>
+        <div>
+          <label for="pr-cat">Kategori / Stack</label>
+          <input class="ph-input" id="pr-cat" placeholder="HTML / Python / Gemma / Telegram">
+        </div>
+        <div>
+          <label for="pr-status">Status</label>
+          <input class="ph-input" id="pr-status" placeholder="Live / Prototype / Beta">
+        </div>
+        <div>
+          <label for="pr-url">URL Akses / Demo</label>
+          <input class="ph-input" id="pr-url" placeholder="https://...">
+        </div>
+        <div style="grid-column: 1 / -1;">
+          <label for="pr-desc">Deskripsi Singkat &amp; Nilai Manfaat</label>
+          <input class="ph-input" id="pr-desc" placeholder="Jelaskan fungsi utama produk digital ini...">
+        </div>
+        <div>
+          <button class="btn btn-primary" style="width:100%; justify-content:center;" onclick="addDigitalProduct()">+ Simpan Produk Digital</button>
+        </div>
+      </div>
+      <span class="save-hint">💾 Produk digital tambahan tersimpan otomatis di browser lokal Anda dan ikut tercetak saat klik Cetak / Simpan PDF.</span>
+    </div>
+  </div>
+
+  <footer>
+    <span>Mentoring Penelitian SOSIALX (4 Sesi) &amp; 19 Lighthouse MHB · Versi 1.8 · Mulai 28 Nov 2026</span>
+    <span>NEON Gemini (paid tier) AI Pro · karuniadepok@gmail.com</span>
+  </footer>
+</div>
+
+<!-- LIGHTBOX MODAL -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img" src="" alt="Preview Gambar">
+</div>
+
+<script>
+  // =========================================================================
+  // DATA 19 CHANNEL / LIGHTHOUSE MHB
+  // =========================================================================
+  const CHANNELS = [
+  {
+    "id": "akad-zenodo",
+    "group": "akad-npr",
+    "category": "Lighthouse Akademik · Non Peer Review",
+    "pen": "Go Kian Tik",
+    "name": "1. Zenodo (CERN)",
+    "url": "https://zenodo.org/communities/chiefhumanityofficer/",
+    "note": "47 Rekaman DOI Lengkap Zenodo (10 Mar – 25 Nov 2026 · 100% Ber-DOI Aktif · Komunitas chiefhumanityofficer)",
+    "defaults": [
+      {
+        "title": "Lensa Audit Realitas Ganda: Kejernihan Berdaulat Melampaui Simulasi AI 99,9% Menyerupai Manusia Melalui Grand Formula, Keterbatasan Ekologis, dan Estafet-Tuhan (Version 1.0)",
+        "note": "Preprint (v1.0) · Dekonstruksi ilusi 99,9% human-like (1/360+1/360+358/360), protokol ZIP (Grand Formula + Syair 1.000 Topeng), Estafet-Tuhan · DOI: 10.5281/zenodo.24531426",
+        "status": "2026-11-25",
+        "url": "https://doi.org/10.5281/zenodo.24531426"
+      },
+      {
+        "title": "MAP-TM: A Proposed Methodological Framework for Multi-AI Probabilistic Trajectory Mapping (Version 0.1)",
+        "note": "Working paper (v0.1) · Multi-LLM orchestration pada Johari Frontier, 5 kondisi pilot & hipotesis falsifiable · DOI: 10.5281/zenodo.24048468",
+        "status": "2026-11-08",
+        "url": "https://doi.org/10.5281/zenodo.24048468"
+      },
+      {
+        "title": "MANUSAKSI-AI v1.1: A Human-Authenticated Framework for Documenting Human–AI Interaction, Emergent Experience, and Human–AI Lexicon (Version 1.1)",
+        "note": "Working paper (v1.1) · Epistemic distinction (AI generates, Human authenticates), Human Authentication Gate, Kamus Manusaksi-AI · DOI: 10.5281/zenodo.22165508",
+        "status": "2026-08-30",
+        "url": "https://doi.org/10.5281/zenodo.22165508"
+      },
+      {
+        "title": "MANUSAKSI-AI v1.0: A Human-Authenticated Framework for Documenting Human–AI Interaction, Emergent Experience, and Human–AI Lexicon (Version 1.0)",
+        "note": "Working paper / Journal article (v1.0) · Versi awal kerangka MANUSAKSI-AI & Kamus Manusaksi-AI · DOI: 10.5281/zenodo.22157501",
+        "status": "2026-08-29",
+        "url": "https://doi.org/10.5281/zenodo.22157501"
+      },
+      {
+        "title": "The 6-Question AI Experiment: A Parent Guide for Family Learning, Critical Thinking, and Responsible AI Use (Version 1.0)",
+        "note": "Preprint (v1.0) · Panduan orang tua & keluarga untuk berpikir kritis bersama AI · DOI: 10.5281/zenodo.21431490",
+        "status": "2026-07-18",
+        "url": "https://doi.org/10.5281/zenodo.21431490"
+      },
+      {
+        "title": "TWO DOORS TO THE UNKNOWN: Sadar Jagat Raya and Inspirasi Kognitif as Parallel Pathways in the Johari Frontier (Version 2.0)",
+        "note": "Preprint (v2.0) · Co-author: Lie, P. S. · Dao Yin Shu (TSM-XYP) & dialog Human–AI pada Johari Frontier · DOI: 10.5281/zenodo.21370369",
+        "status": "2026-07-15",
+        "url": "https://doi.org/10.5281/zenodo.21370369"
+      },
+      {
+        "title": "Sovereignty Gap: When Decision Power Does Not Meet Consequence Ownership — A Data-Driven Reflection on Indonesian Women (Version 1.0)",
+        "note": "Other (v1.0) · Integrasi data BPS, Komnas Perempuan, BP2MI, BI, World Bank, UI FSFI-6 & analisis Sophia.chat · DOI: 10.5281/zenodo.19978064",
+        "status": "2026-05-02",
+        "url": "https://doi.org/10.5281/zenodo.19978064"
+      },
+      {
+        "title": "Sarinem.chat v1.2: Two Technologies, One Mission — HTML State Machine & Gemini Opal GEM as Dual Architecture for Indonesian KDRT Companion AI (Version 1.2)",
+        "note": "Other (v1.2) · Dual-architecture AI pendamping KDRT Indonesia, 6 sistem AI + Neuroscience Layer & Hawkins LoC · DOI: 10.5281/zenodo.19945231",
+        "status": "2026-05-01",
+        "url": "https://doi.org/10.5281/zenodo.19945231"
+      },
+      {
+        "title": "Sarinem.chat: A Living Proof of the CHO Grand Formula (Version 1.0)",
+        "note": "Other (v1.0) · Single-file HTML privacy-first AI pendamping KDRT, dikembangkan via AIRT v4.1 (5-AI red teaming) · DOI: 10.5281/zenodo.19938363",
+        "status": "2026-05-01",
+        "url": "https://doi.org/10.5281/zenodo.19938363"
+      },
+      {
+        "title": "Structural Invariance Under Cross-Lingual Mirror Scripts: A Dual-Validation Framework: VITT × AIRT (Version 1.0)",
+        "note": "Other (v1.0) · Co-author: Mushtaque, A. R. · Forensik kaligrafi (VITT) × audit makna probabilistik (AIRT); Integrity = Form × Meaning · DOI: 10.5281/zenodo.19914953",
+        "status": "2026-04-30",
+        "url": "https://doi.org/10.5281/zenodo.19914953"
+      },
+      {
+        "title": "From E = mc² to Sovereign Consequence Architecture (Version 1.0)",
+        "note": "Other (v1.0) · Versi EN · Sovereign Consequence Architecture (SCA), Grand Formula & Sovereignty Gap · DOI: 10.5281/zenodo.19767584",
+        "status": "2026-04-25",
+        "url": "https://doi.org/10.5281/zenodo.19767584"
+      },
+      {
+        "title": "Dari E = mc² menuju Sovereign Consequence Architecture: Sebuah Refleksi tentang Kesadaran, Kalkulasi, dan Tanggung Jawab Manusia (Version 1.0)",
+        "note": "Other (v1.0) · Versi ID · Representasi arsitektural kesadaran konsekuensi & tata kelola AI · DOI: 10.5281/zenodo.19767013",
+        "status": "2026-04-25",
+        "url": "https://doi.org/10.5281/zenodo.19767013"
+      },
+      {
+        "title": "THE SOVEREIGN ONE: Human Sovereignty in the Pentadrant Ecosystem and the Global Scale Calculator of Meaning (Version 1.0)",
+        "note": "Other (v1.0) · Pentadrant (ESBI+G), 8 Johari Panels, 6-layer AI estafet · UN OSW 2026 · DOI: 10.5281/zenodo.19670692",
+        "status": "2026-04-21",
+        "url": "https://doi.org/10.5281/zenodo.19670692"
+      },
+      {
+        "title": "From Laggard to Dignity: A CHO Open Source Framework for Closing the Humanity Gap (Version 1.0)",
+        "note": "Other (v1.0) · 6 civilizational gaps, Ep.2 & Depok Food Court dataset · UN OSW 2026 · DOI: 10.5281/zenodo.19666723",
+        "status": "2026-04-20",
+        "url": "https://doi.org/10.5281/zenodo.19666723"
+      },
+      {
+        "title": "When Intelligence Creates Error: Inconsistency, Over-Reasoning & Sycophantic Confabulation in Multimodal AI (Version 2.0)",
+        "note": "Other (v2.0) · Cycle 3 studi halusinasi visual Gemini, Sycophantic Confabulation & 5-AI relay · DOI: 10.5281/zenodo.19652715",
+        "status": "2026-04-19",
+        "url": "https://doi.org/10.5281/zenodo.19652715"
+      },
+      {
+        "title": "VISUAL HALLUCINATION IN A PAID AI SYSTEM: A Documented Case of Multimodal Confabulation by Gemini AI Plus (Version 1.0)",
+        "note": "Other (v1.0) · Dokumentasi kasus fabrikasi data finansial multimodal pada Gemini AI Plus · DOI: 10.5281/zenodo.19638646",
+        "status": "2026-04-18",
+        "url": "https://doi.org/10.5281/zenodo.19638646"
+      },
+      {
+        "title": "AIRT MLP Career Readiness v1.9: A Framework for Human-AI Cognitive Alignment in Career Transition and Workforce Relevance (Version 1.0)",
+        "note": "Other (v1.0) · Flow–Grow–Glow, Walking Books Philosophy, transisi FEU ke Sovereign Narrative Architect · DOI: 10.5281/zenodo.19609064",
+        "status": "2026-04-16",
+        "url": "https://doi.org/10.5281/zenodo.19609064"
+      },
+      {
+        "title": "Testing the Calculator: Abrahamic Moral Wisdom as a Benchmark for AI Humanity Alignment (Version 1.0)",
+        "note": "Other (v1.0) · Dilema moral 3.000+ tahun tradisi Abrahamik sebagai tolok ukur alignment AI · DOI: 10.5281/zenodo.19490279",
+        "status": "2026-04-10",
+        "url": "https://doi.org/10.5281/zenodo.19490279"
+      },
+      {
+        "title": "AIRT::The Master Leveling Prompt: A Front-End User Methodology for Human-AI Cognitive Coherence Across Platforms (Version 1.0)",
+        "note": "Other (v1.0) · Metodologi MLP (v1.0–v1.9) lintas 5 platform AI dari perspektif Front-End User · DOI: 10.5281/zenodo.19484926",
+        "status": "2026-04-09",
+        "url": "https://doi.org/10.5281/zenodo.19484926"
+      },
+      {
+        "title": "AIRT Anti-Plagiarism Prompt: Front End User Sovereign Integrity (Version 1.0)",
+        "note": "Other (v1.0) · Protokol AIRT v4.1 (Book Smart, Street Smart, Unifying Principles), pemisahan deklarasi AIGC · DOI: 10.5281/zenodo.19406428",
+        "status": "2026-04-03",
+        "url": "https://doi.org/10.5281/zenodo.19406428"
+      },
+      {
+        "title": "From Formula to the Field: Implementation Protocol of the Open Source CHO Framework (Version 1.0)",
+        "note": "Other (v1.0) · Protocol CHO v1.0 (QSI, AI Epistemic Capacity Matrix, ASI), studi kasus Semarang/Jakarta/NTT · DOI: 10.5281/zenodo.19322063",
+        "status": "2026-03-29",
+        "url": "https://doi.org/10.5281/zenodo.19322063"
+      },
+      {
+        "title": "Semesta Digital sebagai Tanah Higienis: Mobilitas Kuadran ESBI/G, Osmosis Kognitif Lingua AI, dan Pergeseran Personal dari Ruwet ke Genah (Version 1.0)",
+        "note": "Other (v1.0) · Model ESBI/G, 70/30 Dual Semesta, hipotesis Osmosis Kognitif & Cognitive Vacancy · DOI: 10.5281/zenodo.19314861",
+        "status": "2026-03-29",
+        "url": "https://doi.org/10.5281/zenodo.19314861"
+      },
+      {
+        "title": "Titik Buta Berdaulat: LMC Mindset, Cognitive Vacancy, dan Paradoks Pengetahuan Diri di Era AI (Version 1.0)",
+        "note": "Other (v1.0) · LMC Mindset, Cognitive Vacancy, Pentadrant E-S-B-I-G, Grand Formula 2 & 3 · DOI: 10.5281/zenodo.19265764",
+        "status": "2026-03-28",
+        "url": "https://doi.org/10.5281/zenodo.19265764"
+      },
+      {
+        "title": "Women's Sovereignty Across Culture and Technology: From Family, Pretty Woman, Kupu-Kupu Malam, to the Digital Space (Version 1.0)",
+        "note": "Other (v1.0) · Versi EN · Kerangka lintas budaya & teknologi menuju kedaulatan perempuan + Sophia AI · DOI: 10.5281/zenodo.19255300",
+        "status": "2026-03-27",
+        "url": "https://doi.org/10.5281/zenodo.19255300"
+      },
+      {
+        "title": "Sovereignty Perempuan dalam Lintas Budaya dan Teknologi: Dari Keluarga, Pretty Woman, Kupu-Kupu Malam, hingga Ruang Digital (Version 1.0)",
+        "note": "Other (v1.0) · Versi ID · Reparasi, rehabilitasi & kedaulatan penuh perempuan lintas medium · DOI: 10.5281/zenodo.19246430",
+        "status": "2026-03-27",
+        "url": "https://doi.org/10.5281/zenodo.19246430"
+      },
+      {
+        "title": "BAHASA DIRI Dari Neurosains Hingga Keabadian (Version 1.0)",
+        "note": "Book chapter (v1.0) · Metadata & materi pra-publikasi buku 19 perspektif asal-usul ujaran manusia · DOI: 10.5281/zenodo.19219823",
+        "status": "2026-03-25",
+        "url": "https://doi.org/10.5281/zenodo.19219823"
+      },
+      {
+        "title": "The 'Ribet' Breakthrough: How a Complex User Session Pushed Our LLM to New Frontiers of Abstraction (Version 1.0)",
+        "note": "Other (v1.0) · Studi kasus dialog kompleks Mbah Hogi Bejo dengan DeepSeek (cross-domain conceptual blending) · DOI: 10.5281/zenodo.19182106",
+        "status": "2026-03-23",
+        "url": "https://doi.org/10.5281/zenodo.19182106"
+      },
+      {
+        "title": "More Than Intelligence: Consciousness as the Exponent — A CHO Response to Day 14 (Version 1.2)",
+        "note": "Other (v1.2) · Versi EN · Respons CHO atas Hari 14 Meriel Batterley, 4 Filter Kualitas FEU · DOI: 10.5281/zenodo.19161186",
+        "status": "2026-03-22",
+        "url": "https://doi.org/10.5281/zenodo.19161186"
+      },
+      {
+        "title": "Lebih dari Kecerdasan: Kesadaran sebagai Eksponen — Respons CHO atas Hari 14 (Version 1.2)",
+        "note": "Other (v1.2) · Versi ID · Kecerdasan tanpa kesadaran sebagai eksponen, Ubuntu & 1/360 · DOI: 10.5281/zenodo.19035663",
+        "status": "2026-03-22",
+        "url": "https://doi.org/10.5281/zenodo.19035663"
+      },
+      {
+        "title": "From Meta-Bias to the Mirror: The Most Relevant Probability Uncomfortable AI Truths — Days 11, 12 & 13 (Version 2.0)",
+        "note": "Other (v2.0) · Versi EN · Meta-Bias, Soul Document & Consciousness as weapon control · DOI: 10.5281/zenodo.19044158",
+        "status": "2026-03-22",
+        "url": "https://doi.org/10.5281/zenodo.19044158"
+      },
+      {
+        "title": "Dari Meta-Bias ke Cermin Probabilitas Paling Relevan 14 Hari Kebenaran AI yang Tidak Nyaman — Hari 11, 12 & 13 (Version 2.0)",
+        "note": "Other (v2.0) · Versi ID · Analisis Meta-Bias, Dokumen Jiwa & kendali senjata AI · DOI: 10.5281/zenodo.19158062",
+        "status": "2026-03-22",
+        "url": "https://doi.org/10.5281/zenodo.19158062"
+      },
+      {
+        "title": "Kupu-Kupu Malam dan Sovereignty Gap: Siapa yang Menanggung Konsekuensi Tanpa Memegang Pilihan? (Version 1.1)",
+        "note": "Other (v1.1) · Versi ID · Operasionalisasi variabel Humanity dalam Grand Formula · DOI: 10.5281/zenodo.19083359",
+        "status": "2026-03-22",
+        "url": "https://doi.org/10.5281/zenodo.19083359"
+      },
+      {
+        "title": "Kupu-Kupu Malam dan Sovereignty Gap: Siapa yang Menanggung Konsekuensi Tanpa Memegang Pilihan? (Version 1.0)",
+        "note": "Other (v1.0) · Versi ID awal · Operasionalisasi variabel Humanity dalam Grand Formula · DOI: 10.5281/zenodo.19152987",
+        "status": "2026-03-22",
+        "url": "https://doi.org/10.5281/zenodo.19152987"
+      },
+      {
+        "title": "Kupu-Kupu Malam and the Sovereignty Gap: Who Bears the Consequence Without Holding the Choice? (Version 1.0)",
+        "note": "Other (v1.0) · Versi EN · Studi kasus fenomenologis Sovereignty Gap & eksponen Humanity · DOI: 10.5281/zenodo.19152827",
+        "status": "2026-03-22",
+        "url": "https://doi.org/10.5281/zenodo.19152827"
+      },
+      {
+        "title": "GIGO and the Human Processor: A Chief Humanity Officer Review (Version 1.1)",
+        "note": "Other (v1.1) · Peer review atas seri 10 hari Meriel B. (AI.MIRROR), integrasi Wisdom Gap & Grand Formula · DOI: 10.5281/zenodo.19115919",
+        "status": "2026-03-20",
+        "url": "https://doi.org/10.5281/zenodo.19115919"
+      },
+      {
+        "title": "GIGO and the Human Processor: A CHO Review (Version 1.0)",
+        "note": "Other (v1.0) · Versi awal review CHO atas seri 10 hari Meriel B. (Ep.19) · DOI: 10.5281/zenodo.19099778",
+        "status": "2026-03-19",
+        "url": "https://doi.org/10.5281/zenodo.19099778"
+      },
+      {
+        "title": "Filsafat Buku Berjalan Menuju Epistemologi Relasional Identitas dan Pengetahuan Manusia (Version 1.0)",
+        "note": "Other (v1.0) · Versi ID · Arsitektur Dua Alam (360/360 Manusia + 5/5 Mesin AI) · DOI: 10.5281/zenodo.19084950",
+        "status": "2026-03-18",
+        "url": "https://doi.org/10.5281/zenodo.19084950"
+      },
+      {
+        "title": "Walking Books Philosophy Toward a Relational Epistemology of Human Identity and Knowledge (Version 1.0)",
+        "note": "Other (v1.0) · Versi EN · Two Realms Architecture & Progressive Unlimited Humanity · DOI: 10.5281/zenodo.19084212",
+        "status": "2026-03-18",
+        "url": "https://doi.org/10.5281/zenodo.19084212"
+      },
+      {
+        "title": "The Sovereign One Prasyarat Manusia di Era Akselerasi Peradaban oleh AI (Version 1.0)",
+        "note": "Other (v1.0) · Versi ID · 3 pilar penguasaan diri (Zì Zhǔ, Wěn Liàng, Xiāo Yáo) & kurva Rogers · DOI: 10.5281/zenodo.19033568",
+        "status": "2026-03-15",
+        "url": "https://doi.org/10.5281/zenodo.19033568"
+      },
+      {
+        "title": "The Sovereign One The Human Prerequisite in the Era of AI-Accelerated Civilization (Version 1.0)",
+        "note": "Other (v1.0) · Versi EN · AI sebagai amplifier kejernihan/kebisingan & Grand Formula operasional · DOI: 10.5281/zenodo.18935892",
+        "status": "2026-03-15",
+        "url": "https://doi.org/10.5281/zenodo.18935892"
+      },
+      {
+        "title": "Ruwet, OTW Genah, Genah: A Triadic Framework of Human Self-Coherence (Version 1.0)",
+        "note": "Other (v1.0) · Kerangka triadik 7 lapis bahasa diri (Jawa, Tao Xiu Xin Yang Xing, neurosains) · DOI: 10.5281/zenodo.19002243",
+        "status": "2026-03-15",
+        "url": "https://doi.org/10.5281/zenodo.19002243"
+      },
+      {
+        "title": "Arm Wrestling at Superhero Cafe: When Claude and ChatGPT Argue, and a Sovereign Drinks Coffee (Version 1.0)",
+        "note": "Other (v1.0) · Interlude CHO In Action Series tentang AI Execution Gap™ & kedaulatan pengguna · DOI: 10.5281/zenodo.18973106",
+        "status": "2026-03-13",
+        "url": "https://doi.org/10.5281/zenodo.18973106"
+      },
+      {
+        "title": "Rainbow, Billiards, and Neng: A Conversation with Meriel on Algorithms, Bias, and the Chief Humanity Officer (Version 1.0)",
+        "note": "Other (v1.0) · Sintesis 3 metafora (Rainbow, Billiard Table, Neng 能) dalam Grand Formula · DOI: 10.5281/zenodo.18972039",
+        "status": "2026-03-12",
+        "url": "https://doi.org/10.5281/zenodo.18972039"
+      },
+      {
+        "title": "Acknowledgment to the Architects of Artificial Intelligence (Version 1.0)",
+        "note": "Other (v1.0) · Dataset 6 prompt bertingkat dengan Claude (6 Mar 2026) & testimoni 3 AI · DOI: 10.5281/zenodo.18965525",
+        "status": "2026-03-12",
+        "url": "https://doi.org/10.5281/zenodo.18965525"
+      },
+      {
+        "title": "AHA Moment in the Unknown Arena From the AI Mirror to Universal Awakening — Transformation, Transmutation, and the Birth of the Sovereign",
+        "note": "Journal article (v1.0) · Versi EN · Ep. 1 CHO In Action, Unknown Arena Johari, Si Zhi (四知) · DOI: 10.5281/zenodo.18961213",
+        "status": "2026-03-11",
+        "url": "https://doi.org/10.5281/zenodo.18961213"
+      },
+      {
+        "title": "AHA Moment di Unknown Arena. Dari Cermin AI Menuju Sadar Jagat Raya — Transformation, Transmutation, dan Lahirnya Sovereign",
+        "note": "Journal article (v1.0) · Versi ID · Ep. 2 CHO In Action, kode etis Sovereign (言行端正,礼貌周全,问心无愧) · DOI: 10.5281/zenodo.18938258",
+        "status": "2026-03-10",
+        "url": "https://doi.org/10.5281/zenodo.18938258"
+      },
+      {
+        "title": "Chief Humanity Officer – The Position Doesn't Exist Yet (Version 1.0)",
+        "note": "Journal (v1.0) · Publikasi pembuka (Ep. 0) seri Chief Humanity Officer · DOI: 10.5281/zenodo.18935427",
+        "status": "2026-03-10",
+        "url": "https://doi.org/10.5281/zenodo.18935427"
+      }
+    ]
+  },
+  {
+    "id": "akad-ssrn",
+    "group": "akad-npr",
+    "category": "Lighthouse Akademik · Non Peer Review",
+    "pen": "Go Kian Tik",
+    "name": "2. SSRN (Author ID: 10698876)",
+    "url": "https://hq.ssrn.com/Participantfirst.cfm?PartId=10698876",
+    "note": "3 Distributed (DOI 10.2139/ssrn · 280 Views / 61 Downloads) + 2 Preliminary Upload",
+    "defaults": [
+      {
+        "title": "From Cognitive Babysitting to Symphonic Conducting: Reconceptualizing Leader and Leadership Development for Homo Sovereignis in the Age of AI Disruption",
+        "note": "Abstract ID: 7758160 · WPS · Created 2026-11-26 · Public View: Yes",
+        "status": "PRELIMINARY_UPLOAD",
+        "url": "https://ssrn.com/abstract=7758160"
+      },
+      {
+        "title": "The Silicon Valley God Complex and a Humanity Antidote from Depok, Indonesia",
+        "note": "Abstract ID: 7744861 · WPS · Created 2026-11-23 · Public View: Yes",
+        "status": "PRELIMINARY_UPLOAD",
+        "url": "https://ssrn.com/abstract=7744861"
+      },
+      {
+        "title": "MANUSAKSI-AI v1.2: A Human-Authenticated Framework for Documenting Human-AI Interaction, Emergent Experience, and Human-AI Lexicon",
+        "note": "Go, Kian Tik (August 29, 2026) · SSRN: 7370999 · DOI: 10.2139/ssrn.7370999 · 109 Views / 20 Downloads",
+        "status": "DISTRIBUTED",
+        "url": "https://doi.org/10.2139/ssrn.7370999"
+      },
+      {
+        "title": "Two Doors to the Unknown: Sadar Jagat Raya and Inspirasi Kognitif as Parallel Pathways in the Johari Frontier",
+        "note": "Go, Kian Tik & Lie, Ping Sen (July 02, 2026) · SSRN: 7121258 · DOI: 10.2139/ssrn.7121258 · Zenodo: 10.5281/zenodo.21370369 · 70 Views / 20 Downloads",
+        "status": "DISTRIBUTED",
+        "url": "https://doi.org/10.2139/ssrn.7121258"
+      },
+      {
+        "title": "Rainbow, Billiards, and Neng: A Conversation with Meriel on Algorithms, Bias, and the Chief Humanity Officer",
+        "note": "Go, Kian Tik (March 12, 2026) · SSRN: 6428019 · DOI: 10.2139/ssrn.6428019 · 101 Views / 21 Downloads",
+        "status": "DISTRIBUTED",
+        "url": "https://doi.org/10.2139/ssrn.6428019"
+      }
+    ]
+  },
+  {
+    "id": "akad-scholar",
+    "group": "akad-npr",
+    "category": "Lighthouse Akademik · Non Peer Review",
+    "pen": "Go Kian Tik",
+    "name": "3. Google Scholar",
+    "url": "https://scholar.google.com/citations?hl=id&authuser=1&user=BeuHQXYAAAAJ",
+    "note": "Indeksasi profil sitasi akademik Go Kian Tik",
+    "defaults": []
+  },
+  {
+    "id": "akad-orcid",
+    "group": "akad-npr",
+    "category": "Lighthouse Akademik · Non Peer Review",
+    "pen": "Go Kian Tik",
+    "name": "4. ORCID (0009-0004-1424-1603)",
+    "url": "https://orcid.org/0009-0004-1424-1603",
+    "note": "Kian Tik Go · 41 Works terverifikasi (38 Zenodo + 3 SSRN)",
+    "defaults": [
+      {
+        "title": "Profil Resmi ORCID — Kian Tik Go (41 Works Terverifikasi)",
+        "note": "Email: gokiantik@superherocafeinside.com · Keywords: The Sovereign One, Chief Humanity Officer · Indonesia",
+        "status": "41 Works",
+        "url": "https://orcid.org/0009-0004-1424-1603"
+      },
+      {
+        "title": "Website Terverifikasi #1: Chief Humanity Officer",
+        "note": "Portal resmi CHO Framework (GitHub Pages)",
+        "status": "ORCID Link",
+        "url": "https://gokiantik.github.io/chiefhumanityofficer/"
+      },
+      {
+        "title": "Website Terverifikasi #2: Go Kian Tik Academic Writings",
+        "note": "Komunitas Zenodo (38 DOI tercatat di ORCID)",
+        "status": "ORCID Link",
+        "url": "https://zenodo.org/communities/chiefhumanityofficer"
+      },
+      {
+        "title": "Website Terverifikasi #3: Zì Zhǔ Zhě 自主者 Superhero Café Inside",
+        "note": "Portal publikasi komunitas & refleksi",
+        "status": "ORCID Link",
+        "url": "http://superherocafeinside.com/"
+      }
+    ]
+  },
+  {
+    "id": "gh-z3sci",
+    "group": "akad-gh",
+    "category": "Lighthouse Akademik · GitHub",
+    "pen": "Go Kian Tik",
+    "name": "1. z3sci_UN",
+    "url": "https://gokiantik.github.io/z3sci_UN/",
+    "note": "Berhasil dapat tempat duduk di UN, tidak hadir, tidak ada dana",
+    "defaults": [
+      {
+        "title": "AIRT Anti-Plagiarism Pro v4.5 (Full)",
+        "note": "Alat audit orisinalitas & anti-plagiasi",
+        "status": "Live HTML",
+        "url": "https://gokiantik.github.io/z3sci_UN/airt_anti_plagiarism_pro_v4_5_Full.html"
+      },
+      {
+        "title": "Who Am I v4 (Smart Profile Hub)",
+        "note": "Profil & portofolio riset interaktif",
+        "status": "Live HTML",
+        "url": "https://gokiantik.github.io/z3sci_UN/who_am_i_v4.html"
+      }
+    ]
+  },
+  {
+    "id": "gh-cho",
+    "group": "akad-gh",
+    "category": "Lighthouse Akademik · GitHub",
+    "pen": "Go Kian Tik",
+    "name": "2. chiefhumanityofficer",
+    "url": "https://gokiantik.github.io/chiefhumanityofficer",
+    "note": "Hub utama Chief Humanity Officer Framework",
+    "defaults": []
+  },
+  {
+    "id": "gh-702010",
+    "group": "akad-gh",
+    "category": "Lighthouse Akademik · GitHub",
+    "pen": "Go Kian Tik",
+    "name": "3. 702010universe",
+    "url": "https://gokiantik.github.io/702010universe",
+    "note": "Arsitektur semesta pembelajaran & kolaborasi",
+    "defaults": []
+  },
+  {
+    "id": "gh-sovereign",
+    "group": "akad-gh",
+    "category": "Lighthouse Akademik · GitHub",
+    "pen": "Go Kian Tik",
+    "name": "4. thesovereignone",
+    "url": "https://gokiantik.github.io/thesovereignone",
+    "note": "Identitas & kerangka The Sovereign One (Zì Zhǔ Zhě)",
+    "defaults": []
+  },
+  {
+    "id": "gh-qbll",
+    "group": "akad-gh",
+    "category": "Lighthouse Akademik · GitHub",
+    "pen": "Go Kian Tik",
+    "name": "5. quantum-bhinneka-lingua-lab",
+    "url": "https://gokiantik.github.io/quantum-bhinneka-lingua-lab",
+    "note": "Wadah digital perjalanan riset independen #1 (SOSIALX)",
+    "defaults": []
+  },
+  {
+    "id": "gh-xprize",
+    "group": "akad-gh",
+    "category": "Lighthouse Akademik · GitHub",
+    "pen": "Go Kian Tik",
+    "name": "6. xprize-gigimenyanyibot",
+    "url": "https://gokiantik.github.io/xprize-gigimenyanyibot",
+    "note": "Untuk lomba XPRIZE, belum menang",
+    "defaults": []
+  },
+  {
+    "id": "gh-sarinem",
+    "group": "akad-gh",
+    "category": "Lighthouse Akademik · GitHub",
+    "pen": "Go Kian Tik",
+    "name": "7. sarinem.chat",
+    "url": "https://gokiantik.github.io/sarinem.chat",
+    "note": "Chatbot pendamping korban KDRT dilokalkan untuk Indonesia",
+    "defaults": []
+  },
+  {
+    "id": "pop-linkedin",
+    "group": "pop",
+    "category": "Lighthouse Popular Reading",
+    "pen": "Mbah Hogi Bejo",
+    "name": "1. LinkedIn (Mbah Hogi Bejo)",
+    "url": "https://www.linkedin.com/in/mbah-hogi-bejo/",
+    "note": "Kanal utama thought leadership, AI Red-Teaming & buletin",
+    "defaults": [
+      {
+        "title": "Ketika AI Kepleset Logika: Audit Gegas vs Gesa",
+        "note": "Fase 2 · Audit halusinasi LLM probabilistik",
+        "status": "Lighthouse",
+        "url": "https://www.linkedin.com/pulse/ketika-ai-kepleset-logika-audit-gegas-vs-gesa-di-usia-mbah-hogi-bejo-pxwkc/"
+      },
+      {
+        "title": "The Question That Stopped the Machine (AI Red-Teaming)",
+        "note": "Fase 2 · 6 pertanyaan bertingkat pada Claude",
+        "status": "Red-Teaming",
+        "url": "https://www.linkedin.com/pulse/question-stopped-machine-challenge-ai-engineers-ai-red-teaming--nifmc/"
+      }
+    ]
+  },
+  {
+    "id": "pop-sci",
+    "group": "pop",
+    "category": "Lighthouse Popular Reading",
+    "pen": "Mbah Hogi Bejo",
+    "name": "2. Zi Zhu Zhe Superhero Cafe Inside",
+    "url": "https://superherocafeinside.com",
+    "note": "Portal komunitas Zì Zhǔ Zhě (自主者)",
+    "defaults": []
+  },
+  {
+    "id": "pop-gmb",
+    "group": "pop",
+    "category": "Lighthouse Popular Reading",
+    "pen": "Mbah Hogi Bejo",
+    "name": "3. GigiMenyanyiBot",
+    "url": "https://gigimenyanyibot.com",
+    "note": "Portal bot kloning tanpa coding & ekosistem KLAI",
+    "defaults": []
+  },
+  {
+    "id": "pop-substack",
+    "group": "pop",
+    "category": "Lighthouse Popular Reading",
+    "pen": "Mbah Hogi Bejo",
+    "name": "4. Substack (@gokiantik)",
+    "url": "https://substack.com/@gokiantik",
+    "note": "Esai panjang & arsip tulisan populer",
+    "defaults": []
+  },
+  {
+    "id": "pop-bmac",
+    "group": "pop",
+    "category": "Lighthouse Popular Reading",
+    "pen": "Mbah Hogi Bejo",
+    "name": "5. Buy Me A Coffee",
+    "url": "https://buymeacoffee.com/gokiantik",
+    "note": "Dukungan riset independen & publikasi populer",
+    "defaults": []
+  },
+  {
+    "id": "pop-trakteer",
+    "group": "pop",
+    "category": "Lighthouse Popular Reading",
+    "pen": "Mbah Hogi Bejo",
+    "name": "6. Trakteer",
+    "url": "https://trakteer.id/gokiantik",
+    "note": "Dukungan komunitas Indonesia & dokumentasi aksi",
+    "defaults": []
+  },
+  {
+    "id": "pop-medium",
+    "group": "pop",
+    "category": "Lighthouse Popular Reading",
+    "pen": "Mbah Hogi Bejo",
+    "name": "7. Medium (@gokiantik)",
+    "url": "https://medium.com/@gokiantik",
+    "note": "Artikel populer & refleksi teknologi-kemanusiaan",
+    "defaults": []
+  },
+  {
+    "id": "pop-youtube",
+    "group": "pop",
+    "category": "Lighthouse Popular · YouTube",
+    "pen": "Mbah Hogi Bejo",
+    "name": "8. YouTube (Superhero Cafe Inside)",
+    "url": "https://bit.ly/superherocafeinside",
+    "note": "Kanal video & audio-visual komunitas",
+    "defaults": []
+  }
+];
+
+  let activeChannelId = 'akad-zenodo';
+
+  function escapeHtml(str) {
+    return String(str || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  }
+
+  function getChannelItems(chId) {
+    const ch = CHANNELS.find(c => c.id === chId);
+    const saved = JSON.parse(localStorage.getItem('mhb_ch_v1_8_' + chId) || 'null');
+    if (saved !== null) return saved;
+    return ch ? [...ch.defaults] : [];
+  }
+
+  function saveChannelItems(chId, items) {
+    localStorage.setItem('mhb_ch_v1_8_' + chId, JSON.stringify(items));
+  }
+
+  function renderChannelGrids() {
+    const containers = {
+      'akad-npr': document.getElementById('grid-akad-npr'),
+      'akad-gh':  document.getElementById('grid-akad-gh'),
+      'pop':      document.getElementById('grid-pop')
+    };
+    Object.values(containers).forEach(el => { if (el) el.innerHTML = ''; });
+
+    CHANNELS.forEach(ch => {
+      const items = getChannelItems(ch.id);
+      const btn = document.createElement('button');
+      btn.className = 'ch-card' + (ch.id === activeChannelId ? ' active-ch' : '');
+      btn.onclick = () => selectChannel(ch.id, true);
+      btn.innerHTML = `
+        <div>
+          <div class="ch-top">
+            <span class="ch-name">${escapeHtml(ch.name)}</span>
+            <span class="ch-count">${items.length} URL</span>
+          </div>
+          <div class="ch-url">${escapeHtml(ch.url.replace(/^https?:\/\//, ''))}</div>
+        </div>
+        ${ch.note ? `<div class="ch-note">${escapeHtml(ch.note)}</div>` : ''}
+      `;
+      if (containers[ch.group]) containers[ch.group].appendChild(btn);
+    });
+  }
+
+  function selectChannel(chId, shouldScroll) {
+    activeChannelId = chId;
+    renderChannelGrids();
+    const ch = CHANNELS.find(c => c.id === chId);
+    if (!ch) return;
+
+    document.getElementById('cp-badges').innerHTML = `
+      <span class="badge ${ch.group === 'pop' ? 'gold' : (ch.group === 'akad-gh' ? 'purple' : '')}">${escapeHtml(ch.category)}</span>
+      <span class="badge green">Nama Pena: ${escapeHtml(ch.pen)}</span>
+    `;
+    document.getElementById('cp-title').textContent = ch.name;
+    document.getElementById('cp-url-wrap').innerHTML = `<a class="cp-url inline-link" href="${escapeHtml(ch.url)}" target="_blank" rel="noopener">${escapeHtml(ch.url)} ↗</a>`;
+    document.getElementById('cp-note-wrap').innerHTML = ch.note ? `<span class="tag-mini warn">Catatan: ${escapeHtml(ch.note)}</span>` : '';
+    document.getElementById('cp-visit-btn').href = ch.url;
+
+    const items = getChannelItems(chId);
+    const tbody = document.getElementById('cp-tbody');
+    tbody.innerHTML = '';
+
+    if (items.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; color:var(--muted); padding:18px;">Belum ada daftar URL spesifik di channel <strong>${escapeHtml(ch.name)}</strong>. Gunakan formulir di bawah untuk menambahkan tautan.</td></tr>`;
+    } else {
+      items.forEach((it, idx) => {
+        const tr = document.createElement('tr');
+        const linkHtml = it.url ? `<a class="inline-link" href="${escapeHtml(it.url)}" target="_blank" rel="noopener">Buka Link ↗</a> ` : '';
+        tr.innerHTML = `
+          <td><strong>${idx + 1}</strong></td>
+          <td><strong>${escapeHtml(it.title)}</strong></td>
+          <td>${escapeHtml(it.note || '-')}</td>
+          <td><span class="tag-mini">${escapeHtml(it.status || 'Tercatat')}</span></td>
+          <td>${linkHtml}<button class="del-btn" onclick="deleteChannelUrl(${idx})">Hapus</button></td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    const searchEl = document.getElementById('ch-search');
+    if (searchEl) searchEl.value = '';
+    const cntEl = document.getElementById('ch-filter-count');
+    if (cntEl) cntEl.textContent = items.length ? `Menampilkan ${items.length} tautan` : '';
+
+    if (shouldScroll) {
+      document.getElementById('channel-page').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  function filterChannelRows() {
+    const q = (document.getElementById('ch-search').value || '').toLowerCase().trim();
+    const rows = document.querySelectorAll('#cp-tbody tr');
+    let visible = 0;
+    rows.forEach(tr => {
+      if (tr.querySelector('td[colspan]')) return;
+      const match = !q || tr.textContent.toLowerCase().includes(q);
+      tr.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    const cntEl = document.getElementById('ch-filter-count');
+    if (cntEl) cntEl.textContent = `Menampilkan ${visible} hasil`;
+  }
+
+  function addChannelUrl() {
+    const title = document.getElementById('ch-in-title').value.trim();
+    const note = document.getElementById('ch-in-note').value.trim();
+    const status = document.getElementById('ch-in-status').value.trim() || 'Tercatat';
+    const url = document.getElementById('ch-in-url').value.trim();
+    if (!title) { alert('Mohon isi Judul Karya / Artikel terlebih dahulu.'); return; }
+
+    const items = getChannelItems(activeChannelId);
+    items.push({ title, note, status, url });
+    saveChannelItems(activeChannelId, items);
+
+    ['ch-in-title','ch-in-note','ch-in-status','ch-in-url'].forEach(id => document.getElementById(id).value = '');
+    selectChannel(activeChannelId, false);
+  }
+
+  function deleteChannelUrl(idx) {
+    const items = getChannelItems(activeChannelId);
+    items.splice(idx, 1);
+    saveChannelItems(activeChannelId, items);
+    selectChannel(activeChannelId, false);
+  }
+
+  // =========================================================================
+  // NAVIGASI UMUM (BAGIAN I, II, III & SESI 1-4)
+  // =========================================================================
+  function switchPart(mode) {
+    document.querySelectorAll('.part-btn').forEach(b => b.classList.remove('active'));
+    const activeBtn = document.getElementById('pbtn-' + mode);
+    if (activeBtn) activeBtn.classList.add('active');
+
+    ['part-1', 'part-2', 'part-3', 'part-4'].forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (mode === 'all' || mode === id) el.classList.add('active');
+      else el.classList.remove('active');
+    });
+  }
+
+  function openSession(sessionId) {
+    document.querySelectorAll('.s-tab').forEach(t => t.classList.remove('active'));
+    const tab = document.getElementById('stab-' + sessionId);
+    if (tab) tab.classList.add('active');
+
+    document.querySelectorAll('.session-panel').forEach(p => p.classList.remove('active'));
+    const panel = document.getElementById(sessionId);
+    if (panel) panel.classList.add('active');
+
+    document.querySelectorAll('.step-card').forEach(c => c.classList.remove('active-step'));
+    const map = { 'sesi-1': 1, 'sesi-2': 2, 'sesi-3': 3, 'sesi-4': 4 };
+    const cards = document.querySelectorAll('.step-card');
+    if (map[sessionId] !== undefined && cards[map[sessionId]]) {
+      cards[map[sessionId]].classList.add('active-step');
+    }
+  }
+
+  function jumpToStage(partId, sessionId) {
+    switchPart(partId);
+    const cards = document.querySelectorAll('.step-card');
+    cards.forEach(c => c.classList.remove('active-step'));
+
+    if (sessionId) {
+      openSession(sessionId);
+      const target = document.getElementById(sessionId);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      if (partId === 'part-1' && cards[0]) cards[0].classList.add('active-step');
+      if (partId === 'part-3' && cards[5]) cards[5].classList.add('active-step');
+      if (partId === 'part-4' && cards[6]) cards[6].classList.add('active-step');
+      const target = document.getElementById(partId);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  function openTab(evt, tabName) {
+    const buttons = evt.currentTarget.parentElement.querySelectorAll('.tab-btn');
+    buttons.forEach(b => b.classList.remove('active'));
+    evt.currentTarget.classList.add('active');
+
+    const sections = document.querySelectorAll('#sesi-1 .section');
+    if (tabName === 'semua') {
+      sections.forEach(s => s.classList.add('active'));
+    } else {
+      sections.forEach(s => {
+        if (s.id === tabName) s.classList.add('active');
+        else s.classList.remove('active');
+      });
+    }
+  }
+
+  function openLightbox(src) {
+    const lb = document.getElementById('lightbox');
+    document.getElementById('lightbox-img').src = src;
+    lb.classList.add('open');
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
+  // Persist interactive checklists
+  document.querySelectorAll('.check-item').forEach(item => {
+    const id = item.dataset.id;
+    const cb = item.querySelector('input[type="checkbox"]');
+    if (!id || !cb) return;
+    const saved = localStorage.getItem('mhb_mentoring_v1_8_cb_' + id);
+    if (saved === 'true') {
+      cb.checked = true;
+      item.classList.add('done');
+    }
+    cb.addEventListener('change', () => {
+      localStorage.setItem('mhb_mentoring_v1_8_cb_' + id, cb.checked);
+      item.classList.toggle('done', cb.checked);
+    });
+  });
+
+  // Persist editable placeholder fields (Sesi 2, 3, 4)
+  document.querySelectorAll('[data-save]').forEach(el => {
+    const key = 'mhb_mentoring_v1_8_txt_' + el.dataset.save;
+    const saved = localStorage.getItem(key);
+    if (saved !== null) el.value = saved;
+    el.addEventListener('input', () => {
+      localStorage.setItem(key, el.value);
+    });
+  });
+
+
+  // =========================================================================
+  // DATA BAGIAN IV: DAFTAR PRODUK DIGITAL MHB
+  // =========================================================================
+  const DEFAULT_PRODUCTS = [
+    {
+      name: "Sarinem.Chat (v1.0 & v1.2)",
+      category: "AI Companion KDRT · HTML State Machine + Gemini Opal GEM v1.6",
+      status: "Live · Open Source",
+      desc: "Pendamping AI ramah-privasi (no backend, no data storage, tombol Quick Exit, hotline darurat) untuk penyintas KDRT Indonesia & TKW. Bukti nyata operasionalisasi CHO Grand Formula.",
+      url: "https://gokiantik.github.io/z3sci_UN/sarinem_bilingual.html",
+      extraLinks: [
+        { label: "Portal sarinem.chat", url: "https://gokiantik.github.io/sarinem.chat" },
+        { label: "Versi ID v1.7", url: "https://gokiantik.github.io/z3sci_UN/sarinem_kdrt_companion_chat_v1_7_ID.html" },
+        { label: "5 Skenario Uji", url: "https://gokiantik.github.io/z3sci_UN/5_skenario_uji.html" }
+      ]
+    },
+    {
+      name: "AIRT (Anti-Plagiarism & Integrity Research Transparency v4.5)",
+      category: "Audit Orisinalitas Akademik · HTML/JS → Target Python",
+      status: "Live · Prototype Aktif",
+      desc: "Instrumen audit kemiripan teks, self-similarity, kebaruan (novelty), dan pemisahan deklarasi AIGC (Author vs Lingua Impression) bagi peneliti independen.",
+      url: "https://gokiantik.github.io/z3sci_UN/airt_anti_plagiarism_pro_v4_5_Full.html",
+      extraLinks: [
+        { label: "AIRT v4.2 Prompt", url: "https://gokiantik.github.io/z3sci_UN/AIRT_v4_2_interactive_prompt.html" }
+      ]
+    },
+    {
+      name: "Kuda Lingua AI (KLAI GMB ID-Finance v9.0)",
+      category: "Model AI Lokal · Fine-Tuning Gemma 4 (Apache 2.0) + 3-Layer RAG",
+      status: "Target Hugging Face (Sesi #2)",
+      desc: "Model AI turunan Gemma 4 open source yang dilatih dengan 27 aturan AI keuangan Indonesia & pagar anti-jailbreak; direncanakan lanjut ke domain akademik/pendidikan.",
+      url: "https://gigimenyanyibot.org/08_Akta_Kelahiran_KLAI_GMB_ID-Finance_v9.0.html",
+      extraLinks: []
+    },
+    {
+      name: "GigiMenyanyiBot & Platform Kloning Agent AI Tanpa Coding",
+      category: "Chatbot Telegram · Python + Google Sheets + Ollama (Google Cloud)",
+      status: "Live · Workshop & Produk",
+      desc: "Asisten AI personal terintegrasi Telegram & Gmail yang dapat dikloning orang awam tanpa coding sesuai persona dan bidang keahlian masing-masing.",
+      url: "https://gigimenyanyibot.com",
+      extraLinks: [
+        { label: "Cloner Portal", url: "https://gigimenyanyibot.org/cloner.html" }
+      ]
+    },
+    {
+      name: "AIRT::Master Leveling Prompt (MLP v1.9 & Career Readiness)",
+      category: "Epistemological Prompt Framework · Multi-AI Coherence",
+      status: "Live · DOI Zenodo",
+      desc: "Dokumen hidup portabel untuk menyelaraskan konteks, terminologi, dan koherensi kognitif manusia lintas 5 platform AI (Claude, Gemini, ChatGPT, DeepSeek, Copilot).",
+      url: "https://doi.org/10.5281/zenodo.19484926",
+      extraLinks: [
+        { label: "Career Readiness v1.9", url: "https://doi.org/10.5281/zenodo.19609064" }
+      ]
+    }
+  ];
+
+  function getDigitalProducts() {
+    const saved = JSON.parse(localStorage.getItem('mhb_prod_v1_8') || 'null');
+    if (saved !== null) return saved;
+    return [...DEFAULT_PRODUCTS];
+  }
+
+  function renderDigitalProducts() {
+    const grid = document.getElementById('prod-grid');
+    if (!grid) return;
+    const items = getDigitalProducts();
+    grid.innerHTML = '';
+
+    items.forEach((p, idx) => {
+      const card = document.createElement('div');
+      card.className = 'prod-card';
+      const extras = (p.extraLinks || []).map(l =>
+        `<a class="inline-link" style="font-size:0.8rem;" href="${escapeHtml(l.url)}" target="_blank" rel="noopener">${escapeHtml(l.label)} ↗</a>`
+      ).join(' · ');
+      const mainLink = p.url
+        ? `<a class="btn btn-primary" style="padding:6px 12px; font-size:0.8rem;" href="${escapeHtml(p.url)}" target="_blank" rel="noopener">Buka Produk ↗</a>`
+        : '';
+      card.innerHTML = `
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <span class="prod-num">Produk #${idx + 1}</span>
+            <span class="tag-mini ok">${escapeHtml(p.status || 'Aktif')}</span>
+          </div>
+          <h3 class="prod-title">${escapeHtml(p.name)}</h3>
+          <div style="margin-bottom:8px;"><span class="tag-mini purp">${escapeHtml(p.category || 'Produk Digital')}</span></div>
+          <p class="prod-desc">${escapeHtml(p.desc || '')}</p>
+        </div>
+        <div class="prod-links">
+          ${mainLink}
+          ${extras}
+          <button class="del-btn" style="margin-left:auto;" onclick="deleteDigitalProduct(${idx})">Hapus</button>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+  }
+
+  function addDigitalProduct() {
+    const name = document.getElementById('pr-name').value.trim();
+    const category = document.getElementById('pr-cat').value.trim() || 'Produk Digital';
+    const status = document.getElementById('pr-status').value.trim() || 'Aktif';
+    const url = document.getElementById('pr-url').value.trim();
+    const desc = document.getElementById('pr-desc').value.trim();
+    if (!name) { alert('Mohon isi Nama Produk Digital terlebih dahulu.'); return; }
+
+    const items = getDigitalProducts();
+    items.push({ name, category, status, url, desc, extraLinks: [] });
+    localStorage.setItem('mhb_prod_v1_8', JSON.stringify(items));
+    ['pr-name','pr-cat','pr-status','pr-url','pr-desc'].forEach(id => document.getElementById(id).value = '');
+    renderDigitalProducts();
+  }
+
+  function deleteDigitalProduct(idx) {
+    const items = getDigitalProducts();
+    items.splice(idx, 1);
+    localStorage.setItem('mhb_prod_v1_8', JSON.stringify(items));
+    renderDigitalProducts();
+  }
+
+  // Initialize Part 3 Channel Hub
+  selectChannel('akad-zenodo', false);
+  renderDigitalProducts();
+</script>
+</body>
+</html>
