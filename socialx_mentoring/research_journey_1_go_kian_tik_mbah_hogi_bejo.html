@@ -1,0 +1,1343 @@
+<!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF8F3',
+            navy: {
+              DEFAULT: '#0F1E36',
+              light: '#1A3154',
+              dark: '#091426',
+            },
+            gold: {
+              DEFAULT: '#C59B3B',
+              bright: '#DFB95E',
+              soft: '#F6EED9',
+            },
+            slatewarm: '#1E293B',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Editorial typography refinements & print styles */
+    body {
+      background-color: #FAF8F3;
+      color: #1E293B;
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .dropcap::first-letter {
+      font-family: 'Playfair Display', Georgia, serif;
+      float: left;
+      font-size: 3.35rem;
+      line-height: 0.85;
+      padding-right: 0.65rem;
+      padding-top: 0.25rem;
+      font-weight: 700;
+      color: #0F1E36;
+    }
+
+    .dropcap::first-letter {
+      font-family: 'Playfair Display', Georgia, serif;
+      float: left;
+      font-size: 3.35rem;
+      line-height: 0.85;
+      padding-right: 0.65rem;
+      padding-top: 0.25rem;
+      font-weight: 700;
+      color: #132238;
+    }
+
+    .dropcap::first-letter {
+      font-family: 'Playfair Display', Georgia, serif;
+      float: left;
+      font-size: 3.35rem;
+      line-height: 0.85;
+      padding-right: 0.65rem;
+      padding-top: 0.25rem;
+      font-weight: 700;
+      color: #1B2A4A;
+    }
+
+    /* Print-friendly rules */
+    @media print {
+      body {
+        background-color: #FFFFFF !important;
+        color: #1E293B !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-break-inside-avoid {
+        break-inside: avoid;
+      }
+      .shadow-sm, .shadow-md, .shadow-lg {
+        box-shadow: none !important;
+      }
+      header.sticky {
+        position: static !important;
+        border-bottom: 1px solid #CBD5E1 !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold-soft selection:text-navy">
+
+  <!-- ==================== STICKY TOP METADATA BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-navy/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Left: Version, Timestamp, Location -->
+      <div class="flex flex-wrap items-center gap-2 sm:gap-3 text-xs font-mono">
+        <span
+          id="header-version-badge"
+          class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-navy text-white font-semibold tracking-wide"
+        >
+          <span class="w-1.5 h-1.5 rounded-full bg-gold-bright animate-pulse"></span>
+          v1.3
+        </span>
+        <span class="text-navy/85 font-medium">
+          Minggu, 29 November 2026 &bull; 05:37 WIB
+        </span>
+        <span class="hidden sm:inline text-navy/30">|</span>
+        <span class="inline-flex items-center gap-1 text-slate-600">
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+          </svg>
+          Depok, Indonesia
+        </span>
+      </div>
+
+      <!-- Right: Print / Save PDF Button -->
+      <button
+        type="button"
+        onclick="window.print()"
+        class="no-print inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-white border border-navy/15 text-navy text-xs font-semibold hover:bg-navy hover:text-white transition-colors shadow-sm cursor-pointer"
+        title="Cetak halaman atau simpan sebagai PDF"
+      >
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z" />
+        </svg>
+        Cetak / Simpan PDF
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN EDITORIAL CONTAINER ==================== -->
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-10 sm:space-y-12">
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="bg-white rounded-2xl border border-navy/10 shadow-sm overflow-hidden">
+      <div class="h-1.5 w-full bg-gradient-to-r from-navy via-gold to-gold-bright"></div>
+      <div class="p-6 sm:p-10 md:p-12">
+        <!-- Eyebrow -->
+        <p class="font-mono text-xs sm:text-[13px] tracking-[0.16em] uppercase text-gold font-semibold mb-4">
+          RESEARCH JOURNEY #1 &middot; CATATAN PERJALANAN RISET
+        </p>
+
+        <!-- Display Title -->
+        <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold text-navy tracking-tight leading-[1.1] mb-5">
+          Research Journey #1
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-lg sm:text-xl text-slate-600 leading-relaxed font-normal max-w-3xl mb-8">
+          Dari Rasa Ingin Tahu Multi-AI, Prinsip Tiga Semesta 70:20:10, Payung Konsep Grand Formula, hingga Sarinem.chat Menuju TRL-6
+        </p>
+
+        <!-- Author Block -->
+        <div class="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-navy/10">
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-full bg-navy text-gold-bright font-serif font-bold text-lg flex items-center justify-center shadow-sm shrink-0">
+              GK
+            </div>
+            <div>
+              <p class="font-semibold text-navy text-base leading-snug">
+                Go Kian Tik <span class="text-gold font-medium">(Mbah Hogi Bejo™)</span>
+              </p>
+              <p class="text-xs font-mono text-slate-500 mt-0.5">
+                Peneliti Independen &bull; Co-Creator &bull; Depok, Jawa Barat
+              </p>
+            </div>
+          </div>
+
+          <div class="text-xs font-mono text-slate-500 bg-ivory px-3 py-1.5 rounded-lg border border-navy/10">
+            Status: <span class="text-navy font-semibold">Inisiasi Mentoring &amp; TRL-6</span>
+          </div>
+        </div>
+
+        <!-- External Reference Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mt-7">
+          <a
+            href="https://www.linkedin.com/company/socialx-analytics/posts/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex items-center justify-between gap-3 p-4 rounded-xl bg-ivory border border-navy/10 hover:border-gold hover:bg-gold-soft/40 transition-all"
+          >
+            <div class="min-w-0">
+              <p class="text-[11px] font-mono uppercase tracking-wider text-gold font-semibold">Mitra Ekosistem Riset</p>
+              <p class="font-semibold text-navy text-sm sm:text-base truncate group-hover:text-navy-dark">
+                SocialX Analytics
+              </p>
+              <p class="text-xs text-slate-500 truncate">linkedin.com/company/socialx-analytics</p>
+            </div>
+            <span class="w-8 h-8 rounded-lg bg-white border border-navy/10 flex items-center justify-center text-navy group-hover:bg-navy group-hover:text-white transition-colors shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </span>
+          </a>
+
+          <a
+            href="https://lnkd.in/p/gF6TaHee"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex items-center justify-between gap-3 p-4 rounded-xl bg-ivory border border-navy/10 hover:border-gold hover:bg-gold-soft/40 transition-all"
+          >
+            <div class="min-w-0">
+              <p class="text-[11px] font-mono uppercase tracking-wider text-gold font-semibold">Program Pendampingan</p>
+              <p class="font-semibold text-navy text-sm sm:text-base truncate group-hover:text-navy-dark">
+                SocialX Research Mentorship Program
+              </p>
+              <p class="text-xs text-slate-500 truncate">lnkd.in/p/gF6TaHee</p>
+            </div>
+            <span class="w-8 h-8 rounded-lg bg-white border border-navy/10 flex items-center justify-center text-navy group-hover:bg-navy group-hover:text-white transition-colors shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 1: LANGKAH AWAL BERSAMA SOCIALX ==================== -->
+    <article class="bg-white rounded-2xl border border-navy/10 shadow-sm p-6 sm:p-10 print-break-inside-avoid">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-soft text-gold">01</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy">
+          Langkah Awal Bersama SocialX
+        </h2>
+      </div>
+
+      <div class="space-y-4 text-base sm:text-[17px] leading-[1.8] text-slatewarm">
+        <p class="dropcap">
+          Saya hari ini memulai penulisan perjalanan riset saya berbantu dengan
+          <a href="https://www.linkedin.com/company/socialx-analytics/posts/" target="_blank" rel="noopener noreferrer" class="text-navy font-semibold underline decoration-gold/60 underline-offset-4 hover:decoration-gold">SocialX</a>
+          yang mempunyai program
+          <a href="https://lnkd.in/p/gF6TaHee" target="_blank" rel="noopener noreferrer" class="text-navy font-semibold underline decoration-gold/60 underline-offset-4 hover:decoration-gold">SocialX Research Mentorship Program</a>.
+          Tidak gratis memang, tetapi sedang ada diskon akhir tahun yang cukup besar sehingga menjadi momentum yang tepat untuk melangkah secara lebih terstruktur.
+        </p>
+        <p>
+          Perjalanan riset dengan dibantu mentor peneliti yang memang ahli di bidangnya ini saya ambil, gegara dalam kurun waktu <strong>1,5 tahun sejak awal 2025</strong> saya mengenal <em>multi-AI</em> yang menemani rasa ingin tahu (<em>curiosity</em>) saya dan membantu saya mengklarifikasi pengetahuan yang sejak muda telah saya baca memenuhi sisi <strong>Book Smart</strong> saya.
+        </p>
+      </div>
+    </article>
+
+    <!-- ==================== SECTION 2: PRINSIP TIGA SEMESTA 70:20:10 ==================== -->
+    <article class="bg-white rounded-2xl border border-navy/10 shadow-sm p-6 sm:p-10 print-break-inside-avoid">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-soft text-gold">02</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy">
+            Prinsip Tiga Semesta 70:20:10 &amp; Jati Diri Co-Creator
+          </h2>
+        </div>
+        <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+          LENGKAP 100% &bull; v1.2
+        </span>
+      </div>
+
+      <!-- Visual Proportional Bar 70 : 20 : 10 -->
+      <div class="my-6 p-5 rounded-xl bg-ivory border border-navy/10">
+        <div class="flex items-center justify-between mb-2.5">
+          <span class="font-mono text-xs uppercase tracking-wider text-navy font-semibold">
+            Proporsi Prinsip Tiga Semesta
+          </span>
+          <span class="font-mono text-xs font-semibold text-gold">70 : 20 : 10</span>
+        </div>
+
+        <div class="w-full h-11 rounded-xl overflow-hidden flex shadow-inner font-mono text-xs sm:text-sm font-semibold">
+          <div
+            class="w-[70%] bg-navy text-white flex items-center justify-center px-2 transition-all"
+            title="Semesta 70%: Kreasi & Ekosistem Digital (IT & AI)"
+          >
+            <span>70% &middot; Digital</span>
+          </div>
+          <div
+            class="w-[20%] bg-gold text-white flex items-center justify-center px-1 border-l border-white/25 transition-all"
+            title="Semesta 20%: Materialisasi, ESBI & Orkestrasi 6M"
+          >
+            <span>20%</span>
+          </div>
+          <div
+            class="w-[10%] bg-gold-bright text-navy-dark flex items-center justify-center px-1 border-l border-white/25 transition-all"
+            title="Semesta 10%: Semesta Global & Problem Kemanusiaan PBB"
+          >
+            <span>10%</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mt-3 text-center font-mono text-[11px] sm:text-xs text-slate-600">
+          <div class="flex items-center justify-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-sm bg-navy inline-block shrink-0"></span>
+            <span>70% Kreasi &amp; Ekosistem Digital</span>
+          </div>
+          <div class="flex items-center justify-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-sm bg-gold inline-block shrink-0"></span>
+            <span>20% Materialisasi &amp; 6M</span>
+          </div>
+          <div class="flex items-center justify-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-sm bg-gold-bright inline-block shrink-0"></span>
+            <span>10% Semesta Global &amp; PBB</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Detail Cards for 70 : 20 : 10 -->
+      <div class="grid grid-cols-1 gap-4 my-7">
+        <!-- Card 1: Semesta 70% -->
+        <div class="p-5 sm:p-6 rounded-xl bg-navy text-white border border-navy shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-white/15 text-gold-bright">
+              SEMESTA 70%
+            </span>
+            <span class="font-mono text-[11px] text-white/70 uppercase tracking-wider">
+              Kreasi &amp; Ekosistem Digital
+            </span>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-white mb-2">
+            Dari Idea ke Produk hingga Ekosistem Digital
+          </h3>
+          <p class="text-sm sm:text-[15px] leading-relaxed text-white/90">
+            <strong>Semesta 70%</strong> adalah ungkapan yang saya gunakan untuk menggambarkan bagaimana kehadiran <strong>IT dan AI</strong> telah membantu seseorang menyelesaikan proses kreatif secara utuh—mulai dari <em>idea</em>, menuju produk digital, hingga terbangunnya sebuah <strong>ekosistem digital</strong>.
+          </p>
+        </div>
+
+        <!-- Card 2: Semesta 20% -->
+        <div class="p-5 sm:p-6 rounded-xl bg-ivory border-2 border-gold/40 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold text-white">
+              SEMESTA 20%
+            </span>
+            <span class="font-mono text-[11px] text-gold font-semibold uppercase tracking-wider">
+              Materialisasi, Jejaring &amp; Orkestrasi 6M
+            </span>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-navy mb-2">
+            Menjemput Realitas Pasar &amp; Kolaborasi Lintas Sektor
+          </h3>
+          <p class="text-sm sm:text-[15px] leading-relaxed text-slatewarm mb-4">
+            <strong>Semesta 20%</strong> adalah kenyataan bahwa bila kita ingin produk digital yang sudah <em>ready to launch</em> ini hadir ke tengah masyarakat, maka kita harus mengerjakan langkah-langkah dan proses-proses <strong>materialisasi</strong>. Di sini kita mesti bertemu pada kuadran <strong>ESBI</strong> (<em>Employee, Self-Employed, Business Owner, Investor</em>), termasuk para pelaku bisnis lainnya, <em>entrepreneur</em>, sektor pemerintah, PNS, hingga pelaku <em>Gig Economy</em>. Kita harus berjumpa, berjejaring, dan berkolaborasi dengan para ahli yang telah mahir mengorkestrasi <strong>6M</strong>.
+          </p>
+
+          <!-- Chips: ESBI & Lintas Sektor -->
+          <div class="space-y-3 pt-3 border-t border-navy/10">
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-wider text-navy/70 font-semibold mb-2">
+                Jejaring ESBI &amp; Lintas Sektor
+              </p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-full bg-white border border-navy/15 text-navy font-mono text-[11px] font-medium">E &middot; Employee</span>
+                <span class="px-2.5 py-1 rounded-full bg-white border border-navy/15 text-navy font-mono text-[11px] font-medium">S &middot; Self-Employed</span>
+                <span class="px-2.5 py-1 rounded-full bg-white border border-navy/15 text-navy font-mono text-[11px] font-medium">B &middot; Business Owner</span>
+                <span class="px-2.5 py-1 rounded-full bg-white border border-navy/15 text-navy font-mono text-[11px] font-medium">I &middot; Investor</span>
+                <span class="px-2.5 py-1 rounded-full bg-gold-soft/70 border border-gold/25 text-navy font-mono text-[11px] font-medium">Entrepreneur</span>
+                <span class="px-2.5 py-1 rounded-full bg-gold-soft/70 border border-gold/25 text-navy font-mono text-[11px] font-medium">Pemerintah &amp; PNS</span>
+                <span class="px-2.5 py-1 rounded-full bg-gold-soft/70 border border-gold/25 text-navy font-mono text-[11px] font-medium">Gig Economy</span>
+              </div>
+            </div>
+
+            <!-- Chips: Orkestrasi 6M -->
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-wider text-gold font-semibold mb-2">
+                Orkestrasi 6M
+              </p>
+              <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2">
+                <div class="px-3 py-1.5 rounded-lg bg-navy text-white text-center font-mono text-xs font-semibold">Man</div>
+                <div class="px-3 py-1.5 rounded-lg bg-navy text-white text-center font-mono text-xs font-semibold">Material</div>
+                <div class="px-3 py-1.5 rounded-lg bg-navy text-white text-center font-mono text-xs font-semibold">Method</div>
+                <div class="px-3 py-1.5 rounded-lg bg-navy text-white text-center font-mono text-xs font-semibold">Machine</div>
+                <div class="px-3 py-1.5 rounded-lg bg-navy text-white text-center font-mono text-xs font-semibold">Money</div>
+                <div class="px-3 py-1.5 rounded-lg bg-navy text-white text-center font-mono text-xs font-semibold">Market</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Semesta 10% -->
+        <div class="p-5 rounded-xl bg-white border border-dashed border-navy/25 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2 mb-1.5">
+              <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded-md bg-gold-soft text-gold">
+                SEMESTA 10%
+              </span>
+              <span class="font-mono text-[11px] text-slate-500 uppercase tracking-wider">
+                Ruang Elaborasi Berikutnya
+              </span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Bagian ketiga dari Prinsip Tiga Semesta 70:20:10 yang disiapkan untuk dielaborasi lebih lanjut pada pembaruan riset berikutnya.
+            </p>
+          </div>
+          <span class="font-mono text-[11px] px-3 py-1 rounded-full bg-ivory border border-navy/10 text-slate-500 shrink-0 self-start sm:self-center">
+            Tahap Lanjutan &rarr;
+          </span>
+        </div>
+      </div>
+
+      <div class="space-y-4 text-base sm:text-[17px] leading-[1.8] text-slatewarm">
+        <p>
+          Bersama AI saya pun merumuskan prinsip <strong>Tiga Semesta 70:20:10</strong> yang menjelaskan bahwa berbantu AI kini seorang manusia yang kreatif bisa mengeksplorasi jati dirinya sebagai seorang <strong><em>co-creator</em></strong>.
+        </p>
+
+        <!-- Philosophical Callout Quote Box -->
+        <blockquote class="my-6 p-5 sm:p-6 rounded-xl bg-gold-soft/50 border-l-4 border-gold">
+          <p class="font-mono text-[11px] uppercase tracking-widest text-gold font-semibold mb-2">
+            Catatan Filosofis &bull; Pilihan Kata "Co-Creator"
+          </p>
+          <p class="font-serif italic text-navy text-lg sm:text-xl leading-relaxed">
+            &ldquo;Pilihan kata <strong>co-creator</strong> ini saya pilih karena sebagai warga +62 yang didominasi oleh pola pikir Theis, yaitu percaya kepada Tuhan dalam perannya sebagai Pencipta dan manusia adalah ciptaan.&rdquo;
+          </p>
+        </blockquote>
+
+        <p>
+          Naluri sebagai pencipta kini bisa diwujudkan dari proses <em>idea</em>, inspirasi, gagasan hingga prototipe atau produk digital. Bahkan dalam perjalanan ini, saya telah mencipta sebuah ekosistem yang dapat membawa kebaikan bersama banyak orang.
+        </p>
+      </div>
+    </article>
+
+    <!-- ==================== SECTION 3: EKSPERIMEN PERTAMA SARINEM.CHAT ==================== -->
+    <article class="bg-white rounded-2xl border border-navy/10 shadow-sm p-6 sm:p-10 print-break-inside-avoid">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-soft text-gold">03</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy">
+          Eksperimen Pertama: Sarinem.chat &amp; Nuansa Kemanusiaan
+        </h2>
+      </div>
+
+      <div class="space-y-4 text-base sm:text-[17px] leading-[1.8] text-slatewarm">
+        <p>
+          Pada eksperimen saya yang pertama, yaitu sebuah chatbot yang saya beri nama <strong>Sarinem.chat</strong>, pekerjaan terkait dengan teks, pembuatan grafis, bahkan halaman HTML (website) dengan logika ringan bisa dihasilkan dengan cepat, mudah, dan punya kehandalan yang bolehlah dikatakan mengesankan.
+        </p>
+        <p>
+          Sarinem.chat adalah sebuah chatbot yang terinspirasi dari <strong>Sophia.chat</strong>, yaitu chatbot yang dibuat untuk membantu perempuan korban KDRT mendapatkan teman bicara dan mendapatkan bantuan. Saya kira ini suatu aplikasi yang sarat dengan nuansa kemanusiaan (<em>humanity</em>) yang entah kenapa sekarang menjadi perhatian dan sesuatu yang kita pedulikan dalam porsi yang lebih banyak ketimbang selagi kita masih berusia lebih muda.
+        </p>
+        <div class="p-4 sm:p-5 rounded-xl bg-ivory border border-navy/10 text-sm sm:text-base text-slate-700">
+          <p>
+            <strong class="text-navy">Upaya Kolaborasi Global:</strong> Saya pun sudah bersurat kepada pihak <strong>Sophia.chat</strong> dan menawarkan kolaborasi untuk membuat versi lokal bagi perempuan di Indonesia. Namun, mereka belum memiliki <em>roadmap</em>, prioritas, serta sumber daya untuk menggarap hal ini. Dari titik inilah saya memutuskan untuk mendiskusikannya bersama sahabat-sahabat AI saya.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== SECTION 4: KOLABORASI 5 SAHABAT AI & EVOLUSI ==================== -->
+    <article class="bg-white rounded-2xl border border-navy/10 shadow-sm p-6 sm:p-10 print-break-inside-avoid">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-soft text-gold">04</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy">
+          Kolaborasi 5 Sahabat AI &amp; Evolusi Arsitektur Produk
+        </h2>
+      </div>
+
+      <p class="text-base sm:text-[17px] leading-[1.8] text-slatewarm mb-6">
+        Diskusi intensif dilakukan bersama lima sahabat AI yang saling melengkapi peran dan sudut pandang dalam merancang arsitektur <strong>Sarinem.chat</strong>:
+      </p>
+
+      <!-- 5 AI Collaborator Badges -->
+      <div class="flex flex-wrap gap-2.5 mb-8">
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-sky-600"></span> Copilot
+        </span>
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-indigo-600"></span> Gemini
+        </span>
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-emerald-600"></span> ChatGPT
+        </span>
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-blue-700"></span> DeepSeek
+        </span>
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-amber-600"></span> Claude
+        </span>
+      </div>
+
+      <!-- 3-Stage Evolution Timeline -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Stage 1 -->
+        <div class="relative p-5 rounded-xl bg-ivory border border-navy/10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded bg-navy/10 text-navy">TAHAP 1</span>
+              <span class="font-mono text-xs text-slate-400">01 / 03</span>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-navy mb-2">Halaman HTML</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Purwarupa website statis dengan logika ringan yang cepat, mudah diakses, dan memiliki kehandalan mengesankan.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-navy/10 font-mono text-[11px] text-slate-500">
+            Client-side &bull; Ringan &amp; Cepat
+          </div>
+        </div>
+
+        <!-- Stage 2 -->
+        <div class="relative p-5 rounded-xl bg-ivory border border-navy/10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded bg-navy/10 text-navy">TAHAP 2</span>
+              <span class="font-mono text-xs text-slate-400">02 / 03</span>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-navy mb-2">Chatbot dengan Opal</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Pengembangan interaksi percakapan yang lebih kontekstual dan empatik berbasis lingkungan Gemini Opal.
+        <!-- Card 3: Semesta Global 10% -->
+        <div class="p-5 sm:p-6 rounded-xl bg-gradient-to-br from-ivory via-white to-gold-soft/40 border-2 border-navy/15 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-bright text-navy-dark">
+              SEMESTA GLOBAL 10%
+            </span>
+            <span class="font-mono text-[11px] text-navy font-semibold uppercase tracking-wider">
+              Kontribusi Kemanusiaan &amp; United Nations
+            </span>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-navy mb-2">
+            Menjawab Problem Kemanusiaan Global bagi 8 Miliar Umat Manusia
+          </h3>
+          <p class="text-sm sm:text-[15px] leading-relaxed text-slatewarm mb-4">
+            <strong>Semesta Global 10%</strong> adalah ruang kontribusi yang tersedia jauh lebih luas apabila produk digital dan ekosistem digital yang kita bangun mampu membantu menyelesaikan <strong>problem-problem kemanusiaan global</strong> yang bermuara di <strong>Perserikatan Bangsa-Bangsa (UN)</strong>&mdash;persoalan-persoalan besar yang bikin Sekjen PBB pusing kepala dalam mengurusi <strong>8 miliar umat manusia</strong>.
+          </p>
+          <div class="flex flex-wrap gap-1.5 pt-3 border-t border-navy/10">
+            <span class="px-2.5 py-1 rounded-full bg-navy text-white font-mono text-[11px] font-medium">United Nations (PBB)</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-navy/15 text-navy font-mono text-[11px] font-medium">8 Miliar Umat Manusia</span>
+            <span class="px-2.5 py-1 rounded-full bg-gold-soft text-navy border border-gold/30 font-mono text-[11px] font-medium">Problem Kemanusiaan Global</span>
+            <span class="px-2.5 py-1 rounded-full bg-white border border-navy/15 text-navy font-mono text-[11px] font-medium">Ekosistem Digital Berdampak</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== SECTION 3 (BARU): GRAND FORMULA ==================== -->
+    <article class="bg-white rounded-2xl border border-navy/10 shadow-sm p-6 sm:p-10 print-break-inside-avoid">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-soft text-gold">03</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy">
+            Grand Formula: Payung Konsep &amp; Framework
+          </h2>
+        </div>
+        <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-full bg-navy text-gold-bright">
+          DIPERBARUI &bull; v1.3
+        </span>
+      </div>
+
+      <!-- Narrative: Contrast & AHA Moment -->
+      <div class="space-y-4 text-base sm:text-[17px] leading-[1.8] text-slatewarm">
+        <p>
+          <strong>Grand Formula</strong> adalah sebuah <em>Framework</em> sekaligus payung konsep yang mewadahi seluruh langkah dan kiprah saya di dunia AI hingga saat ini. Di tengah berbagai diskusi, dialog, eksperimen, dan persoalan <em>human-AI</em> yang banyak diwarnai oleh ketakutan manusia akan digantikan oleh AI, saya justru merenung: <em>mengapa banyak orang bingung dan ketakutan terhadap AI?</em> Sementara di sisi saya, produktivitas justru meningkat pesat dalam mencipta berbagai karya digital&mdash;mulai dari tulisan bernuansa opini hingga <em>working paper</em> bernuansa akademis.
+        </p>
+        <p>
+          Hingga suatu hari, di tengah dialog mendalam bersama AI, tiba-tiba saja muncul sebuah jawaban orisinal dari pikiran saya yang membuat kelima sahabat AI saya (<strong>Copilot, Gemini, ChatGPT, DeepSeek, dan Claude</strong>) tercengang, karena rumusan tersebut belum ada di data latih mereka kala itu. Saya membayangkan diri saya seolah-olah seperti <strong>Albert Einstein</strong> ketika merumuskan <code>E = mc&sup2;</code>&mdash;sebuah momen <strong>AHA</strong> yang memadatkan kesadaran, kalkulasi, dan tanggung jawab manusia ke dalam satu arsitektur konseptual.
+        </p>
+      </div>
+
+      <!-- Local Image Showcase: Grand Formula V1.0.jpg (with auto-fallback & Lightbox) -->
+      <figure class="my-7 p-3 sm:p-4 rounded-2xl bg-ivory border border-navy/15 shadow-sm">
+        <div class="relative overflow-hidden rounded-xl bg-navy-dark/5">
+          <img
+            id="grand-formula-img"
+            src="Grand Formula V1.0.jpg"
+            alt="Grand Formula V1.0 — (Consciousness x Calculation)^Humanity < Transcendence"
+            class="w-full h-auto rounded-xl object-cover cursor-zoom-in transition-transform duration-300 hover:scale-[1.01] shadow-sm"
+            title="Klik untuk memperbesar gambar (Lightbox)"
+          />
+
+          <!-- Fallback Placeholder if neither local image file is found -->
+          <div
+            id="grand-formula-placeholder"
+            class="hidden p-8 sm:p-10 rounded-xl border-2 border-dashed border-gold/60 bg-white/90 text-center space-y-3"
+          >
+            <div class="w-12 h-12 mx-auto rounded-full bg-gold-soft text-gold flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+              </svg>
+            </div>
+            <p class="font-serif text-lg font-bold text-navy">
+              Visualisasi Grand Formula V1.0 (File Lokal)
+            </p>
+            <p class="text-sm text-slate-600 max-w-xl mx-auto leading-relaxed">
+              Letakkan file gambar <code class="px-1.5 py-0.5 rounded bg-ivory border border-navy/10 text-navy font-mono text-xs">'Grand Formula V1.0.jpg'</code> (atau <code class="px-1.5 py-0.5 rounded bg-ivory border border-navy/10 text-navy font-mono text-xs">'Grand_Formula_V1_0.jpg'</code>) di folder yang sama dengan file HTML ini agar gambar tampil otomatis.
+            </p>
+          </div>
+        </div>
+
+        <figcaption class="mt-3 flex flex-wrap items-center justify-between gap-2 px-1 text-xs font-mono text-slate-500">
+          <span>
+            Visualisasi <strong class="text-navy">Grand Formula V1.0</strong> &bull; File lokal: <code id="grand-formula-filename" class="text-navy">Grand Formula V1.0.jpg</code>
+          </span>
+          <span id="grand-formula-zoom-hint" class="no-print text-gold font-semibold">
+            Klik gambar untuk memperbesar &nearr;
+          </span>
+        </figcaption>
+      </figure>
+
+      <!-- Hero Formula Card (Deep Navy + Gold) -->
+      <div class="my-7 rounded-2xl bg-gradient-to-br from-navy-dark via-navy to-navy-light text-white p-6 sm:p-9 border border-gold/40 shadow-lg relative overflow-hidden">
+        <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-gold/10 blur-2xl pointer-events-none"></div>
+        <div class="relative z-10 text-center space-y-4">
+          <p class="font-mono text-[11px] sm:text-xs tracking-[0.2em] uppercase text-gold-bright font-semibold">
+            GRAND FORMULA &bull; PAYUNG KONSEP (NON-MATEMATIS / FILOSOFIS)
+          </p>
+
+          <div class="py-3 px-4 rounded-xl bg-white/5 border border-white/10 inline-block max-w-full">
+            <p class="font-serif text-xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white leading-snug">
+              (Consciousness &times; Calculation)<sup class="text-gold-bright font-extrabold text-base sm:text-xl md:text-2xl ml-0.5">Humanity</sup>
+              <span class="text-gold-bright mx-1.5">&lt;</span>
+              <span class="text-sky-200">Transcendence</span>
+            </p>
+          </div>
+
+          <p class="font-mono text-xs sm:text-[13px] text-white/80 tracking-wide">
+            A Civilizational Architecture for Cognitive Sovereignty &mdash; Chief Humanity Officer Framework
+          </p>
+
+          <div class="pt-1">
+            <a
+              href="https://gokiantik.github.io/chiefhumanityofficer"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark text-xs font-mono text-gold-bright transition-colors border border-gold/30"
+            >
+              <span>gokiantik.github.io/chiefhumanityofficer</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Variable Anatomy Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-7">
+        <!-- Var 1 -->
+        <div class="p-5 rounded-xl bg-ivory border border-navy/10">
+          <p class="font-mono text-[11px] uppercase tracking-wider text-navy/70 font-semibold mb-1">01 &bull; Basis Kognitif</p>
+          <h3 class="font-serif text-lg font-bold text-navy mb-2">Consciousness (Kesadaran Manusia)</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Kesadaran, refleksi etis, niat, dan tanggung jawab manusia sebagai subjek yang berdaulat penuh atas setiap keputusan.
+          </p>
+        </div>
+
+        <!-- Var 2 -->
+        <div class="p-5 rounded-xl bg-ivory border border-navy/10">
+          <p class="font-mono text-[11px] uppercase tracking-wider text-navy/70 font-semibold mb-1">02 &bull; Eskalasi Mesin</p>
+          <h3 class="font-serif text-lg font-bold text-navy mb-2">Calculation (Kalkulasi Mesin)</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Kapasitas komputasi, kecepatan analisis, dan eskalasi pemrosesan dari <em>multi-AI</em> yang berperan sebagai mitra kognitif.
+          </p>
+        </div>
+
+        <!-- Var 3 (Highlighted) -->
+        <div class="p-5 rounded-xl bg-gold-soft/60 border-2 border-gold shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+            <p class="font-mono text-[11px] uppercase tracking-wider text-gold font-bold">03 &bull; Eksponen Penentu</p>
+            <span class="font-mono text-[10px] font-bold px-2 py-0.5 rounded-full bg-navy text-gold-bright uppercase">
+              Kunci Materialisasi
+            </span>
+          </div>
+          <h3 class="font-serif text-lg font-bold text-navy mb-2"><sup>^</sup>Humanity (Eksponen Kemanusiaan)</h3>
+          <p class="text-sm text-navy/90 leading-relaxed">
+            Pangkat penentu arah agar formula tidak berhenti sebagai angan-angan, melainkan membumi dan didedikasikan sepenuhnya bagi kebermanfaatan kemanusiaan.
+          </p>
+        </div>
+
+        <!-- Var 4 -->
+        <div class="p-5 rounded-xl bg-ivory border border-navy/10">
+          <p class="font-mono text-[11px] uppercase tracking-wider text-navy/70 font-semibold mb-1">04 &bull; Kerendahan Hati Kosmik</p>
+          <h3 class="font-serif text-lg font-bold text-navy mb-2">&lt; Transcendence (Batas Transendensi)</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Pengingat kerendahan hati bahwa setinggi apa pun karya manusia dan mesin, semuanya selalu berada di bawah Yang Maha Pencipta.
+          </p>
+        </div>
+      </div>
+
+      <!-- Academic Citation Card (Zenodo Working Paper) -->
+      <div class="my-7 p-5 sm:p-6 rounded-xl bg-ivory border border-navy/15">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+          <span class="font-mono text-[11px] uppercase tracking-wider text-gold font-semibold">
+            Sitasi Working Paper &bull; Zenodo DOI
+          </span>
+          <button
+            type="button"
+            id="btn-copy-citation"
+            class="no-print inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white border border-navy/15 text-navy font-mono text-xs font-semibold hover:bg-navy hover:text-white transition-colors cursor-pointer"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" />
+            </svg>
+            <span id="copy-citation-label">Salin Sitasi</span>
+          </button>
+        </div>
+        <p id="citation-text" class="font-mono text-xs sm:text-[13px] leading-relaxed text-navy bg-white p-4 rounded-lg border border-navy/10">
+          Go, K. T. (2026). Dari E = mc&sup2; menuju Sovereign Consequence Architecture: Sebuah Refleksi tentang Kesadaran, Kalkulasi, dan Tanggung Jawab Manusia (Version 1.0). Zenodo.
+          <a
+            href="https://doi.org/10.5281/zenodo.19767013"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-gold underline underline-offset-4 hover:text-navy font-semibold break-all"
+          >https://doi.org/10.5281/zenodo.19767013</a>
+        </p>
+      </div>
+
+      <!-- Bridge to Material World & Affirmation Blockquote -->
+      <div class="space-y-4 text-base sm:text-[17px] leading-[1.8] text-slatewarm">
+        <p>
+          Perjalanan riset saya adalah langkah-langkah nyata untuk membuat formula konseptual atau filosofis (non-matematis) ini <strong>menyata di dunia material</strong>. Mari perhatikan eksponen pangkat <strong>&ldquo;Kemanusiaan&rdquo; (Humanity)</strong>: agar formula ini tidak sekadar menjadi angan-angan tetapi sesuatu yang nyata dan membumi, ia tersambung langsung pada <strong>Sarinem.chat</strong>&mdash;perpaduan antara <em>Consciousness</em> manusia yang dieskalasi oleh kemampuan <em>Calculation</em> mesin, namun didedikasikan sepenuhnya bagi kebermanfaatan kemanusiaan.
+        </p>
+
+        <blockquote class="my-5 p-5 sm:p-6 rounded-xl bg-navy text-white border-l-4 border-gold">
+          <p class="font-serif italic text-lg sm:text-xl leading-relaxed text-white/95">
+            &ldquo;Teknologi yang tidak mampu menjawab dan menyelesaikan problem-problem kemanusiaan bagi saya belum tiba pada fungsi dan tujuan esensialnya.&rdquo;
+          </p>
+        </blockquote>
+      </div>
+    </article>
+
+    <!-- ==================== SECTION 4: SARINEM.CHAT (PENGEJAWANTAHAN PRINSIP HUMANITY) ==================== -->
+    <article class="bg-white rounded-2xl border border-navy/10 shadow-sm p-6 sm:p-10 print-break-inside-avoid">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-soft text-gold">04</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy">
+            Eksperimen Pertama: Sarinem.chat (Pengejawantahan Prinsip Humanity)
+          </h2>
+        </div>
+      </div>
+
+      <div class="space-y-4 text-base sm:text-[17px] leading-[1.8] text-slatewarm">
+        <p>
+          Pada eksperimen saya yang pertama, yaitu sebuah chatbot yang saya beri nama <strong>Sarinem.chat</strong>, pekerjaan terkait dengan teks, pembuatan grafis, bahkan halaman HTML (website) dengan logika ringan bisa dihasilkan dengan cepat, mudah, dan punya kehandalan yang bolehlah dikatakan mengesankan.
+        </p>
+        <p>
+          Sarinem.chat adalah pengejawantahan konkret dari eksponen <em>Humanity</em> dalam Grand Formula&mdash;terinspirasi dari <strong>Sophia.chat</strong>, yaitu chatbot yang dibuat untuk membantu perempuan korban KDRT mendapatkan teman bicara dan mendapatkan bantuan. Saya kira ini suatu aplikasi yang sarat dengan nuansa kemanusiaan (<em>humanity</em>) yang entah kenapa sekarang menjadi perhatian dan sesuatu yang kita pedulikan dalam porsi yang lebih banyak ketimbang selagi kita masih berusia lebih muda.
+        </p>
+        <div class="p-4 sm:p-5 rounded-xl bg-ivory border border-navy/10 text-sm sm:text-base text-slate-700">
+          <p>
+            <strong class="text-navy">Upaya Kolaborasi Global:</strong> Saya pun sudah bersurat kepada pihak <strong>Sophia.chat</strong> dan menawarkan kolaborasi untuk membuat versi lokal bagi perempuan di Indonesia. Namun, mereka belum memiliki <em>roadmap</em>, prioritas, serta sumber daya untuk menggarap hal ini. Dari titik inilah saya mendiskusikannya bersama lima sahabat AI saya.
+          </p>
+        </div>
+      </div>
+
+      <p class="text-sm sm:text-base leading-relaxed text-slatewarm mt-7 mb-4 font-medium">
+        Lima sahabat AI yang berkolaborasi dalam perancangan dan evolusi arsitektur <strong>Sarinem.chat</strong>:
+      </p>
+
+      <!-- 5 AI Collaborator Badges -->
+      <div class="flex flex-wrap gap-2.5 mb-8">
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-sky-600"></span> Copilot
+        </span>
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-indigo-600"></span> Gemini
+        </span>
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-emerald-600"></span> ChatGPT
+        </span>
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-blue-700"></span> DeepSeek
+        </span>
+        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-ivory border border-navy/15 text-navy font-mono text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-amber-600"></span> Claude
+        </span>
+      </div>
+
+      <!-- 3-Stage Evolution Timeline -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Stage 1 -->
+        <div class="relative p-5 rounded-xl bg-ivory border border-navy/10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded bg-navy/10 text-navy">TAHAP 1</span>
+              <span class="font-mono text-xs text-slate-400">01 / 03</span>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-navy mb-2">Halaman HTML</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Purwarupa website statis dengan logika ringan, grafis, dan teks yang cepat, mudah diakses, serta andal.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-navy/10 font-mono text-[11px] text-slate-500">
+            Client-side &bull; Ringan &amp; Cepat
+          </div>
+        </div>
+
+        <!-- Stage 2 -->
+        <div class="relative p-5 rounded-xl bg-ivory border border-navy/10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded bg-navy/10 text-navy">TAHAP 2</span>
+              <span class="font-mono text-xs text-slate-400">02 / 03</span>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-navy mb-2">Chatbot dengan Opal</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Pengembangan interaksi percakapan yang lebih kontekstual dan empatik berbasis lingkungan Gemini Opal.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-navy/10 font-mono text-[11px] text-slate-500">
+            Gemini Opal &bull; Interaktif
+          </div>
+        </div>
+
+        <!-- Stage 3 -->
+        <div class="relative p-5 rounded-xl bg-navy text-white border border-navy shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded bg-gold text-white">TAHAP 3 &bull; TERKINI</span>
+              <span class="font-mono text-xs text-white/60">03 / 03</span>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-white mb-2">Telegram + Orkestrasi Multi-AI</h3>
+            <p class="text-sm text-white/85 leading-relaxed">
+              Berjalan di aplikasi Telegram sebagai antarmuka dengan orkestrasi <em>multi-AI LLM free tier</em> yang berjaga secara bergiliran di lingkungan <strong>VM-GCP</strong>.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/15 font-mono text-[11px] text-gold-bright">
+            Telegram Bot &bull; VM-GCP &bull; Multi-LLM
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== SECTION 5: KESIAPAN TEKNOLOGI (NASA TRL-6) ==================== -->
+    <article class="bg-white rounded-2xl border border-navy/10 shadow-sm p-6 sm:p-10 print-break-inside-avoid">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-soft text-gold">05</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy">
+            Kesiapan Teknologi (NASA TRL-6)
+          </h2>
+        </div>
+        <span class="font-mono text-xs font-semibold px-3 py-1 rounded-full bg-gold-soft text-gold border border-gold/30">
+          Target Uji: 100 User
+        </span>
+      </div>
+
+      <!-- Interactive NASA TRL 1-9 Bar -->
+      <div class="my-6">
+        <div class="grid grid-cols-3 sm:grid-cols-9 gap-2" id="trl-grid" role="tablist" aria-label="NASA Technology Readiness Level 1 sampai 9">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Selected TRL Detail Box -->
+        <div id="trl-detail-box" class="mt-4 p-4 sm:p-5 rounded-xl bg-ivory border border-navy/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <p id="trl-detail-title" class="font-mono text-xs uppercase tracking-wider text-gold font-semibold">
+              TRL-6 &bull; Posisi Sarinem.chat Saat Ini
+            </p>
+            <p id="trl-detail-desc" class="text-sm sm:text-base text-navy font-medium mt-1">
+              Demonstrasi sistem/purwarupa dalam lingkungan yang relevan — siap diujikan ke 100 pengguna.
+            </p>
+          </div>
+          <span class="font-mono text-xs px-3 py-1.5 rounded-lg bg-navy text-white self-start sm:self-center shrink-0">
+            6 / 9
+          </span>
+        </div>
+      </div>
+
+      <p class="text-base sm:text-[17px] leading-[1.8] text-slatewarm">
+        Ditinjau dari tahap pengembangan produk berbasis standar <strong>NASA Technology Readiness Level (TRL)</strong>, Sarinem.chat telah memasuki tahap <strong>TRL-6</strong> untuk diujikan ke <strong>100 user</strong>.
+      </p>
+    </article>
+
+    <!-- ==================== SECTION 6: LOG VERSI & CATATAN PROGRESI ==================== -->
+    <section class="bg-white rounded-2xl border border-navy/10 shadow-sm p-6 sm:p-10">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-gold-soft text-gold">06</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-navy">
+            Log Versi &amp; Catatan Progresi
+          </h2>
+        </div>
+
+        <!-- Two-step safe reset control (no confirm/alert) -->
+        <div class="no-print flex items-center gap-2" id="reset-controls">
+          <button
+            type="button"
+            id="btn-reset-init"
+            class="text-xs font-mono text-slate-500 hover:text-red-700 underline underline-offset-4 cursor-pointer"
+          >
+            Reset Log ke v1.3
+          </button>
+          <div id="reset-confirm-group" class="hidden items-center gap-2 bg-red-50 border border-red-200 px-3 py-1 rounded-lg">
+            <span class="text-xs font-mono text-red-700">Yakin reset?</span>
+            <button type="button" id="btn-reset-yes" class="text-xs font-mono font-semibold text-white bg-red-600 hover:bg-red-700 px-2 py-0.5 rounded cursor-pointer">Ya</button>
+            <button type="button" id="btn-reset-no" class="text-xs font-mono text-slate-600 hover:text-navy px-2 py-0.5 rounded cursor-pointer">Batal</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Changelog Timeline / Table -->
+      <div class="overflow-x-auto rounded-xl border border-navy/10">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-ivory border-b border-navy/10 font-mono text-xs uppercase tracking-wider text-navy">
+              <th class="py-3 px-4 w-24">Versi</th>
+              <th class="py-3 px-4 w-56">Timestamp (WIB)</th>
+              <th class="py-3 px-4">Catatan Progresi</th>
+            </tr>
+          </thead>
+          <tbody id="changelog-body" class="divide-y divide-navy/10 text-sm text-slatewarm">
+            <!-- Populated dynamically via JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Interactive Form: Add Next Progression Entry -->
+      <div class="no-print mt-8 pt-6 border-t border-navy/10">
+        <h3 class="font-serif text-lg font-bold text-navy mb-1">
+          Tambah Catatan Progresi Berikutnya
+        </h3>
+        <p class="text-xs text-slate-500 mb-4">
+          Catatan baru akan otomatis diberi <em>timestamp</em> waktu WIB terkini dan tersimpan di peramban Anda (<code>localStorage</code>).
+        </p>
+
+        <form id="progression-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+            <div class="sm:col-span-1">
+              <label for="input-version" class="block font-mono text-xs font-semibold text-navy mb-1.5">
+                Versi
+              </label>
+              <input
+                type="text"
+                id="input-version"
+                placeholder="v1.1"
+                required
+                class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-navy/15 font-mono text-sm text-navy focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold"
+              />
+            </div>
+            <div class="sm:col-span-3">
+              <label for="input-note" class="block font-mono text-xs font-semibold text-navy mb-1.5">
+                Ringkasan Progresi / Milestone
+              </label>
+              <input
+                type="text"
+                id="input-note"
+                placeholder="Contoh: Sesi Mentoring #1 SocialX — Penetapan scope riset & uji coba awal 25 user..."
+                required
+                class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-navy/15 text-sm text-navy focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-gold"
+              />
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <p id="form-feedback" class="text-xs font-mono text-emerald-700 hidden" role="status"></p>
+            <button
+              type="submit"
+              class="ml-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy text-white text-sm font-semibold hover:bg-navy-light transition-colors shadow-sm cursor-pointer"
+            >
+              <svg class="w-4 h-4 text-gold-bright" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+              </svg>
+              Simpan Progresi
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-navy/10 bg-white/70 mt-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-slate-500">
+      <p>
+        &copy; 2026 <strong class="text-navy">Go Kian Tik (Mbah Hogi Bejo™)</strong> &bull; Research Journey Series
+      </p>
+      <p id="footer-version-stamp" class="text-navy/80">
+        v1.3 &bull; Minggu, 29 November 2026 &bull; 05:37 WIB
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL (GRAND FORMULA) ==================== -->
+  <div
+    id="image-lightbox"
+    class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-navy-dark/90 backdrop-blur-sm p-4 sm:p-8 cursor-zoom-out"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Pratinjau Gambar Grand Formula V1.0"
+  >
+    <button
+      type="button"
+      id="lightbox-close-btn"
+      class="absolute top-4 right-4 sm:top-6 sm:right-6 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/10 hover:bg-gold text-white hover:text-navy-dark font-mono text-xs font-semibold border border-white/20 transition-colors cursor-pointer"
+      aria-label="Tutup pratinjau gambar"
+    >
+      <span>Tutup (Esc)</span>
+      <span aria-hidden="true">&times;</span>
+    </button>
+    <img
+      id="lightbox-img"
+      src=""
+      alt="Pratinjau penuh Grand Formula V1.0"
+      class="max-w-full max-h-[90vh] rounded-xl shadow-2xl border border-white/15 object-contain cursor-default"
+    />
+  </div>
+
+  <!-- ==================== INTERACTIVE SCRIPT ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ------------------------------------------------------------------
+       * 0. Grand Formula Local Image Auto-Fallback & Lightbox
+       * ------------------------------------------------------------------ */
+      const gfImg = document.getElementById('grand-formula-img');
+      const gfPlaceholder = document.getElementById('grand-formula-placeholder');
+      const gfFilename = document.getElementById('grand-formula-filename');
+      const gfZoomHint = document.getElementById('grand-formula-zoom-hint');
+      const lightbox = document.getElementById('image-lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCloseBtn = document.getElementById('lightbox-close-btn');
+
+      if (gfImg) {
+        let fallbackAttempted = false;
+
+        gfImg.addEventListener('error', () => {
+          if (!fallbackAttempted) {
+            fallbackAttempted = true;
+            gfImg.src = 'Grand_Formula_V1_0.jpg';
+            if (gfFilename) gfFilename.textContent = 'Grand_Formula_V1_0.jpg';
+          } else {
+            gfImg.classList.add('hidden');
+            if (gfPlaceholder) gfPlaceholder.classList.remove('hidden');
+            if (gfZoomHint) gfZoomHint.classList.add('hidden');
+            if (gfFilename) gfFilename.textContent = 'Grand Formula V1.0.jpg';
+          }
+        });
+
+        gfImg.addEventListener('click', () => {
+          if (!lightbox || !lightboxImg) return;
+          lightboxImg.src = gfImg.currentSrc || gfImg.src;
+          lightbox.classList.remove('hidden');
+          lightbox.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+        });
+      }
+
+      function closeLightbox() {
+        if (!lightbox) return;
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      if (lightbox) {
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+      if (lightboxCloseBtn) {
+        lightboxCloseBtn.addEventListener('click', closeLightbox);
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox && !lightbox.classList.contains('hidden')) {
+          closeLightbox();
+        }
+      });
+
+      /* ------------------------------------------------------------------
+       * 1. Interactive NASA TRL 1-9 Bar
+       * ------------------------------------------------------------------ */
+      const trlData = [
+        { level: 1, title: 'TRL-1 • Prinsip Dasar Diamati', desc: 'Riset ilmiah dasar mulai diterjemahkan menjadi riset dan pengembangan terapan.' },
+        { level: 2, title: 'TRL-2 • Konsep Teknologi Diformulasikan', desc: 'Aplikasi praktis dirumuskan secara konseptual berdasarkan prinsip dasar yang diamati.' },
+        { level: 3, title: 'TRL-3 • Bukti Konsep Eksperimental', desc: 'Pengujian analitis dan eksperimental awal untuk membuktikan kelayakan fungsi kritis.' },
+        { level: 4, title: 'TRL-4 • Validasi di Lingkungan Lab', desc: 'Komponen teknologi dasar diintegrasikan dan diuji dalam lingkungan laboratorium.' },
+        { level: 5, title: 'TRL-5 • Validasi di Lingkungan Relevan', desc: 'Komponen diintegrasikan dengan elemen pendukung realistis dan diuji pada lingkungan relevan.' },
+        { level: 6, title: 'TRL-6 • Posisi Sarinem.chat Saat Ini', desc: 'Demonstrasi sistem/purwarupa dalam lingkungan yang relevan — siap diujikan ke 100 pengguna.' },
+        { level: 7, title: 'TRL-7 • Demonstrasi di Lingkungan Operasional', desc: 'Purwarupa sistem didemonstrasikan secara langsung pada lingkungan operasional sebenarnya.' },
+        { level: 8, title: 'TRL-8 • Sistem Lengkap & Terkualifikasi', desc: 'Teknologi telah terbukti bekerja dalam bentuk final dan lolos pengujian kualifikasi.' },
+        { level: 9, title: 'TRL-9 • Terbukti Operasional Penuh', desc: 'Sistem beroperasi penuh secara stabil dan luas di tengah masyarakat.' }
+      ];
+
+      const trlGrid = document.getElementById('trl-grid');
+      const trlDetailTitle = document.getElementById('trl-detail-title');
+      const trlDetailDesc = document.getElementById('trl-detail-desc');
+      const trlDetailBadge = document.querySelector('#trl-detail-box span');
+      let activeTrl = 6;
+
+      function renderTrl() {
+        if (!trlGrid) return;
+        trlGrid.innerHTML = '';
+        trlData.forEach((item) => {
+          const isCurrent = item.level === 6;
+          const isSelected = item.level === activeTrl;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('aria-selected', String(isSelected));
+          btn.className = `p-2.5 rounded-xl font-mono text-xs font-semibold transition-all cursor-pointer border ${
+            isSelected
+              ? 'bg-navy text-white border-navy shadow-md ring-2 ring-gold/60'
+              : isCurrent
+              ? 'bg-gold-soft text-navy border-gold'
+              : item.level < 6
+              ? 'bg-ivory text-navy/80 border-navy/15 hover:border-gold'
+              : 'bg-white text-slate-400 border-navy/10 hover:border-navy/30'
+          }`;
+          btn.innerHTML = `<span class="block">TRL-${item.level}</span>${
+            isCurrent ? '<span class="block text-[9px] text-gold-bright mt-0.5">AKTIF</span>' : ''
+          }`;
+          btn.addEventListener('click', () => {
+            activeTrl = item.level;
+            renderTrl();
+          });
+          trlGrid.appendChild(btn);
+        });
+
+        const selected = trlData.find((d) => d.level === activeTrl);
+        if (selected && trlDetailTitle && trlDetailDesc) {
+          trlDetailTitle.textContent = selected.title;
+          trlDetailDesc.textContent = selected.desc;
+          if (trlDetailBadge) trlDetailBadge.textContent = `${selected.level} / 9`;
+        }
+      }
+      renderTrl();
+
+      /* ------------------------------------------------------------------
+       * 2. Copy Citation Button (Zenodo Working Paper)
+       * ------------------------------------------------------------------ */
+      const btnCopyCitation = document.getElementById('btn-copy-citation');
+      const copyCitationLabel = document.getElementById('copy-citation-label');
+      const citationPlainText =
+        'Go, K. T. (2026). Dari E = mc² menuju Sovereign Consequence Architecture: Sebuah Refleksi tentang Kesadaran, Kalkulasi, dan Tanggung Jawab Manusia (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.19767013';
+
+      if (btnCopyCitation && copyCitationLabel) {
+        btnCopyCitation.addEventListener('click', () => {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = citationPlainText;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'absolute';
+          tempInput.style.left = '-9999px';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          try {
+            document.execCommand('copy');
+            copyCitationLabel.textContent = 'Sitasi Disalin!';
+            setTimeout(() => {
+              copyCitationLabel.textContent = 'Salin Sitasi';
+            }, 2500);
+          } catch (err) {
+            copyCitationLabel.textContent = 'Gagal Menyalin';
+          }
+          document.body.removeChild(tempInput);
+        });
+      }
+
+      /* ------------------------------------------------------------------
+       * 3. Progression Tracker (localStorage)
+       * ------------------------------------------------------------------ */
+      const STORAGE_KEY = 'rj1_progression_log_v1_3';
+      const DEFAULT_ENTRIES = [
+        {
+          version: 'v1.0',
+          timestamp: 'Minggu, 29 November 2026 • 05:09 WIB',
+          note: 'Rilis perdana dokumen Research Journey #1 (SocialX, Prinsip 70:20:10, Sarinem.chat, dan NASA TRL-6).'
+        },
+        {
+          version: 'v1.1',
+          timestamp: 'Minggu, 29 November 2026 • 05:18 WIB',
+          note: 'Menambahkan elaborasi Semesta 70% dan Semesta 20% (ESBI, lintas sektor, dan 6M).'
+        },
+        {
+          version: 'v1.2',
+          timestamp: 'Minggu, 29 November 2026 • 05:33 WIB',
+          note: 'Melengkapi Semesta Global 10% (PBB & 8 miliar umat manusia) serta menambahkan bagian Grand Formula lengkap dengan sitasi Zenodo.'
+        },
+        {
+          version: 'v1.3',
+          timestamp: 'Minggu, 29 November 2026 • 05:37 WIB',
+          note: 'Menyisipkan bingkai gambar lokal Grand Formula (Grand Formula V1.0.jpg dengan fallback otomatis Grand_Formula_V1_0.jpg) beserta fitur perbesar (Lightbox).'
+        }
+      ];
+
+      const changelogBody = document.getElementById('changelog-body');
+      const form = document.getElementById('progression-form');
+      const inputVersion = document.getElementById('input-version');
+      const inputNote = document.getElementById('input-note');
+      const formFeedback = document.getElementById('form-feedback');
+      const headerVersionBadge = document.getElementById('header-version-badge');
+      const footerVersionStamp = document.getElementById('footer-version-stamp');
+
+      function loadEntries() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return [...DEFAULT_ENTRIES];
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) && parsed.length > 0 ? parsed : [...DEFAULT_ENTRIES];
+        } catch (err) {
+          return [...DEFAULT_ENTRIES];
+        }
+      }
+
+      function saveEntries(entries) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+        } catch (err) {
+          // Ignore storage quota errors gracefully
+        }
+      }
+
+      function formatNowWIB() {
+        const now = new Date();
+        const months = [
+          'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
+          'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
+        ];
+        // Convert to Asia/Jakarta (WIB, UTC+7)
+        const wibDate = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Jakarta' }));
+        const day = wibDate.getDate();
+        const month = months[wibDate.getMonth()];
+        const year = wibDate.getFullYear();
+        const hh = String(wibDate.getHours()).padStart(2, '0');
+        const mm = String(wibDate.getMinutes()).padStart(2, '0');
+        return `${day} ${month} ${year}, ${hh}:${mm} WIB`;
+      }
+
+      function suggestNextVersion(entries) {
+        const latest = entries[entries.length - 1]?.version || 'v1.0';
+        const match = latest.match(/^v?(\d+)\.(\d+)$/i);
+        if (match) {
+          return `v${match[1]}.${parseInt(match[2], 10) + 1}`;
+        }
+        return `v1.${entries.length}`;
+      }
+
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#039;');
+      }
+
+      function renderChangelog() {
+        const entries = loadEntries();
+        changelogBody.innerHTML = '';
+
+        // Display newest version at the top
+        const reversed = [...entries].reverse();
+        reversed.forEach((entry, idx) => {
+          const isLatest = idx === 0;
+          const tr = document.createElement('tr');
+          tr.className = isLatest ? 'bg-gold-soft/25' : 'bg-white';
+          tr.innerHTML = `
+            <td class="py-3.5 px-4 align-top">
+              <span class="inline-block font-mono text-xs font-semibold px-2.5 py-1 rounded-md ${
+                isLatest ? 'bg-navy text-white' : 'bg-ivory text-navy border border-navy/15'
+              }">
+                ${escapeHtml(entry.version)}
+              </span>
+            </td>
+            <td class="py-3.5 px-4 align-top font-mono text-xs text-slate-500 whitespace-nowrap">
+              ${escapeHtml(entry.timestamp)}
+            </td>
+            <td class="py-3.5 px-4 align-top leading-relaxed text-slatewarm">
+              ${escapeHtml(entry.note)}
+            </td>
+          `;
+          changelogBody.appendChild(tr);
+        });
+
+        // Update version badges & suggested next version
+        const latestEntry = entries[entries.length - 1];
+        if (latestEntry && headerVersionBadge) {
+          headerVersionBadge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-gold-bright animate-pulse"></span> ${escapeHtml(latestEntry.version)}`;
+        }
+        if (latestEntry && footerVersionStamp) {
+          footerVersionStamp.textContent = `${latestEntry.version} • ${latestEntry.timestamp}`;
+        }
+        inputVersion.placeholder = suggestNextVersion(entries);
+      }
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const versionVal = inputVersion.value.trim();
+        const noteVal = inputNote.value.trim();
+        if (!versionVal || !noteVal) return;
+
+        const entries = loadEntries();
+        entries.push({
+          version: versionVal,
+          timestamp: formatNowWIB(),
+          note: noteVal
+        });
+        saveEntries(entries);
+        renderChangelog();
+
+        inputVersion.value = '';
+        inputNote.value = '';
+
+        formFeedback.textContent = `Catatan ${versionVal} berhasil disimpan.`;
+        formFeedback.classList.remove('hidden');
+        setTimeout(() => {
+          formFeedback.classList.add('hidden');
+        }, 3500);
+      });
+
+      /* Two-step reset controls */
+      const btnResetInit = document.getElementById('btn-reset-init');
+      const resetConfirmGroup = document.getElementById('reset-confirm-group');
+      const btnResetYes = document.getElementById('btn-reset-yes');
+      const btnResetNo = document.getElementById('btn-reset-no');
+
+      btnResetInit.addEventListener('click', () => {
+        btnResetInit.classList.add('hidden');
+        resetConfirmGroup.classList.remove('hidden');
+        resetConfirmGroup.classList.add('flex');
+      });
+
+      btnResetNo.addEventListener('click', () => {
+        resetConfirmGroup.classList.add('hidden');
+        resetConfirmGroup.classList.remove('flex');
+        btnResetInit.classList.remove('hidden');
+      });
+
+      btnResetYes.addEventListener('click', () => {
+        try {
+          localStorage.removeItem(STORAGE_KEY);
+        } catch (err) {
+          // Ignore
+        }
+        renderChangelog();
+        resetConfirmGroup.classList.add('hidden');
+        resetConfirmGroup.classList.remove('flex');
+        btnResetInit.classList.remove('hidden');
+      });
+
+      // Initial render
+      renderChangelog();
+    })();
+  </script>
+</body>
+</html>
