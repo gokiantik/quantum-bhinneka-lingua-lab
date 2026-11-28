@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hasil Mentoring Riset #1 — Pak Hogi Bejo × Mas Dito</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --border: rgba(148, 163, 184, 0.18);
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-2: #a78bfa;
+    --gold: #fbbf24;
+    --green: #34d399;
+    --rose: #fb7185;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: radial-gradient(circle at top right, #172554 0%, var(--bg) 45%);
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 28px 20px 56px;
+  }
+
+  /* Hero Header */
+  .hero {
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.92), rgba(15, 23, 42, 0.96));
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 18px;
+    padding: 28px 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 220px;
+    height: 220px;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.22), transparent 70%);
+    pointer-events: none;
+  }
+
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .badge {
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.14);
+    color: var(--accent);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+  }
+
+  .badge.gold {
+    background: rgba(251, 191, 36, 0.12);
+    color: var(--gold);
+    border-color: rgba(251, 191, 36, 0.32);
+  }
+
+  .badge.green {
+    background: rgba(52, 211, 153, 0.12);
+    color: var(--green);
+    border-color: rgba(52, 211, 153, 0.32);
+  }
+
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    line-height: 1.25;
+    color: #ffffff;
+  }
+
+  .subtitle {
+    margin: 0 0 20px;
+    color: var(--muted);
+    font-size: 0.96rem;
+  }
+
+  .meta-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  .meta-item span {
+    display: block;
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+  }
+
+  .meta-item strong {
+    font-size: 0.94rem;
+    color: #fff;
+  }
+
+  .cta-row {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, #0284c7, #38bdf8);
+    color: #082f49;
+    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.3);
+  }
+
+  .btn-outline {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+
+  /* Navigation Tabs */
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0 18px;
+  }
+
+  .tab-btn {
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .tab-btn.active, .tab-btn:hover {
+    color: #fff;
+    border-color: var(--accent);
+    background: rgba(56, 189, 248, 0.14);
+  }
+
+  /* Sections & Cards */
+  .section {
+    display: none;
+    animation: fadeIn 0.25s ease;
+  }
+
+  .section.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 16px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+  }
+
+  .card h2 {
+    margin: 0 0 12px;
+    font-size: 1.06rem;
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .card h3 {
+    margin: 0 0 8px;
+    font-size: 0.98rem;
+    color: #fff;
+  }
+
+  .card p {
+    margin: 0 0 10px;
+    font-size: 0.92rem;
+    color: #cbd5e1;
+  }
+
+  ul, ol {
+    margin: 0;
+    padding-left: 19px;
+    color: #cbd5e1;
+    font-size: 0.92rem;
+  }
+
+  li {
+    margin-bottom: 7px;
+  }
+
+  li strong {
+    color: #fff;
+  }
+
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .stat-box {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+
+  .stat-box .num {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1.2;
+  }
+
+  .stat-box .lbl {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  .formula-box {
+    margin-top: 12px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(251, 191, 36, 0.1), rgba(167, 139, 250, 0.1));
+    border: 1px solid rgba(251, 191, 36, 0.35);
+    font-family: 'Georgia', serif;
+    text-align: center;
+    font-size: 1.02rem;
+    color: #fde68a;
+  }
+
+  .callout {
+    border-left: 4px solid var(--gold);
+    background: rgba(251, 191, 36, 0.08);
+    padding: 14px 16px;
+    border-radius: 0 12px 12px 0;
+    margin-bottom: 16px;
+    font-size: 0.92rem;
+    color: #fef3c7;
+  }
+
+  .callout.rose {
+    border-left-color: var(--rose);
+    background: rgba(251, 113, 133, 0.08);
+    color: #ffe4e6;
+  }
+
+  .callout.green {
+    border-left-color: var(--green);
+    background: rgba(52, 211, 153, 0.08);
+    color: #d1fae5;
+  }
+
+  /* Interactive Checklist */
+  .checklist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: border-color 0.15s ease;
+  }
+
+  .check-item:hover {
+    border-color: var(--accent);
+  }
+
+  .check-item input[type="checkbox"] {
+    margin-top: 4px;
+    width: 17px;
+    height: 17px;
+    accent-color: var(--green);
+    cursor: pointer;
+  }
+
+  .check-item.done .check-text {
+    text-decoration: line-through;
+    color: var(--muted);
+  }
+
+  .tag-mini {
+    display: inline-block;
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: rgba(56, 189, 248, 0.15);
+    color: var(--accent);
+    margin-top: 6px;
+  }
+
+  .tag-mini.warn {
+    background: rgba(251, 191, 36, 0.15);
+    color: var(--gold);
+  }
+
+  a.inline-link {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(56, 189, 248, 0.5);
+  }
+
+  a.inline-link:hover {
+    color: #7dd3fc;
+  }
+
+  footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+
+  @media print {
+    body { background: #fff; color: #0f172a; }
+    .hero, .card, .stat-box, .check-item {
+      background: #fff !important;
+      color: #0f172a !important;
+      border: 1px solid #cbd5e1 !important;
+      box-shadow: none !important;
+    }
+    .tabs, .cta-row { display: none !important; }
+    .section { display: block !important; margin-bottom: 18px; }
+    p, li, h1, h2, h3, strong { color: #0f172a !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <div class="badge-row">
+      <span class="badge">SocialX Research Mentorship</span>
+      <span class="badge gold">Sesi #1 · Log &amp; Peta Aksi</span>
+      <span class="badge green">Status: Aktif</span>
+    </div>
+    <h1>Ringkasan &amp; Peta Tindak Lanjut Mentoring Sesi 1</h1>
+    <p class="subtitle">
+      Dokumentasi terstruktur evaluasi karya, arah fokus akademik, serta langkah konkret menuju publikasi <em>peer-reviewed</em> dan jalur S3 berbasis riset/publikasi.
+    </p>
+
+    <div class="meta-bar">
+      <div class="meta-item">
+        <span>Peserta</span>
+        <strong>Pak Hogi Bejo (Go Kian Tik)</strong>
+      </div>
+      <div class="meta-item">
+        <span>Mentor Sesi 1</span>
+        <strong>Mas Dito</strong>
+      </div>
+      <div class="meta-item">
+        <span>Tanggal Sesi</span>
+        <strong>Kamis, 26 November 2026</strong>
+      </div>
+      <div class="meta-item">
+        <span>ORCID / Portofolio</span>
+        <strong>0009-0004-1424-1603</strong>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://www.canva.com/design/DAHcAQ-w9i0/tsmVKgzGQYxgGH-SUa81dw/watch" target="_blank" rel="noopener">
+        ▶ Tonton Rekaman Zoom Sesi 1 (Canva)
+      </a>
+      <a class="btn btn-outline" href="https://gokiantik.github.io" target="_blank" rel="noopener">
+        🌐 Portal GitHub Pages (gokiantik.github.io)
+      </a>
+      <button class="btn btn-outline" onclick="window.print()">
+        🖨 Cetak / Simpan PDF
+      </button>
+    </div>
+  </header>
+
+  <!-- TABS -->
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" onclick="openTab(event, 'semua')">Ringkasan Lengkap</button>
+    <button class="tab-btn" onclick="openTab(event, 'profil')">1. Profil &amp; Tujuan</button>
+    <button class="tab-btn" onclick="openTab(event, 'karya')">2. Inventaris Karya</button>
+    <button class="tab-btn" onclick="openTab(event, 'feedback')">3. Feedback Mentor</button>
+    <button class="tab-btn" onclick="openTab(event, 'aksi')">4. Kendala &amp; Tindak Lanjut</button>
+  </nav>
+
+  <!-- TAB 1: PROFIL & TUJUAN -->
+  <section id="profil" class="section active" data-group="all">
+    <div class="stat-row">
+      <div class="stat-box">
+        <div class="num">44</div>
+        <div class="lbl">Working Paper Zenodo</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">±1.500</div>
+        <div class="lbl">Total Unduhan Zenodo</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">3</div>
+        <div class="lbl">Paper SSRN (incl. MANUSAKSI-AI)</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">~1,5 Thn</div>
+        <div class="lbl">Otodidak AI Mandiri</div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>1. Profil Peserta</h2>
+        <ul>
+          <li><strong>Status:</strong> Peneliti independen tanpa afiliasi institusi formal.</li>
+          <li><strong>Latar Belakang:</strong> Usia 55 tahun, lulusan S2, memiliki usaha mandiri.</li>
+          <li><strong>Jejak Belajar AI:</strong> Belajar AI secara otodidak selama ±1,5 tahun terakhir dengan produktivitas karya sangat tinggi.</li>
+          <li><strong>Status Publikasi Saat Ini:</strong> 44 <em>working paper</em> di Zenodo (±1.500 unduhan) dan 3 paper di SSRN (termasuk <em>MANUSAKSI-AI v1.2</em>). <strong>Catatan penting:</strong> seluruhnya belum melalui proses <em>peer review</em>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Target &amp; Tujuan Utama</h2>
+        <ul>
+          <li><strong>Karier Akademik:</strong> Membangun rekam jejak dan karier formal sebagai peneliti.</li>
+          <li><strong>Studi Doktoral (S3):</strong> Menempuh S3 jalur riset/publikasi (<em>PhD by Publication</em>) di luar negeri, mengingat keterbatasan dana untuk kuliah reguler.</li>
+          <li><strong>Kontribusi Keilmuan:</strong> Memberikan kontribusi nyata pada isu <strong>"kesadaran" manusia di era AI</strong>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: INVENTARIS KARYA -->
+  <section id="karya" class="section active" data-group="all" style="margin-top:16px;">
+    <div class="card" style="margin-bottom:16px;">
+      <h2>2. Peta Karya &amp; Artefak Eksisting</h2>
+      <div class="grid-2">
+        <div class="card" style="background: var(--surface-2);">
+          <h3>AIRT (Alat Anti-Plagiarisme)</h3>
+          <p>Berupa <em>prompt framework</em> berbasis HTML/JavaScript untuk memeriksa orisinalitas, plagiarisme, dan pengungkapan penggunaan AI pada naskah akademik.</p>
+          <p><strong>Arah Riset:</strong> Dijurnalkan sebagai versi untuk pengguna awam (di luar institusi pengguna Turnitin) dan dijalankan di atas model AI milik sendiri.</p>
+          <a class="inline-link" href="https://gokiantik.github.io" target="_blank">gokiantik.github.io ↗</a>
+          <div><span class="tag-mini">HTML/JS → Target Python &amp; Jurnal</span></div>
+        </div>
+
+        <div class="card" style="background: var(--surface-2);">
+          <h3>Model KLAI GMB ID-Finance</h3>
+          <p>Hasil <em>fine-tuning</em> model Gemma dengan <strong>27 aturan AI keuangan</strong>.</p>
+          <p><strong>Rencana Berikutnya:</strong> Dilatih ulang dengan aturan akademik/pendidikan.</p>
+          <div><span class="tag-mini warn">Prioritas: Belum Diunggah ke Hugging Face</span></div>
+        </div>
+
+        <div class="card" style="background: var(--surface-2);">
+          <h3>GigiMenyanyiBot &amp; Bot Kloning</h3>
+          <ul>
+            <li>Chatbot Telegram berbasis Python + data Google Sheets.</li>
+            <li>AI berjalan lewat <strong>Ollama di Google Cloud</strong> dengan rotasi beberapa API AI gratis.</li>
+            <li>Dapat dikloning orang awam tanpa coding (mulai ditawarkan dalam format workshop).</li>
+          </ul>
+          <div><span class="tag-mini">Produk Praktis &amp; Workshop</span></div>
+        </div>
+
+        <div class="card" style="background: var(--surface-2);">
+          <h3>Sarinem Chat (Chatbot KDRT)</h3>
+          <p>Chatbot pendamping untuk korban KDRT, terinspirasi dari <em>Sophia Chat</em> dan dilokalkan khusus untuk konteks budaya &amp; layanan Indonesia.</p>
+          <div><span class="tag-mini warn">Butuh Validasi Ahli KDRT untuk Akademik</span></div>
+        </div>
+      </div>
+
+      <div class="card" style="background: var(--surface-2); margin-top:16px;">
+        <h3>Konsep &amp; Landasan Filosofis</h3>
+        <ul>
+          <li><strong>Riset Bahasa ("Lingua"):</strong> LLM bekerja secara probabilistik sehingga menghasilkan <em>noise</em>, sementara setiap manusia mempersepsi bahasa melalui "lensanya" masing-masing.</li>
+          <li><strong>Jendela Johari:</strong> Eksplorasi area <em>unknown</em> secara sadar bersama AI.</li>
+          <li><strong>Draf Buku:</strong> <em>Lingua Hygiene</em>.</li>
+        </ul>
+        <div class="formula-box">
+          <strong>Grand Formula:</strong> &nbsp; (Consciousness × Calculation)<sup>Humanity</sup> &lt; Transcendence
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: FEEDBACK MENTOR -->
+  <section id="feedback" class="section active" data-group="all" style="margin-top:16px;">
+    <div class="callout">
+      <strong>Inti Evaluasi Mas Dito:</strong> Basis karya sangat kuat dan konsisten secara filosofis, dengan energi "lapar eksplorasi" yang tinggi. Namun, untuk menembus dunia akademik maupun monetisasi, energi tersebut <strong>wajib dipusatkan ke satu segmen fokus</strong>.
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>3. Realitas Akademik &amp; Pilihan Jalur</h2>
+        <ul>
+          <li><strong>Tentukan Prioritas Utama:</strong> Pilih menjadi <em>wirausaha AI</em> (jualan produk/workshop) atau <em>peneliti</em>. Keduanya terlihat sejalan, tetapi menuntut disiplin dan ritme yang berbeda.</li>
+          <li><strong>Dunia Akademik Tidak Fleksibel:</strong>
+            <ol style="margin-top:6px;">
+              <li>Standar <em>peer review</em> telah mapan puluhan tahun; ide yang terlalu baru atau radikal sering langsung ditolak.</li>
+              <li>Akademik menuntut <strong>satu topik yang dalam</strong>, bukan banyak topik sekaligus.</li>
+              <li>Setiap <em>framework</em> wajib dibuktikan dan divalidasi (contoh: Sarinem Chat wajib divalidasi ahli KDRT).</li>
+            </ol>
+          </li>
+          <li><strong>Jalur Linguistik (Opsional):</strong> Jika memilih linguistik, harus tunduk pada kerangka baku (fonetik, morfologi, sintaksis, semantik, pragmatik).</li>
+          <li><strong>Penjagaan Arah:</strong> Berhati-hati agar pemikiran tidak melebar terlalu jauh; tim mentor akan membantu menjaga koridor fokus.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Roadmap Konkret Jalur Peneliti AI</h2>
+        <ol>
+          <li><strong>Publikasi Model di Hugging Face:</strong> Unggah model (<em>KLAI GMB ID-Finance</em>) lengkap dengan deskripsi model (<em>Model Card</em>) dan contoh penggunaan siap jalan di <strong>Google Colab</strong>.</li>
+          <li><strong>Terbitkan Technical Paper di arXiv:</strong> Susun paper teknis berbasis model/benchmark, meneladani pola <strong>IndoNLU</strong> dan <strong>Cendol</strong>.</li>
+          <li><strong>Bangun Bukti Kredibilitas Terukur:</strong> Jumlah unduhan dan pengguna model di Hugging Face menjadi bukti objektif kredibilitas sebagai peneliti AI independen.</li>
+        </ol>
+        <div class="callout green" style="margin-top:14px; margin-bottom:0;">
+          <strong>Sinergi Pertemuan Bandung (Prof. Hanif):</strong> Membawa tautan model Hugging Face yang sudah aktif + daftar karya terurut akan menjadi modal konkret saat mendiskusikan kolaborasi BRIN/kampus &amp; target jurnal Scopus.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: KENDALA & TINDAK LANJUT -->
+  <section id="aksi" class="section active" data-group="all" style="margin-top:16px;">
+    <div class="callout rose">
+      <strong>4. Kendala Peserta:</strong> (1) Banyak jurnal mewajibkan <strong>afiliasi institusi</strong> sehingga proses <em>submission</em> tersendat; (2) Peserta menawarkan diri menjadi narasumber di forum mahasiswa agar pola pikirnya dapat dinilai langsung, tidak hanya lewat tulisan.
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Checklist Tindak Lanjut — Pak Hogi</h2>
+        <p style="font-size:0.84rem; color:var(--muted);">Centang progres di bawah ini (tersimpan otomatis di browser Anda):</p>
+        <ul class="checklist" id="checklist-hogi">
+          <li class="check-item" data-id="task-1">
+            <input type="checkbox" id="cb-1">
+            <div class="check-text">
+              <strong>Inventarisasi Karya Terurut:</strong><br>
+              Menyusun dan mengirim daftar karya tulis terurut beserta tautan Zenodo, SSRN, GitHub, dan bot ke Mas Dito.
+            </div>
+          </li>
+          <li class="check-item" data-id="task-2">
+            <input type="checkbox" id="cb-2">
+            <div class="check-text">
+              <strong>Rilis Model KLAI ke Hugging Face:</strong><br>
+              Mengunggah model KLAI GMB ID-Finance ke Hugging Face lengkap dengan deskripsi model (<em>Model Card</em>) dan notebook Google Colab.
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Tindak Lanjut — Mas Dito (Mentor)</h2>
+        <ul>
+          <li><strong>Kurasi &amp; Seleksi Karya Matang:</strong> Membaca daftar karya Pak Hogi untuk memilih naskah paling matang dan menentukan bidang akademik/jurnal yang paling tidak resisten terhadap gaya tulisan Pak Hogi.</li>
+          <li><strong>Pendampingan Publikasi:</strong> Membantu pemetaan dan pendampingan menuju jurnal <em>peer-reviewed</em>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Dokumen Hasil Mentoring Riset #1 · Go Kian Tik (Mbah Hogi Bejo™)</span>
+    <span>Siap Embed Google Sites / GitHub Pages · 26 Nov 2026</span>
+  </footer>
+</div>
+
+<script>
+  function openTab(evt, tabName) {
+    const buttons = document.querySelectorAll('.tab-btn');
+    buttons.forEach(b => b.classList.remove('active'));
+    evt.currentTarget.classList.add('active');
+
+    const sections = document.querySelectorAll('.section');
+    if (tabName === 'semua') {
+      sections.forEach(s => s.classList.add('active'));
+    } else {
+      sections.forEach(s => {
+        if (s.id === tabName) s.classList.add('active');
+        else s.classList.remove('active');
+      });
+    }
+  }
+
+  // Persist interactive checklist in localStorage
+  document.querySelectorAll('.check-item').forEach(item => {
+    const id = item.dataset.id;
+    const cb = item.querySelector('input[type="checkbox"]');
+    const saved = localStorage.getItem('mentoring1_' + id);
+    if (saved === 'true') {
+      cb.checked = true;
+      item.classList.add('done');
+    }
+    cb.addEventListener('change', () => {
+      localStorage.setItem('mentoring1_' + id, cb.checked);
+      item.classList.toggle('done', cb.checked);
+    });
+  });
+</script>
+</body>
+</html>
